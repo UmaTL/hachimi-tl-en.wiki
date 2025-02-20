@@ -1,8 +1,10 @@
 This document provides a detailed breakdown of translation progress across the community.  
 If you'd like to contribute a translation, please submit a PR.
-You may also open an issue or join the [Discord](https://discord.gg/xBMgwh6hHY) for discussion and organization.
+You may also open an issue or join the [Discord](https://discord.gg/xBMgwh6hHY) for discussion and organization.  
+[Support my own work!](https://www.patreon.com/noccu)
 
-Note: MTL = machine translation. UmaTL (hachimi format) no longer includes MTL. These entries are kept for historical reference and related projects which might still have them.
+> [!NOTE]
+> MTL = machine translation. UmaTL (hachimi format) no longer includes MTL. These entries are kept for historical reference and related projects which might still have them.
 
 ### Legend
 term | meaning
@@ -77,6 +79,7 @@ A Letter From the Baroque Pearl |  |
 Sunset-Lit Jugend by the Shore |  |
 Gazing at the Harvest Moon With You | Complete | [fling]
 Slapstick Crash! |  |
+Gather and Sing, Stars of the Sky | Complete | [fling]
 The rest up to 2022/07/08 | Complete | MTL (contributed by Korgi)
 
 # Collab Events
@@ -102,7 +105,7 @@ Air Groove | Complete | [burritoblaster]
 Aston Machan | Exists | [Snep]
 Biwa Hayahide | Complete | MTL (contributed by CryDuringItAll)
 Bubble Gum Fellow | Complete | [LotoDS]
-Calstone Light O | Stalled | [kanade]
+Calstone Light O | Stalled | [kanade] (ep 1-4)
 Cesario | Complete | [LotoDS]
 Cheval Grand | Exists | Naellza
 Copano Rickey | Complete | [LotoDS]
@@ -111,6 +114,7 @@ Daitaku Helios | Complete | [LotoDS]
 Daiwa Scarlet | Complete | [XiantheMiguel] (commissioned by AhriParty)
 Daiichi Ruby | Complete | [Riersa]
 Dream Journey | Complete | [LotoDS]
+Durandal | In progress| [LotoDS]
 Eishin Flash | Complete, In progress, Stalled | MTL, [noccu] (ep 1-2), Admiy
 El Condor Pasa | Complete | [UmaTL] (noccu)☆
 Fine Motion | Complete | [LotoDS]
@@ -124,7 +128,7 @@ Haru Urara | Complete, In progress | [Vacxy] (ep 1) + MTL (rest), [xct]
 Hishi Amazon | Complete | [UmaTL] ([noccu])☆
 Hishi Miracle | Complete | [LotoDS]
 Hokko Tarumae | Complete | [Riersa] (MTL edit)
-Ikuno Dictus | Stalled | [kanade]
+Ikuno Dictus | Stalled | [kanade] (ep 1-4)
 Inari One | Complete | [LotoDS]
 Ines Fujin | Complete | [noccu]
 Jungle Pocket | Stalled | Naellza
@@ -169,16 +173,17 @@ Symboli Kris S | Complete | [LotoDS]
 Symboli Rudolf | Complete | [UmaTL] (Anonymous Panda)
 Tap Dance City | Complete | [KevinVG207]
 Taiki Shuttle | Complete | [LotoDS]
-Tanino Gimlet | In Progress | [UmaTL] (Anonymous Panda)☆
+Tanino Gimlet | Stalled | [UmaTL] (Anonymous Panda)☆
 TM Opera O | Complete | [UmaTL] (noccu)☆
 Tokai Teio | Complete | [CatNipHoarder] & [Holo]
-Transcend | Exists | [KevinVG207]
+Transcend | Complete | [KevinVG207]
 Twin Turbo | Complete| [Riersa]
 Tamamo Cross | Complete | [LotoDS]
 Vivlos | Complete | [LotoDS]
 Vodka | Complete, Exists | MTL, Anonymous Raccoon
 Yaeno Muteki | Complete | [LotoDS]
 Yamanin Zephyr | Complete | [Director Kok]
+Win Variation | In Progress | [kanade]
 Wonder Acute | Stalled | [Riersa]
 Zenno Rob Roy | Complete | [LotoDS]
 
@@ -293,7 +298,7 @@ Sirius Symboli | In progress | [UmaTL] ([noob])☆ (solo 1-3, duo 1-2)
 Symboli Kris S | In progress | [UmaTL] ([noob])☆ (solo 1-3, duo 1-2)
 Taiki Shuttle | In progress | [UmaTL] ([noob])☆ (solo 1-3, duo 1-2)
 Tanino Gimlet | In progress | [UmaTL] ([noob])☆ (solo 1-3, duo 1-2)
-Transcend | Exists | [KevinVG207]
+Transcend | Complete | [KevinVG207]
 Twin Turbo | In progress | [UmaTL]☆
 Yaeno Muteki | Complete | [noccu] (solo 2), MTL
 
@@ -313,7 +318,7 @@ Maruzensky | [noccu] (dialogue, chocos)
 Mihono Bourbon | [noccu] (dialogue, chocos)
 Nice Nature | [noccu] (dialogue, chocos)
 Sakura Bakushin O | [Kasey] (dialogue, chocos)
-All others up to 2024/02 | [Puga] (chocos) + [noccu] (partial edits)
+All others up to 2025/02 | [Puga] (chocos) + [noccu] (partial edits)
 
 ## Sakura Front (April Fools (?) 2023)
 name | progress | translator
@@ -404,6 +409,45 @@ winning the soul | Complete | [Kuun0]
 Yume wo Kakeru! | Complete | [SkySubs](https://skysubs.carrd.co/)
 
 
+# UI
+
+> [!WARNING]  
+> Due to its nature, this category can be incomplete, low accuracy, and include unmarked mixed-source translations.
+
+name | translator | note
+--- | --- | ---
+Mecha Scenario | [KevinVG207]
+All others up to 2024/11 | [noccu]
+
+
+# MDB
+Where not categorized separately.
+
+> [!WARNING]  
+> Due to its nature, this category can be incomplete, low accuracy, and include unmarked mixed-source translations.
+
+name | translator | note
+--- | --- | ---
+Card stories | [noccu]
+Horsegirl profile info | [noccu] (launch–2024/11), [UmaCafe] (2024/11–current)
+Skill names | [Gametora] (launch–2022/06, 2024/11–current) <br>[noccu] (2022/06–2022/11, 2023/04–2024/11) <br>[Gametora] + [noccu] (collab, 2022/11–2023/04) | A number of Gametora names have been edited.
+Skill descriptions | [Gametora] (~90%), [UmaTL] (~10%) | UmaTL's own translations (once 100%) have been stalled for a long time, following multiple mass changes.
+All others up to 2025/02 | [noccu]
+
+# Externals
+## Anime
+name | translator | note
+--- | --- | ---
+Beginning of a New Era (movie) | [kanade]
+Umayon (S1, S2) | Anonymous Raccoon + [Snep]
+
+## Pakatube
+name | translator | note
+--- | --- | ---
+[Carrotman, the Nutrition Warrior](https://youtu.be/X7PYH9iR7HQ) | [kanade]
+[Door to a New Era](https://youtu.be/umI3dqdIcxk) | [kanade]
+
+
 [noccu]: https://noccu.art/#platforms
 [Ren]: https://tomoya.moe
 [Holo]: https://www.youtube.com/channel/UC1sbBH3dYW5K-WVKjFF2uEA
@@ -438,3 +482,5 @@ Yume wo Kakeru! | Complete | [SkySubs](https://skysubs.carrd.co/)
 [kanade]: https://www.youtube.com/@kanadeself
 [fling]: https://www.youtube.com/@fling-oc5xg
 [Chiwawa]: https://www.youtube.com/@chiwawasemporium
+[Gametora]: https://gametora.com
+[UmaCafe]: https://uma.cafe/
