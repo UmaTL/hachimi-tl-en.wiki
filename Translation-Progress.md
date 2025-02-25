@@ -1,7 +1,7 @@
 This document provides a detailed breakdown of translation progress across the community.  
 If you'd like to contribute a translation, please submit a PR.
 You may also open an issue or join the [Discord](https://discord.gg/xBMgwh6hHY) for discussion and organization.  
-[Support my own work!](https://www.patreon.com/noccu)
+[Support my own work.](https://www.patreon.com/noccu)
 
 > [!NOTE]
 > MTL = machine translation. UmaTL (hachimi format) no longer includes MTL. These entries are kept for historical reference and related projects which might still have them.
@@ -385,6 +385,7 @@ Kirari Magic Show | Complete | [LotoDS]
 *Koi Wa Derby* | Complete | Hentai Maskudo
 *L's Surprise!!* | Stalled | [noccu]☆
 l'Arc de Gloire | Complete | [LotoDS]
+Legend-Changer | Complete | [LotoDS]
 *Lightless* | Complete | [Ren]
 Make Debut! | Complete | Unknown (https://www.animesonglyrics.com/) + [noccu] (missing parts)
 [*Mikadowarai kageki \~Tataeyo Towa Ni~*](https://youtu.be/XtTn3GSVKM0) | Complete | [Kasey]
