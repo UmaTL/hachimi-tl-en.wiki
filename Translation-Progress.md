@@ -34,7 +34,7 @@ Half Anniversary Story | Complete | [CatNipHoarder] & [Holo]
 1st Anniversary Story | Complete | [CatNipHoarder] & [Holo]
 1.5th Anniversary Story | Complete | [CatNipHoarder] & [Holo]
 2nd Anniversary Story | Complete | [CatNipHoarder] & [Holo]
-2.5th Anniversary Story | In progress | [CatNipHoarder] & [Holo]
+2.5th Anniversary Story | Complete  | [CatNipHoarder] & [Holo]
 
 
 # Event Stories
@@ -123,6 +123,7 @@ Furioso | Complete | [LotoDS]
 Gentildonna | Complete | [LotoDS]
 Gold City | Complete | [Hades of Games]
 Gold Ship | Complete, Stalled | MTL, UmaTL☆
+Gran Alegria | Complete | [LotoDS]
 Grass Wonder | Complete | [LotoDS]
 Haru Urara | Complete, In progress | [Vacxy] (ep 1) + MTL (rest), [xct]
 Hishi Amazon | Complete | [UmaTL] ([noccu])☆
@@ -441,8 +442,9 @@ All others up to 2025/02 | [noccu]
 ## Anime
 name | translator | note
 --- | --- | ---
-Beginning of a New Era (movie) | [kanade]
+Beginning of a New Era (movie) | [Tracen] ([kanade])
 Umayon (S1, S2) | Anonymous Raccoon + [Snep]
+Road to the top (movie version) | [Tracen]
 
 ## Pakatube
 name | translator | note
@@ -450,6 +452,11 @@ name | translator | note
 [Carrotman, the Nutrition Warrior](https://youtu.be/X7PYH9iR7HQ) | [kanade]
 [Door to a New Era](https://youtu.be/umI3dqdIcxk) | [kanade]
 
+## Others
+name | translator | note
+--- | --- | ---
+Stage play | [Tracen] (planned)
+Various web shorts | [Tracen]
 
 [noccu]: https://noccu.art/#platforms
 [Ren]: https://tomoya.moe
@@ -487,3 +494,4 @@ name | translator | note
 [Chiwawa]: https://www.youtube.com/@chiwawasemporium
 [Gametora]: https://gametora.com
 [UmaCafe]: https://uma.cafe/
+[Tracen]: https://tracen.carrd.co/
