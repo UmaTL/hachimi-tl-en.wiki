@@ -114,7 +114,7 @@ Daitaku Helios | Complete | [LotoDS]
 Daiwa Scarlet | Complete | [XiantheMiguel] (commissioned by AhriParty)
 Daiichi Ruby | Complete | [Riersa]
 Dream Journey | Complete | [LotoDS]
-Durandal | In progress| [LotoDS]
+Durandal | Complete | [LotoDS]
 Eishin Flash | Complete, In progress, Stalled | MTL, [noccu] (ep 1-2), Admiy
 El Condor Pasa | Complete | [UmaTL] (noccu)☆
 Fine Motion | Complete | [LotoDS]
@@ -182,6 +182,7 @@ Tokai Teio | Complete | [CatNipHoarder] & [Holo]
 Transcend | Complete | [KevinVG207]
 Twin Turbo | Complete| [Riersa]
 Tamamo Cross | Complete | [LotoDS]
+Verxina | In Progress | [LotoDS]
 Vivlos | Complete | [LotoDS]
 Vodka | Complete, Exists | MTL, Anonymous Raccoon
 Yaeno Muteki | Complete | [LotoDS]
