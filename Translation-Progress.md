@@ -1,7 +1,8 @@
 This document provides a detailed breakdown of translation progress, with credits, across the community.  
 If you'd like to contribute a translation, please submit a PR.
-You can also first open an issue or join the [Discord](https://discord.gg/xBMgwh6hHY) for discussion and organization.  
-Support the translators when you can! [Support UmaTL/noccu's work](https://www.patreon.com/noccu)
+You can also first open an issue or join the [Discord](https://discord.gg/xBMgwh6hHY) for discussion and organization.
+
+Support the translators when you can!
 
 > [!NOTE]
 > MTL = machine translation. UmaTL (hachimi format) no longer includes MTL. These entries are kept for historical reference and related projects which might still have them.
@@ -375,7 +376,7 @@ Not all of these might be present in the patch data.
 name | progress | translator
 --- | --- | ---
 Bakunetsu My Soul | Complete | [LotoDS]
-[Blaze](https://noccu.art/translations/lyrics/Umamusume)| Complete | [noccu]
+[Blaze][noccu-lyrics]| Complete | [noccu]
 BLOW my GALE | Complete | [noccu]
 [*BoC-izm*](https://youtu.be/fMYkxixN5eM) | Complete | [Tracen] ([Chiwawa])
 [*Boukyaku Nite*](https://youtu.be/o400qsQ3vhY) | Complete | [Snep]
@@ -384,12 +385,12 @@ BLOW my GALE | Complete | [noccu]
 DRAMATIC JOURNEY | Complete | [Kasey]
 Everlasting BEATS | Complete | [noccu]
 Gaze on Me! | Complete | [noccu] + [COSMET]
-[Girls Legend U](https://noccu.art/translations/lyrics/Umamusume) | Complete | [noccu] (Edited slightly based on tl by [COSMET])
+[Girls Legend U][noccu-lyrics] | Complete | [noccu] (Edited slightly based on tl by [COSMET])
 Glorious Moment! | Complete | TR
 [*GOCHISO様*](https://youtu.be/RaJtHir_q3g) | Complete | [Kasey]
-[*Golshi Rap*](https://noccu.art/translations/lyrics/Umamusume) | Complete | [noccu]
+[*Golshi Rap*][noccu-lyrics] | Complete | [noccu]
 [*GSK*](https://youtu.be/gIiudDdqxFI) | Complete | [Kasey]
-[*Hat on your head!*](https://noccu.art/translations/lyrics/Umamusume) | Complete | [noccu]☆
+[*Hat on your head!*][noccu-lyrics] | Complete | [noccu]☆
 [*Hashire Umamusume*](https://noccu.art/translations/lyrics/Umamusume/%E8%B5%B0%E3%82%8C%E3%82%A6%E3%83%9E%E5%A8%98.txt) | Complete | [noccu]
 *??? (Hishi Miracle)* | In progress | [Kuwaiden]
 Honnou Speed | Complete | [Eight]
@@ -507,3 +508,4 @@ Various web shorts | [Tracen]
 [UmaCafe]: https://uma.cafe/
 [Tracen]: https://tracen.carrd.co/
 [Bern]: https://www.youtube.com/@thiswillmakeyouloveagain
+[noccu-lyrics]: https://noccu.art/translations/lyrics/Umamusume
