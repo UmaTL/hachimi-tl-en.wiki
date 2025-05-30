@@ -67,7 +67,7 @@ Wherefore I adore you | Stalled | [noccu] (preview)
 Ingenious!? Spring Festival! Dodgeball Fury! | Stalled | [noccu] (preview) + [UmaTL] (Anonymous Panda)☆
 An Oath to My Dear Challengers | Stalled | [noccu] (preview)
 #summer #besties | Complete | [Jimoori]
-Summer's Sunlight Fades to Blue | In progress | [UmaTL] (noccu)☆
+Summer's Sunlight Fades to Blue | In progress, Exists | [UmaTL] (noccu)☆, [Bern]
 Tapestry of Farewells Everlasting | Complete | [UmaTL] (Anonymous Panda)
 As the Leaves Rust, Feelings Blossom | Complete | [UmaTL] (Anonymous Panda)
 A Gleaming Mejiro Gala | In Progress | [Chiwawa]
@@ -80,6 +80,7 @@ Sunset-Lit Jugend by the Shore |  |
 Gazing at the Harvest Moon With You | Complete | [fling]
 Slapstick Crash! |  |
 Gather and Sing, Stars of the Sky | Complete | [fling]
+Phantasmagoria: Phantom Step | Exists | [Bern]
 The rest up to 2022/07/08 | Complete | MTL (contributed by Korgi)
 
 # Collab Events
@@ -107,7 +108,7 @@ Biwa Hayahide | Complete | MTL (contributed by CryDuringItAll)
 Bubble Gum Fellow | Complete | [LotoDS]
 Calstone Light O | Stalled | [kanade] (ep 1-4)
 Cesario | Complete | [LotoDS]
-Cheval Grand | Exists | Naellza
+Cheval Grand | Exists, Exists | Naellza, [Chiwawa]
 Copano Rickey | Complete | [LotoDS]
 Curren Chan | Complete | [CatNipHoarder] & [Holo]
 Daitaku Helios | Complete | [LotoDS]
@@ -132,14 +133,14 @@ Hokko Tarumae | Complete | [Riersa] (MTL edit)
 Ikuno Dictus | Stalled | [kanade] (ep 1-4)
 Inari One | Complete | [LotoDS]
 Ines Fujin | Complete | [noccu]
-Jungle Pocket | Stalled | Naellza
+Jungle Pocket | Stalled, Stalled | Naellza, [Bern]
 Katsuragi Ace | Complete | [LotoDS]
 Kawakami Princess | Complete | [Director Kok]
 King Halo | Complete | [burritoblaster]
 Kitasan Black | Complete | [LotoDS]
 K.S. Miracle | In progress | [Kasey]
 Manhattan Cafe | Complete | [xct]
-Matikanefukukitaru| In Progress | [noccu]
+Matikanefukukitaru| Complete | [noccu]
 Matikanetannhauser | Exists | [Snep]
 Maruzensky | Complete | [noccu]
 Marvelous Sunday | Complete | [LotoDS]
@@ -153,10 +154,12 @@ Mejiro Ramonu | Complete | [LotoDS]
 Mejiro Ryan | Complete | MTL (contributed by CryDuringItAll)
 Mihono Bourbon | Complete | [KevinVG207]
 Mr. C.B. | Complete | [kanade]
+Nakayama Festa | Stalled | [Bern]
 Narita Taishin | Complete | MTL (contributed by CryDuringItAll)
 Narita Top Road | Complete | [LotoDS]
 Nice Nature | Complete | [xct]
 Neo Universe | Complete | [LotoDS]
+No Reason | In Progress | [Chiwawa]
 Orfevre | Complete | [LotoDS]
 Rhein Kraft | Complete | [LotoDS]
 Rice Shower | Exists, Complete | [Ben] (ep 1-4), [UmaTL] (bocchi)☆
@@ -168,6 +171,7 @@ Satono Diamond | Exists | [Riersa] (MTL edit?)
 Seiun Sky | Complete | [CatNipHoarder] & [Holo]
 Shinko Windy | Complete | [LotoDS]
 Silence Suzuka | Complete | [LotoDS]
+Sirius Symboli | Exists | [Bern]
 Smart Falcon | Complete | [LotoDS]
 Special Week | Complete | Mann
 Super Creek | In Progress, Complete | [DantheBoss] (ep 1-2), MTL
@@ -176,7 +180,7 @@ Symboli Kris S | Complete | [LotoDS]
 Symboli Rudolf | Complete | [UmaTL] (Anonymous Panda)
 Tap Dance City | Complete | [KevinVG207]
 Taiki Shuttle | Complete | [LotoDS]
-Tanino Gimlet | Stalled | [UmaTL] (Anonymous Panda)☆
+Tanino Gimlet | Stalled, Stalled | [UmaTL] (Anonymous Panda)☆ (ep 1-6), [Bern] (ep 1-4)
 TM Opera O | Complete | [UmaTL] (noccu)☆
 Tokai Teio | Complete | [CatNipHoarder] & [Holo]
 Transcend | Complete | [KevinVG207]
@@ -269,42 +273,46 @@ Vodka (SSR, Road of Vodka) | Complete, Exists | MTL, Anonymous Raccoon
 Vodka (SSR, Heart Ignition!!) | Exists | Anonymous Raccoon
 
 # Home Interactions
+> [!NOTE]  
+> These are split into Normal (solo, duo, trio), Birthday (duo, trio), and Special.  
+> As new interactions are sometimes added, this list might not be fully up to date. This is most likely to affect trio and birthday interactions.
+
 name | progress | translator
 --- | --- | ---
 All not listed up to 2023/01/01 | Complete | MTL (contributed by Korgi up to 2022/07/08)
 Admire Vega | In progress | [UmaTL] (noccu)☆
 Agnes Tachyon | Complete | [nem] (bday duo 1-2)
-Aston Machan | Exists | [Snep] (bday duo 1, bday triplet 1)
+Aston Machan | Exists | [Snep] (bday duo 1, bday trio 1)
 Curren Chan | Complete | [noccu]
-Daiichi Ruby | In progress | [UmaTL] ([noob])☆ (solo 1-3, duo 1-2)
-Espoir City | In progress | [KevinVG207] (bdays)
+Daiichi Ruby | Complete | [UmaTL] ([noob])☆ (normal)
+Espoir City | In progress | [KevinVG207] (birthday)
 Gold Ship | Complete | [noccu] (solo 1-2), MTL
 Hishi Amazon | Stalled | [noccu] (duo 2)
-Hishi Miracle | In progress | [UmaTL] ([noob])☆ (solo 1-3, duo 1-2)
+Hishi Miracle | Complete | [UmaTL] ([noob])☆ (normal)
 Ines Fujin | In progress | [UmaTL] (noccu)☆
-K.S.Miracle | In progress | [UmaTL] ([noob])☆ (solo 1-3, duo 1-2)
-King Halo | In progress | [KevinVG207] (bdays)
+K.S.Miracle | Complete | [UmaTL] ([noob])☆ (normal)
+King Halo | In progress | [KevinVG207] (birthday)
 Kitasan Black | Stalled | [noccu] (solo 2)
 Maruzensky | Complete | [noccu]
-Marvelous Sunday | In progress | [UmaTL] ([noob])☆ (solo 1-3, duo 1-2)
-Matikanetannhauser | Exists | [Snep] (bday duo 1, bday triplet 1)
-Meisho Doto | In progress | [UmaTL] ([noob])☆ (solo 1-3, duo 1-2)
-Mejiro McQueen | In progress | [UmaTL] ([noob])☆ (solo 1-3, duo 1-2)
-Mejiro Ramonu | In progress | [UmaTL] ([noob])☆ (solo 1-3, duo 1-2)
-Mihono Bourbon | In progress, In progress | [noccu] (solo 1), [KevinVG207] (bdays)
-Mr. C.B. | In progress | [UmaTL] ([noob])☆ (solo 1-3, duo 1-2)
-Narita Top Road | In progress | [UmaTL] ([noob])☆ (solo 1-3, duo 1-2)
+Marvelous Sunday | Complete | [UmaTL] ([noob])☆ (normal)
+Matikanetannhauser | Exists | [Snep] (bday duo 1, bday trio 1)
+Meisho Doto | Complete | [UmaTL] ([noob])☆ (normal)
+Mejiro McQueen | Complete | [UmaTL] ([noob])☆ (normal)
+Mejiro Ramonu | Complete | [UmaTL] ([noob])☆ (normal)
+Mihono Bourbon | In progress, In progress | [noccu] (solo 1), [KevinVG207] (birthday)
+Mr. C.B. | Complete | [UmaTL] ([noob])☆ (normal)
+Narita Top Road | Complete | [UmaTL] ([noob])☆ (normal)
 Rice Shower | Complete | [UmaTL] (noccu)☆
 Sakura Bakushin O | In progress | [Kasey]
-Sakura Laurel | In progress | [UmaTL] ([noob])☆ (solo 1-3, duo 1-2)
+Sakura Laurel | Complete | [UmaTL] ([noob])☆ (normal)
 Shinko Windy | Stalled | [noccu] (solo 3)
-Sirius Symboli | In progress | [UmaTL] ([noob])☆ (solo 1-3, duo 1-2)
-Symboli Kris S | In progress | [UmaTL] ([noob])☆ (solo 1-3, duo 1-2)
-Taiki Shuttle | In progress | [UmaTL] ([noob])☆ (solo 1-3, duo 1-2)
-Tanino Gimlet | In progress | [UmaTL] ([noob])☆ (solo 1-3, duo 1-2)
+Sirius Symboli | Complete | [UmaTL] ([noob])☆ (normal)
+Symboli Kris S | Complete | [UmaTL] ([noob])☆ (normal)
+Taiki Shuttle | Complete | [UmaTL] ([noob])☆ (normal)
+Tanino Gimlet | Complete | [UmaTL] ([noob])☆ (normal)
 Transcend | Complete | [KevinVG207]
 Twin Turbo | In progress | [UmaTL]☆
-Yaeno Muteki | Complete | [noccu] (solo 2), MTL
+Yaeno Muteki | Complete | [noccu] (solo 2) + MTL (rest)
 
 
 # Special Events
@@ -369,6 +377,7 @@ name | progress | translator
 Bakunetsu My Soul | Complete | [LotoDS]
 Blaze | Complete | [noccu]
 BLOW my GALE | Complete | [noccu]
+[*BoC-izm*](https://youtu.be/fMYkxixN5eM) | Complete | [Tracen] ([Chiwawa])
 [*Boukyaku Nite*](https://youtu.be/o400qsQ3vhY) | Complete | [Snep]
 [*Chototsumoushin Kibaku-chuu!!*](https://youtu.be/wHBeqJ-2Ejk) | Complete | [Kasey]
 *Daisuki no Takarabako* | Stalled | [noccu]☆
@@ -456,6 +465,7 @@ name | translator | note
 ## Others
 name | translator | note
 --- | --- | ---
+[Audio Drama: Again, the Stars Turn](https://www.youtube.com/watch?v=DV_0Vwka038) | [Tracen] ([fling])
 Stage play | [Tracen] (planned)
 Various web shorts | [Tracen]
 
@@ -496,3 +506,4 @@ Various web shorts | [Tracen]
 [Gametora]: https://gametora.com
 [UmaCafe]: https://uma.cafe/
 [Tracen]: https://tracen.carrd.co/
+[Bern]: https://www.youtube.com/@thiswillmakeyouloveagain
