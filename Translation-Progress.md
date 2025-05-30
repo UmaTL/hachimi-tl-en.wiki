@@ -1,7 +1,7 @@
-This document provides a detailed breakdown of translation progress across the community.  
+This document provides a detailed breakdown of translation progress, with credits, across the community.  
 If you'd like to contribute a translation, please submit a PR.
-You may also open an issue or join the [Discord](https://discord.gg/xBMgwh6hHY) for discussion and organization.  
-[Support my own work.](https://www.patreon.com/noccu)
+You can also first open an issue or join the [Discord](https://discord.gg/xBMgwh6hHY) for discussion and organization.  
+Support the translators when you can! [Support UmaTL/noccu's work](https://www.patreon.com/noccu)
 
 > [!NOTE]
 > MTL = machine translation. UmaTL (hachimi format) no longer includes MTL. These entries are kept for historical reference and related projects which might still have them.
@@ -11,11 +11,11 @@ term | meaning
 --- | ---
 Not listed | No progress, please contribute.
 Exists | Translation exists elsewhere. (reason for not importing)
-Transferring | External translation is in the process of, or planned to be, imported.
+~~Transferring~~ | ~~External translation is in the process of, or planned to be, imported.~~ (Deprecated)
 In progress | Translation work is planned or ongoing.
-Stalled | Translation was partial, paused, or cancelled.
+Stalled | Translation was partial, paused, or cancelled. Currently done work might or might not be available in patch.
 Complete | All the relevant content is available in English.
-Finished | Content satisfies this project's translation standards and style guide (to come).
+~~Finished~~ | ~~Content satisfies this project's translation standards and style guide.~~ (Deprecated)
 
 
 # Main Story
@@ -375,7 +375,7 @@ Not all of these might be present in the patch data.
 name | progress | translator
 --- | --- | ---
 Bakunetsu My Soul | Complete | [LotoDS]
-Blaze | Complete | [noccu]
+[Blaze](https://noccu.art/translations/lyrics/Umamusume)| Complete | [noccu]
 BLOW my GALE | Complete | [noccu]
 [*BoC-izm*](https://youtu.be/fMYkxixN5eM) | Complete | [Tracen] ([Chiwawa])
 [*Boukyaku Nite*](https://youtu.be/o400qsQ3vhY) | Complete | [Snep]
@@ -384,13 +384,13 @@ BLOW my GALE | Complete | [noccu]
 DRAMATIC JOURNEY | Complete | [Kasey]
 Everlasting BEATS | Complete | [noccu]
 Gaze on Me! | Complete | [noccu] + [COSMET]
-Girls Legend U | Complete | [noccu] (Edited slightly based on tl by [COSMET])
+[Girls Legend U](https://noccu.art/translations/lyrics/Umamusume) | Complete | [noccu] (Edited slightly based on tl by [COSMET])
 Glorious Moment! | Complete | TR
 [*GOCHISO様*](https://youtu.be/RaJtHir_q3g) | Complete | [Kasey]
-*Golshi Rap* | Complete | [noccu]
+[*Golshi Rap*](https://noccu.art/translations/lyrics/Umamusume) | Complete | [noccu]
 [*GSK*](https://youtu.be/gIiudDdqxFI) | Complete | [Kasey]
-*Hat on your head!* | Complete | [noccu]☆
-*Hashire Umamusume* | Complete | [noccu]
+[*Hat on your head!*](https://noccu.art/translations/lyrics/Umamusume) | Complete | [noccu]☆
+[*Hashire Umamusume*](https://noccu.art/translations/lyrics/Umamusume/%E8%B5%B0%E3%82%8C%E3%82%A6%E3%83%9E%E5%A8%98.txt) | Complete | [noccu]
 *??? (Hishi Miracle)* | In progress | [Kuwaiden]
 Honnou Speed | Complete | [Eight]
 Kirari Magic Show | Complete | [LotoDS]
@@ -403,10 +403,10 @@ Legend-Changer | Complete | [LotoDS]
 Make Debut! | Complete | Unknown (https://www.animesonglyrics.com/) + [noccu] (missing parts)
 [*Mikadowarai kageki \~Tataeyo Towa Ni~*](https://youtu.be/XtTn3GSVKM0) | Complete | [Kasey]
 Ms. VICTORIA | Complete | [Nine]
-Namida hikatte asu ni nare! | Complete | [noccu]
+[Namida hikatte asu ni nare!](https://noccu.art/translations/lyrics/Umamusume/%E6%B6%99%E5%85%89%E3%81%A3%E3%81%A6%E6%98%8E%E6%97%A5%E3%81%AB%E3%81%AA%E3%82%8C%EF%BC%81.txt) | Complete | [noccu]
 Next Frontier | Complete | [LotoDS]
 Never Looking Back | Complete | [COSMET]
-*Nigekiri! Fallin’Love* | Complete | [noccu]
+[*Nigekiri! Fallin’Love*](https://noccu.art/translations/lyrics/Umamusume/%E9%80%83%E3%81%92%E5%88%87%E3%82%8A%E3%81%A3%EF%BC%81Fallin%E2%80%99%20Love.txt) | Complete | [noccu]
 Pyoitto♪Hallelujah! | Complete | [Kasey]
 [*Rising Girl*](https://twitter.com/dorcarolle/status/1192625305795489792) | Complete, Stalled | [dorcarolle](https://twitter.com/dorcarolle), [noccu]
 Sasayaka na Inori | Complete | [Eight] (edited by [noccu] based in part on tl by [Solo])
@@ -452,9 +452,9 @@ All others up to 2025/02 | [noccu]
 ## Anime
 name | translator | note
 --- | --- | ---
-Beginning of a New Era (movie) | [Tracen] ([kanade])
+Beginning of a New Era (movie) | [Tracen] ([fling]) | [Most recent subs](https://drive.google.com/drive/folders/1Wwbjm3gm0ZZ3dWtaQy_niwhWElqMR_sX)
 Umayon (S1, S2) | Anonymous Raccoon + [Snep]
-Road to the top (movie version) | [Tracen]
+Road to the top (movie version) | [Tracen] | In progress.
 
 ## Pakatube
 name | translator | note
@@ -465,8 +465,8 @@ name | translator | note
 ## Others
 name | translator | note
 --- | --- | ---
-[Audio Drama: Again, the Stars Turn](https://www.youtube.com/watch?v=DV_0Vwka038) | [Tracen] ([fling])
-Stage play | [Tracen] (planned)
+[Again, the Stars Turn (Audio Drama)](https://www.youtube.com/watch?v=DV_0Vwka038) | [Tracen] ([fling])
+Stage play | [Tracen] | Planned to be worked on.
 Various web shorts | [Tracen]
 
 [noccu]: https://noccu.art/#platforms
