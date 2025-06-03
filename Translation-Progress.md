@@ -449,6 +449,8 @@ Skill names | [Gametora] (launch–2022/06, 2024/11–current) <br>[noccu] (2022
 Skill descriptions | [Gametora] (~90%), [UmaTL] (~10%) | UmaTL's own translations (once 100%) have been stalled for a long time, following multiple mass changes.
 All others up to 2025/02 | [noccu]
 
+Additionally, a few translations might be included from the Umamusume Wikis ([New](https://umamusu.wiki/Main_Page), [Old](https://umamusume.fandom.com/wiki/Uma_Musume_Wiki)).
+
 # Externals
 ## Anime
 name | translator | note
