@@ -117,7 +117,7 @@ Daiwa Scarlet | Complete | [XiantheMiguel] (commissioned by AhriParty)
 Daiichi Ruby | Complete | [Riersa]
 Dream Journey | Complete | [LotoDS]
 Durandal | Complete | [LotoDS]
-Eishin Flash | Complete, In progress, Stalled | MTL, [noccu] (ep 1-2), Admiy
+Eishin Flash | Complete | [noccu]
 El Condor Pasa | Complete | [UmaTL] (noccu)☆
 Fine Motion | Complete | [LotoDS]
 Fuji Kiseki | Complete | [Kasey]
@@ -134,7 +134,7 @@ Hokko Tarumae | Complete | [Riersa] (MTL edit)
 Ikuno Dictus | Stalled | [kanade] (ep 1-4)
 Inari One | Complete | [LotoDS]
 Ines Fujin | Complete | [noccu]
-Jungle Pocket | Stalled, Stalled | Naellza, [Bern]
+Jungle Pocket | Stalled, Stalled | Naellza, [Bern] (ep 1-4)
 Katsuragi Ace | Complete | [LotoDS]
 Kawakami Princess | Complete | [Director Kok]
 King Halo | Complete | [burritoblaster]
@@ -155,7 +155,7 @@ Mejiro Ramonu | Complete | [LotoDS]
 Mejiro Ryan | Complete | MTL (contributed by CryDuringItAll)
 Mihono Bourbon | Complete | [KevinVG207]
 Mr. C.B. | Complete | [kanade]
-Nakayama Festa | Stalled | [Bern]
+Nakayama Festa | Stalled | [Bern] (ep 1-3)
 Narita Taishin | Complete | MTL (contributed by CryDuringItAll)
 Narita Top Road | Complete | [LotoDS]
 Nice Nature | Complete | [xct]
@@ -383,6 +383,7 @@ BLOW my GALE | Complete | [noccu]
 [*Chototsumoushin Kibaku-chuu!!*](https://youtu.be/wHBeqJ-2Ejk) | Complete | [Kasey]
 *Daisuki no Takarabako* | Stalled | [noccu]☆
 DRAMATIC JOURNEY | Complete | [Kasey]
+[*EMPRESS GAME*](https://youtu.be/PBUINUFJuvE) | Complete | [SakimoriChan]
 Everlasting BEATS | Complete | [noccu]
 Gaze on Me! | Complete | [noccu] + [COSMET]
 [Girls Legend U][noccu-lyrics] | Complete | [noccu] (Edited slightly based on tl by [COSMET])
@@ -405,6 +406,7 @@ Make Debut! | Complete | Unknown (https://www.animesonglyrics.com/) + [noccu] (m
 [*Mikadowarai kageki \~Tataeyo Towa Ni~*](https://youtu.be/XtTn3GSVKM0) | Complete | [Kasey]
 Ms. VICTORIA | Complete | [Nine]
 [Namida hikatte asu ni nare!](https://noccu.art/translations/lyrics/Umamusume/%E6%B6%99%E5%85%89%E3%81%A3%E3%81%A6%E6%98%8E%E6%97%A5%E3%81%AB%E3%81%AA%E3%82%8C%EF%BC%81.txt) | Complete | [noccu]
+[*Nanairo no Keshiki*](https://youtu.be/2dGbm1PjRiQ) | Complete | [SakimoriChan]
 Next Frontier | Complete | [LotoDS]
 Never Looking Back | Complete | [COSMET]
 [*Nigekiri! Fallin’Love*](https://noccu.art/translations/lyrics/Umamusume/%E9%80%83%E3%81%92%E5%88%87%E3%82%8A%E3%81%A3%EF%BC%81Fallin%E2%80%99%20Love.txt) | Complete | [noccu]
@@ -419,8 +421,10 @@ transforming | Complete | [LotoDS]
 Umapyoi Densetsu | Complete | Anonymous Reindeer + [Karimenrider] (missing parts)
 U.M.A. New World | Complete | [LotoDS]
 UNLIMITED IMPACT | Complete | [noccu]
+[*Waracchao!*](https://youtu.be/QKUGwx_rBsk) | Complete | [SakimoriChan]
 We are DREAMERS!! | Complete | TR
 winning the soul | Complete | [Kuun0]
+[*You know me*](https://youtu.be/ZRzLW_gOuKE) | Complete | [SakimoriChan]
 Yume wo Kakeru! | Complete | [SkySubs](https://skysubs.carrd.co/)
 
 
@@ -511,3 +515,4 @@ Various web shorts | [Tracen]
 [Tracen]: https://tracen.carrd.co/
 [Bern]: https://www.youtube.com/@thiswillmakeyouloveagain
 [noccu-lyrics]: https://noccu.art/translations/lyrics/Umamusume
+[SakimoriChan]: https://www.youtube.com/@sakimorichanlyrics7977
