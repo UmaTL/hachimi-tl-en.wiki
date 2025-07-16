@@ -31,6 +31,7 @@ Main story Act 1 Ch 6 Finale Part 1 | Complete | [LotoDS]
 Main story Act 1 Ch 6 Finale Part 2 | Complete | [LotoDS]
 Main story Act 2 Ch 1 | Complete | [LotoDS]
 Main story Act 2 Ch 2 | Complete | [LotoDS]
+Main story Act 2 Ch 3 | In Progress| [LotoDS]
 Half Anniversary Story | Complete | [CatNipHoarder] & [Holo]
 1st Anniversary Story | Complete | [CatNipHoarder] & [Holo]
 1.5th Anniversary Story | Complete | [CatNipHoarder] & [Holo]
@@ -376,7 +377,7 @@ Not all of these might be present in the patch data.
 name | progress | translator
 --- | --- | ---
 Bakunetsu My Soul | Complete | [LotoDS]
-[Blaze][noccu-lyrics]| Complete | [noccu]
+[Blaze][noccu-lyrics] | Complete | [noccu]
 BLOW my GALE | Complete | [noccu]
 [*BoC-izm*](https://youtu.be/fMYkxixN5eM) | Complete | [Tracen] ([Chiwawa])
 [*Boukyaku Nite*](https://youtu.be/o400qsQ3vhY) | Complete | [Snep]
@@ -418,6 +419,7 @@ SHAKEROCK (Slapstick Clash insert) | Complete | [LotoDS]
 *Tachiichi Zeroban! Juni ha Ichiban! (Smart Falcon)* | In progress | [Kasey]
 Tracen Ondo | Complete | [Kasey]
 transforming | Complete | [LotoDS]
+Tucker's Workout Island | Complete | [noccu]
 Umapyoi Densetsu | Complete | Anonymous Reindeer + [Karimenrider] (missing parts)
 U.M.A. New World | Complete | [LotoDS]
 UNLIMITED IMPACT | Complete | [noccu]
