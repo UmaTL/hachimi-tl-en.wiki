@@ -188,7 +188,7 @@ Tokai Teio | Complete | [CatNipHoarder] & [Holo]
 Transcend | Complete | [KevinVG207]
 Twin Turbo | Complete| [Riersa]
 Tamamo Cross | Complete | [LotoDS]
-Verxina | In Progress | [LotoDS]
+Verxina | Complete | [LotoDS]
 Vivlos | Complete | [LotoDS]
 Vodka | Complete, Exists | MTL, Anonymous Raccoon
 Yaeno Muteki | Complete | [LotoDS]
@@ -456,6 +456,12 @@ Skill descriptions | [Gametora] (~90%), [UmaTL] (~10%) | UmaTL's own translation
 All others up to 2025/02 | [noccu]
 
 Additionally, a few translations might be included from the Umamusume Wikis ([New](https://umamusu.wiki/Main_Page), [Old](https://umamusume.fandom.com/wiki/Uma_Musume_Wiki)).
+
+# Images
+Image editors include: rekoiru, [KevinVG207], [nem].  
+Translators for 4koma include: [nem], [Kuwaiden], …  
+For other images, see the relevant sections in this document.
+A number of images are script-generated from translation data.
 
 # Externals
 ## Anime
