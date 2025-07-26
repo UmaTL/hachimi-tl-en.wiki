@@ -22,16 +22,16 @@ Complete | All the relevant content is available in English.
 # Main Story
 name | progress | translator
 --- | --- | ---
-Main story Act 1 Ch 1 | Complete | [CatNipHoarder] & [Holo]
-Main story Act 1 Ch 2 | Complete | [Hades of Games]
-Main story Act 1 Ch 3 | Complete | [Hades of Games]
-Main story Act 1 Ch 4 | Complete | [Hades of Games]
-Main story Act 1 Ch 5 | Complete | [LotoDS]
-Main story Act 1 Ch 6 Finale Part 1 | Complete | [LotoDS]
-Main story Act 1 Ch 6 Finale Part 2 | Complete | [LotoDS]
-Main story Act 2 Ch 1 | Complete | [LotoDS]
-Main story Act 2 Ch 2 | Complete | [LotoDS]
-Main story Act 2 Ch 3 | In Progress| [LotoDS]
+Main story Vol. 1 Ch 1 | Complete | [CatNipHoarder] & [Holo]
+Main story Vol. 1 Ch 2 | Complete | [Hades of Games]
+Main story Vol. 1 Ch 3 | Complete | [Hades of Games]
+Main story Vol. 1 Ch 4 | Complete | [Hades of Games]
+Main story Vol. 1 Ch 5 | Complete | [LotoDS]
+Main story Vol. 1 Finale (Ch 6): Opening | Complete | [LotoDS]
+Main story Vol. 1 Finale (Ch 6): Conclusion | Complete | [LotoDS]
+Main story Vol. 2 Opening Act | Complete | [LotoDS]
+Main story Vol. 2 Main Act | Complete | [LotoDS]
+Main story Vol. 2 Concluding Act | In Progress | [LotoDS]
 Half Anniversary Story | Complete | [CatNipHoarder] & [Holo]
 1st Anniversary Story | Complete | [CatNipHoarder] & [Holo]
 1.5th Anniversary Story | Complete | [CatNipHoarder] & [Holo]
@@ -240,7 +240,14 @@ idx | name (short) | progress | translator
 ### U.A.F.
 idx | name (short) | progress | translator
 --- | --- | --- | ---
-08/005 | Full Scenario | In progress | [UmaTL] (noccu)☆
+08/007 | Campaign intro | In progress | [UmaTL] (noccu)☆
+40/0007 | Full scenario | In progress | [UmaTL] (noccu)☆
+
+### Island
+idx | name (short) | progress | translator
+--- | --- | --- | ---
+08/011 | Campaign intro | In progress | [noccu]
+40/0011 | Full scenario | In progress | [noccu]
 
 ## Umas
 name | progress | translator
