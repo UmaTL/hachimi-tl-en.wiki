@@ -156,7 +156,7 @@ Mejiro Ramonu | Complete | [LotoDS]
 Mejiro Ryan | Complete | MTL (contributed by CryDuringItAll)
 Mihono Bourbon | Complete | [KevinVG207]
 Mr. C.B. | Complete | [kanade]
-Nakayama Festa | Stalled | [Bern] (ep 1-3)
+Nakayama Festa | Stalled, In progress | [Bern] (ep 1-3), Fia + [noccu] (edit)
 Narita Taishin | Complete | MTL (contributed by CryDuringItAll)
 Narita Top Road | Complete | [LotoDS]
 Nice Nature | Complete | [xct]
@@ -201,22 +201,21 @@ Zenno Rob Roy | Complete | [LotoDS]
 # Training events
 
 ## Scenarios
-name | progress | translator
---- | --- | ---
+name | progress | translator | Comment
+--- | --- | --- | ---
 Shared events | Complete | [noccu]
+Intros (08/0xx) | Complete | [noccu] | Up to Island
 
 ### URA
 idx | name (short) | progress | translator
 --- | --- | --- | ---
-08/001 | Campaign intro | Complete | [noccu]
 002 | Final start | Complete | Korgi (MTL edit)
-All others | up to 2022/07/08 | Complete | MTL (contributed by Korgi)
+All not listed | up to 2022/07/08 | Complete | MTL (contributed by Korgi)
 
 ### Aoharu
 idx | name (short) | progress | translator
 --- | --- | --- | ---
-08/002 | Campaign intro | Complete | [noccu]
-All others | up to 2022/07/08 | Complete | MTL (contributed by Korgi)
+All not listed | up to 2022/07/08 | Complete | MTL (contributed by Korgi)
 
 ### Make a New Track
 idx | name (short) | progress | translator
@@ -229,24 +228,16 @@ All not listed | up to 2022/07/08 | Complete | MTL (contributed by Korgi)
 ### Grand Live
 idx | name (short) | progress | translator
 --- | --- | --- | ---
-08/003 | Campaign intro | Complete | [noccu]
 All not listed | up to 2022/08/24 | Complete | MTL
-
-### l'Arc
-idx | name (short) | progress | translator
---- | --- | --- | ---
-08/005 | Campaign intro | In progress | [noccu]
 
 ### U.A.F.
 idx | name (short) | progress | translator
 --- | --- | --- | ---
-08/007 | Campaign intro | In progress | [UmaTL] (noccu)☆
 40/0007 | Full scenario | In progress | [UmaTL] (noccu)☆
 
 ### Island
 idx | name (short) | progress | translator
 --- | --- | --- | ---
-08/011 | Campaign intro | In progress | [noccu]
 40/0011 | Full scenario | In progress | [noccu]
 
 ## Umas
