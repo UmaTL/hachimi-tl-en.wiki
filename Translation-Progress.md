@@ -157,7 +157,7 @@ Mejiro Palmer | Complete | [UmaTL] (bocchi)☆
 Mejiro Ramonu | Complete | [LotoDS]
 Mejiro Ryan | Complete | MTL (contributed by CryDuringItAll)
 Mihono Bourbon | Complete | [KevinVG207]
-Mr. C.B. | Complete | [kanade]
+Mr. C.B. | Exists (files lost) | [kanade]
 Nakayama Festa | Stalled, In progress | [Bern] (ep 1-3), Fia + [noccu] (edit)
 Narita Taishin | Complete | MTL (contributed by CryDuringItAll)
 Narita Top Road | Complete | [LotoDS]
