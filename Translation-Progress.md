@@ -438,7 +438,8 @@ Yume wo Kakeru! | Complete | [SkySubs](https://skysubs.carrd.co/)
 name | translator | note
 --- | --- | ---
 Mecha Scenario | [KevinVG207]
-All others up to 2024/11 | [noccu]
+Others scenarios up to Island | [noccu] | I think Legends is missing.
+Other translated UI | [noccu] | This includes most of the commonly seen UI.
 
 
 # MDB
