@@ -39,6 +39,7 @@ Half Anniversary Story | Complete | [CatNipHoarder] & [Holo]
 1.5th Anniversary Story | Complete | [CatNipHoarder] & [Holo]
 2nd Anniversary Story | Complete | [CatNipHoarder] & [Holo]
 2.5th Anniversary Story | Complete  | [CatNipHoarder] & [Holo]
+4.5th Anniversary Story | In Progress| [noccu]
 
 
 # Event Stories
@@ -48,7 +49,7 @@ Chase Your Dreams! | |
 Brand-New Friend | Complete | [Hades of Games] (ep 1-2, 5-8, 4 (missing parts)), [Vacxy] (ep 3, 4 (partial)) + [noccu] (slight edit)
 Blooming Maiden's June Pride | |
 Fantasy World Uma Nest | |
-Uma Musume Summer Story | |
+Umamusume Summer Story | |
 Make up in Halloween！ | Complete | [CatNipHoarder] & [Holo]
 The Sounds of Autumn | Complete | [UmaTL] (Anonymous Panda)☆
 Miracles of the Holy Night | Complete | [CatNipHoarder] & [Holo]
@@ -178,6 +179,7 @@ Silence Suzuka | Complete | [LotoDS]
 Sirius Symboli | Exists | [Bern]
 Smart Falcon | Complete | [LotoDS]
 Special Week | Complete | Mann
+Still in Love | In Progress | [noccu]
 Super Creek | In Progress, Complete | [DantheBoss] (ep 1-2), MTL
 Sweep Tosho | Stalled, Complete | FragmentalSolstice, MTL
 Symboli Kris S | Complete | [LotoDS]
@@ -242,7 +244,7 @@ idx | name (short) | progress | translator
 --- | --- | --- | ---
 40/0011 | Full scenario | In progress | [noccu]
 
-## Umas
+## Horsegirls
 name | progress | translator
 --- | --- | ---
 All not listed up to 2022/07/08 | Complete | MTL (contributed by Korgi)
@@ -345,20 +347,24 @@ Short Stories | Complete | [noccu] (010, 014-015, 018), [Director Kok] (001-009,
 name | progress | translator
 --- | --- | ---
 All not listed up to 2022/07/08 | Complete | MTL (contributed by Korgi)
+Curren Chan | Stalled | [noccu] (4.5th anniv text)
 Eishin Flash | Complete | MTL
 Fine Motion | Complete | [Riersa] (MTL edit)
+Fusaichi Pandora | Stalled | [noccu] (4.5th anniv text)
 Grass Wonder | In progress | [noccu] (67/220)
 Haru Urara | Complete | MTL
 Hokko Tarumae | Complete | [Riersa] (MTL edit)
 Ines Fujin | In progress | [noccu]☆
+Loves Only You | Stalled | [noccu] (4.5th anniv text)
 Mejiro Ardan | Complete | [Riersa] (MTL edit)
 Meisho Doto | Complete, In Progress | MTL, [Mini Fox]
 Mejiro Dober | Complete | [Riersa] (MTL edit)
 Narita Taishin | Complete | [Riersa] (MTL edit)
 Rice Shower | Complete | [UmaTL] ([noob])☆
 Sakura Bakushin O | Complete | [Kasey]
+Still in Love | Stalled | [noccu] (4.5th anniv text)
 Tazuna | In Progress | [Nephiro] (5/78)
-Tokai Teio | Stalled | [noccu] (2/211)
+Tokai Teio | Stalled | [noccu] (2/211 some event text)
 Twin Turbo | Complete | [noccu]
 Zenno Rob Roy | Complete | [Riersa] (MTL edit)
 
