@@ -1,6 +1,6 @@
 This document provides a detailed breakdown of translation progress, with credits, across the community.  
 If you'd like to contribute a translation, please submit a PR.
-You can also first open an issue or join the [Discord](https://discord.gg/xBMgwh6hHY) for discussion and organization.
+You can also first open an issue or join the [Discord](https://discord.gg/xBMgwh6hHY) for discussion, organization, or assistance.
 
 > [!IMPORTANT]
 > In-game availability on this page applies to Hachimi set up with UmaTL, not the default. [See how to get the most complete translations](https://github.com/UmaTL/hachimi-tl-en#umamusume-english-translations).  
