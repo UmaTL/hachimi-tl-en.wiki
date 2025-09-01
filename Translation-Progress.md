@@ -86,6 +86,7 @@ Gazing at the Harvest Moon With You | Complete | [fling]
 Slapstick Crash! |  |
 Gather and Sing, Stars of the Sky | Complete | [fling]
 Phantasmagoria: Phantom Step | Exists | [Bern]
+Words, Hearts, Resonate | Complete | [fling]
 The rest up to 2022/07/08 | Complete | MTL (contributed by Korgi)
 
 # Collab Events
