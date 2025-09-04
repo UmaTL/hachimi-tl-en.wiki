@@ -13,7 +13,7 @@ You can also first open an issue or join the [Discord](https://discord.gg/xBMgwh
 term | meaning
 --- | ---
 Not listed | No progress, please contribute.
-Exists | Translation exists elsewhere. (reason for not importing)
+Exists | Translation exists elsewhere (reason for not importing). Most commonly not contributed and video-only. Some of these might be added later.
 ~~Transferring~~ | ~~External translation is in the process of, or planned to be, imported.~~ (Deprecated)
 In progress | Translation work is planned or ongoing.
 Stalled | Translation was partial, paused, or cancelled. Currently done work might or might not be available in patch.
@@ -64,7 +64,7 @@ Super Smashing☆Summer Vacation | Stalled | Anonymous Reindeer
 Wings of Iron: Hazy Tales | Complete | [noccu]
 Days in a Flash | Complete | [Kuwaiden] + [noccu] (preview)
 Intertwined Memories, Galloping Emotions | Complete | [UmaTL] (noccu)
-Illuminate the Heart | Complete, Exists | MTL, Anonymous Raccoon
+Illuminate the Heart | Complete, Exists (Removed by request) | MTL, Anonymous Raccoon
 Happy new future ～Bonds dyed in the sunrise～ | Complete, In progress | MTL + [noccu] (preview), [noccu]☆
 Sweet Memory ♥ Teatime | Complete | [noccu]
 Leap into a New World! | Complete | [yumeimi](https://www.reddit.com/user/yumeimi/), [noccu] (preview)
@@ -109,12 +109,12 @@ Agnes Digital | Complete | [fling]
 Agnes Tachyon | Complete | [Ren] (ep 1), [noccu] + [xct] (ep 2-3), [xct] (ep 4-7)
 Air Shakur | Complete | MTL (contributed by CryDuringItAll)
 Air Groove | Complete | [burritoblaster]
-Aston Machan | Exists | [Snep]
+Aston Machan | Exists (Removed by request) | [Snep]
 Biwa Hayahide | Complete | MTL (contributed by CryDuringItAll)
 Bubble Gum Fellow | Complete | [LotoDS]
 Calstone Light O | Stalled | [kanade] (ep 1-4)
 Cesario | Complete | [LotoDS]
-Cheval Grand | Exists, Exists | Naellza, [Chiwawa]
+Cheval Grand | Exists (MTL edit?), Complete | Naellza, [Chiwawa]
 Copano Rickey | Complete | [LotoDS]
 Curren Chan | Complete | [CatNipHoarder] & [Holo]
 Daitaku Helios | Complete | [LotoDS]
@@ -147,7 +147,7 @@ Kitasan Black | Complete | [LotoDS]
 K.S. Miracle | In progress | [Kasey]
 Manhattan Cafe | Complete | [xct]
 Matikanefukukitaru| Complete | [noccu]
-Matikanetannhauser | Exists | [Snep]
+Matikanetannhauser | Exists (Removed by request) | [Snep]
 Maruzensky | Complete | [noccu]
 Marvelous Sunday | Complete | [LotoDS]
 Mayano Top Gun | Complete | [Director Kok]
@@ -173,7 +173,7 @@ Sakura Bakushin O | Complete | [noccu]
 Sakura Chiyono O | Complete | [LotoDS]
 Sakura Laurel | Complete | [LotoDS]
 Satono Crown | Complete | [LotoDS]
-Satono Diamond | Exists | [Riersa] (MTL edit?)
+Satono Diamond | Exists (MTL edit?) | [Riersa] 
 Seiun Sky | Complete | [CatNipHoarder] & [Holo]
 Shinko Windy | Complete | [LotoDS]
 Silence Suzuka | Complete | [LotoDS]
@@ -195,7 +195,7 @@ Twin Turbo | Complete| [Riersa]
 Tamamo Cross | Complete | [LotoDS]
 Verxina | Complete | [LotoDS]
 Vivlos | Complete | [LotoDS]
-Vodka | Complete, Exists | MTL, Anonymous Raccoon
+Vodka | Complete, Exists (Removed by request) | MTL, Anonymous Raccoon
 Yaeno Muteki | Complete | [LotoDS]
 Yamanin Zephyr | Complete | [Director Kok]
 Win Variation | In Progress | [kanade]
@@ -272,10 +272,10 @@ Satono Crown | In progress | [UmaTL] (Anonymous Panda)☆
 name | progress | translator
 --- | --- | ---
 All not listed (Up to 2022/07/08) | Complete | MTL (contributed by redi up to 30/12/2021),<br> (contributed by Korgi up to 2022/07/08)
-Vodka (R, Tracen Academy) | Complete, Exists | MTL, Anonymous Raccoon
-Vodka (SR, Annoying Observer) | Complete, Exists | MTL, Anonymous Raccoon
-Vodka (SSR, Road of Vodka) | Complete, Exists | MTL, Anonymous Raccoon
-Vodka (SSR, Heart Ignition!!) | Exists | Anonymous Raccoon
+Vodka (R, Tracen Academy) | Complete, Exists (Removed by request) | MTL, Anonymous Raccoon
+Vodka (SR, Annoying Observer) | Complete, Exists (Removed by request) | MTL, Anonymous Raccoon
+Vodka (SSR, Road of Vodka) | Complete, Exists (Removed by request) | MTL, Anonymous Raccoon
+Vodka (SSR, Heart Ignition!!) | Complete, Exists (Removed by request) | MTL, Anonymous Raccoon
 
 # Home Interactions
 > [!NOTE]  
@@ -287,7 +287,7 @@ name | progress | translator
 All not listed up to 2023/01/01 | Complete | MTL (contributed by Korgi up to 2022/07/08)
 Admire Vega | In progress | [UmaTL] (noccu)☆
 Agnes Tachyon | Complete | [nem] (bday duo 1-2)
-Aston Machan | Exists | [Snep] (bday duo 1, bday trio 1)
+Aston Machan | Exists (Removed by request) | [Snep] (bday duo 1, bday trio 1)
 Curren Chan | Complete | [noccu]
 Daiichi Ruby | Complete | [UmaTL] ([noob])☆ (normal)
 Espoir City | In progress | [KevinVG207] (birthday)
@@ -300,7 +300,7 @@ King Halo | In progress | [KevinVG207] (birthday)
 Kitasan Black | Stalled | [noccu] (solo 2)
 Maruzensky | Complete | [noccu]
 Marvelous Sunday | Complete | [UmaTL] ([noob])☆ (normal)
-Matikanetannhauser | Exists | [Snep] (bday duo 1, bday trio 1)
+Matikanetannhauser | Exists (Removed by request) | [Snep] (bday duo 1, bday trio 1)
 Meisho Doto | Complete | [UmaTL] ([noob])☆ (normal)
 Mejiro McQueen | Complete | [UmaTL] ([noob])☆ (normal)
 Mejiro Ramonu | Complete | [UmaTL] ([noob])☆ (normal)
