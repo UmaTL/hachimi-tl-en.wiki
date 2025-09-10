@@ -457,13 +457,50 @@ Where not categorized separately.
 
 name | translator | note
 --- | --- | ---
-Card stories | [noccu]
-Horsegirl profile info | [noccu] (launch–2024/11), [UmaCafe] (2024/11–current)
-Skill names | [Gametora] (launch–2022/06, 2024/11–current) <br>[noccu] (2022/06–2022/11, 2023/04–2024/11) <br>[Gametora] + [noccu] (collab, 2022/11–2023/04) | A number of Gametora names have been edited.
+Horsegirl profile info | [noccu] (launch–2024/11, 2025/01—current), [UmaCafe] (2024/11–2024/12)
+Skill names | [Gametora] (launch–2022/06, 2024/11–2025/03) <br>[noccu] (2022/06–2022/11, 2023/04–2024/11, 2025/03–current) <br>[Gametora] + [noccu] (collab, 2022/11–2023/04) | A number of Gametora names have been edited.
 Skill descriptions | [Gametora] (~90%), [UmaTL] (~10%) | UmaTL's own translations (once 100%) have been stalled for a long time, following multiple mass changes.
-All others up to 2025/02 | [noccu]
+All others up to 2025/10 | [noccu]
 
 Additionally, a few translations might be included from the Umamusume Wikis ([New](https://umamusu.wiki/Main_Page), [Old](https://umamusume.fandom.com/wiki/Uma_Musume_Wiki)).
+
+## Card Stories
+name | translator | note
+--- | --- | ---
+Bamboo Memory (Burning!!) | [noccu]
+Biko Pegasus (Impawcable Hero) | [noccu]
+Cheval Grand (Over the Ocean) | [noccu]
+Dantsu Flame (Working In & Shaping Up!) | [noccu]
+Duramente (A Pizzica of Intense Emotion) | [noccu]
+Duramente (Stirring Blood) | [noccu]
+Durandal (This Eve I Dedicate To You, My Lord) | [noccu]
+Gentildonna (Balliamo?) | [noccu]
+Hokko Tarumae (Our angel's homecoming) | [noccu]
+K.S.Miracle (The White Bird's Arabesque) | [noccu]
+Kitasan Black (Bounce chassé together) | [noccu]
+Matikanetannhauser (Evil Spiders, Begone!?) | [noccu]
+Mejiro Dober (A holy night for change) | [noccu]
+Mejiro McQueen (Give it a wallop, I do say!?) | [noccu]
+Mejiro Ramonu (Embers which dissolve winter) | [noccu]
+Mejiro Ryan (Choose, choose with all your heart) | [noccu]
+North Flight (Go! Fashionista!) | [noccu]
+Orfevre (Unconditional Subjugation) | [noccu]
+Rhein Kraft (A Tiara-shaped Ley Line) | [noccu]
+Royce and Royce (Perfection is composable!) | [noccu]
+Sakura Bakushin O (Grateful Gratitude! Cherry Blossom Flurry!!) | [noccu]
+Satono Diamond (Wishes diverse as flowers held within) | [noccu]
+Sounds of Earth (A melody in brillante with you) | [noccu]
+Sounds of Earth (Ensemble of Earth and Us) | [noccu]
+Tanino Gimlet (To Polish Gjallarhorn) | [noccu]
+Timeless Icons (Into the future!) | [noccu]
+Tosen Jordan (Time flies) | [noccu]
+Tsurugi Ryoka (The Sparkles We Create) | [noccu]
+Verxina (Eldest sister's trouble?) | [noccu]
+Vivlos (Satisfied Winning Smile) | [noccu]
+Winning Ticket (Two Little Smiles) | [noccu]
+Yaeno Muteki (Preserving the wonder in her eyes) | [noccu]
+Yamanin Zephyr (On the Winds) | [noccu]
+
 
 # Images
 Image editors include: rekoiru, [KevinVG207], [nem].  
