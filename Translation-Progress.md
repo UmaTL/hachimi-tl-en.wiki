@@ -199,7 +199,7 @@ Vodka | Complete, Exists (Removed by request) | MTL, Anonymous Raccoon
 Yaeno Muteki | Complete | [LotoDS]
 Yamanin Zephyr | Complete | [Director Kok]
 Win Variation | In Progress | [kanade]
-Wonder Acute | Stalled | [Riersa]
+Wonder Acute | Complete | [Chiwawa]
 Zenno Rob Roy | Complete | [LotoDS]
 
 
