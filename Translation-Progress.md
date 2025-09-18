@@ -394,6 +394,7 @@ DRAMATIC JOURNEY | Complete | [Kasey]
 [*EMPRESS GAME*](https://youtu.be/PBUINUFJuvE) | Complete | [SakimoriChan]
 Everlasting BEATS | Complete | [noccu]
 Gaze on Me! | Complete | [noccu] + [COSMET]
+Gift | Complete | chron
 [Girls Legend U][noccu-lyrics] | Complete | [noccu] (Edited slightly based on tl by [COSMET])
 Glorious Moment! | Complete | TR
 [*GOCHISO様*](https://youtu.be/RaJtHir_q3g) | Complete | [Kasey]
