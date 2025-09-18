@@ -25,9 +25,9 @@ Complete | All the relevant content is available in English.
 name | progress | translator
 --- | --- | ---
 Main story Vol. 1 Ch 1 | Complete | [CatNipHoarder] & [Holo]
-Main story Vol. 1 Ch 2 | Complete | [Hades of Games]
-Main story Vol. 1 Ch 3 | Complete | [Hades of Games]
-Main story Vol. 1 Ch 4 | Complete | [Hades of Games]
+Main story Vol. 1 Ch 2 | Complete | Cygames (global)
+Main story Vol. 1 Ch 3 | Complete | Cygames (global)
+Main story Vol. 1 Ch 4 | Complete | Cygames (global)
 Main story Vol. 1 Ch 5 | Complete | [LotoDS]
 Main story Vol. 1 Finale (Ch 6): Opening | Complete | [LotoDS]
 Main story Vol. 1 Finale (Ch 6): Conclusion | Complete | [LotoDS]
@@ -46,7 +46,7 @@ Half Anniversary Story | Complete | [CatNipHoarder] & [Holo]
 name | progress | translator
 --- | --- | ---
 Chase Your Dreams! | |
-Brand-New Friend | Complete | [Hades of Games] (ep 1-2, 5-8, 4 (missing parts)), [Vacxy] (ep 3, 4 (partial)) + [noccu] (slight edit)
+Brand-New Friend | Complete | Cygames (global)
 Blooming Maiden's June Pride | |
 Fantasy World Uma Nest | |
 Umamusume Summer Story | |
