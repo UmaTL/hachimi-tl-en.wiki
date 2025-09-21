@@ -206,7 +206,7 @@ Air Shakur | Complete | MTL (contributed by CryDuringItAll)
 Daiwa Scarlet | Complete | MTL (contributed by Korgi)
 Eishin Flash | Complete | MTL
 Gold City | Complete | MTL (contributed by CryDuringItAll)
-Gold Ship | Complete | noccu (5/120) (Commissioned by FragmentalSolstice),<br> MTL (contributed by CryDuringItAll)
+Gold Ship | Complete | noccu (5/120)<br>MTL | Commissioned by FragmentalSolstice<br>Contributed by CryDuringItAll
 Haru Urara | In progress, Complete | [Nephiro] (3/129), MTL
 King Halo | Complete | MTL
 Manhattan Cafe | Complete | MTL
@@ -334,8 +334,8 @@ idx | name (short) | progress | translator
 # Cards
 
 ## Career Events
-name | progress | translator
---- | --- | ---
+name | progress | translator | note
+--- | --- | --- | ---
 Admire Groove (Tranquil Realm of Frozen Crystals) | Complete | [Chiwawa]
 Stay Gold (Whimsical Luminous Sky Wanderer) | Complete | [Chiwawa]
 Still in Love (Devilish Whispers) | In Progress | [noccu] | [Community funding goal](https://ko-fi.com/noccyu/goal?g=0)
@@ -374,7 +374,7 @@ Satono Diamond (Wishes diverse as flowers held within) | [noccu]
 Sounds of Earth (A melody in brillante with you) | [noccu]
 Sounds of Earth (Ensemble of Earth and Us) | [noccu]
 Stay Gold (Whimsical Luminous Sky Wanderer) | [Chiwawa]
-Still in Love (Devilish Whispers) | In Progress | [noccu] | [Community funding goal](https://ko-fi.com/noccyu/goal?g=0)
+Still in Love (Devilish Whispers) | [noccu] | Planned. [Community funding goal](https://ko-fi.com/noccyu/goal?g=0)
 Tanino Gimlet (To Polish Gjallarhorn) | [noccu]
 Timeless Icons (Into the future!) | [noccu]
 Tosen Jordan (Time flies) | [noccu]
