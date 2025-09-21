@@ -447,6 +447,7 @@ BLOW my GALE | Complete | [noccu]
 [*BRIGHTEST HEART*](https://youtu.be/1qXNXEcWTqA) | Complete | [Chiwawa]
 [*Can't I Be No. 1?*](https://youtu.be/sMOURFjwP8U) | Complete | [Chiwawa]
 [*Chototsumoushin Kibaku-chuu!!*](https://youtu.be/wHBeqJ-2Ejk) | Complete | [Kasey]
+Colorful Phantasia | Complete | [LotoDS]
 *Daisuki no Takarabako* | Stalled | [noccu]☆
 [*Dear My Dream*](https://youtu.be/uUbfo0NbV1o) | Complete | [kanade]
 DRAMATIC JOURNEY | Complete | [Kasey]
