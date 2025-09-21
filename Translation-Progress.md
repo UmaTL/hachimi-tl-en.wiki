@@ -43,8 +43,8 @@ Half Anniversary Story | Complete | [CatNipHoarder] & [Holo]
 
 
 # Event Stories
-name | progress | translator
---- | --- | ---
+name | progress | translator | note
+--- | --- | --- | ---
 Chase Your Dreams! | |
 Brand-New Friend | Complete | Cygames (global)
 Blooming Maiden's June Pride | |
@@ -53,9 +53,9 @@ Umamusume Summer Story | |
 Make up in Halloween！ | Complete | [CatNipHoarder] & [Holo]
 The Sounds of Autumn | Complete | [UmaTL] (Anonymous Panda)☆
 Miracles of the Holy Night | Complete | [CatNipHoarder] & [Holo]
-Blossoming New Year's Karuta Contest | Complete, In progress | MTL, [noccu]☆
+Blossoming New Year's Karuta Contest | Complete<br>In progress | MTL<br>[noccu]☆
 Patisserie Grandeur | Complete | [noccu]
-Flapping Run-up | Complete | [Hades of Games]
+Flapping Run-up | Complete | [Hades of Games] | MTL edit
 Tonight at the Ligne Droite | Complete | Anonymous Reindeer
 Roar, Tracen Academy Cheerleading Squad! | Complete | [LotoDS]
 The Promised Time: Silks & Three Riddles | Complete | MTL
@@ -64,15 +64,15 @@ Super Smashing☆Summer Vacation | Stalled | Anonymous Reindeer
 Wings of Iron: Hazy Tales | Complete | [noccu]
 Days in a Flash | Complete | [Kuwaiden] + [noccu] (preview)
 Intertwined Memories, Galloping Emotions | Complete | [UmaTL] (noccu)
-Illuminate the Heart | Complete, Exists (Removed by request) | MTL, Anonymous Raccoon
-Happy new future ～Bonds dyed in the sunrise～ | Complete, In progress | MTL + [noccu] (preview), [noccu]☆
+Illuminate the Heart | Complete<br>Exists (Removed by request) | MTL<br>Anonymous Raccoon
+Happy new future ～Bonds dyed in the sunrise～ | Complete<br>In progress | MTL, [noccu] (preview)<br>[noccu]☆
 Sweet Memory ♥ Teatime | Complete | [noccu]
 Leap into a New World! | Complete | [yumeimi](https://www.reddit.com/user/yumeimi/), [noccu] (preview)
 Wherefore I adore you | Stalled | [noccu] (preview)
 Ingenious!? Spring Festival! Dodgeball Fury! | Stalled | [noccu] (preview) + [UmaTL] (Anonymous Panda)☆
 An Oath to My Dear Challengers | Stalled | [noccu] (preview)
 #summer #besties | Complete | [Jimoori]
-Summer's Sunlight Fades to Blue | In progress, Exists | [UmaTL] (noccu)☆, [Bern]
+Summer's Sunlight Fades to Blue | In progress<br>Exists | [UmaTL] (noccu)☆<br>[Bern]
 Tapestry of Farewells Everlasting | Complete | [UmaTL] (Anonymous Panda)
 As the Leaves Rust, Feelings Blossom | Complete | [UmaTL] (Anonymous Panda)
 A Gleaming Mejiro Gala | In Progress | [Chiwawa]
@@ -86,32 +86,32 @@ Gazing at the Harvest Moon With You | Complete | [fling]
 Slapstick Crash! |  |
 Gather and Sing, Stars of the Sky | Complete | [fling]
 Phantasmagoria: Phantom Step | Exists | [Bern]
-The Painted Dragon Heralds Dawn | chron + [washedhorse]
+The Painted Dragon Heralds Dawn | Complete | chron + [washedhorse]
 Words, Hearts, Resonate | Complete | [fling]
-The rest up to 2022/07/08 | Complete | MTL (contributed by Korgi)
+The rest up to 2022/07/08 | Complete | MTL | Contributed by Korgi
 
 
 # Characters
 ## Bond Stories
 name | progress | translator | note
 --- | --- | --- | ---
-All not listed up to 2022/07/08 | Complete | MTL (contributed by Korgi)
+All not listed up to 2022/07/08 | Complete | MTL | Contributed by Korgi
 Admire Vega | Complete | [CatNipHoarder] & [Holo]
 Air Shakur | Complete | [fling]
 Agnes Digital | Complete | [fling]
 Agnes Tachyon | Complete | [Ren] (ep 1), [noccu] + [xct] (ep 2-3), [xct] (ep 4-7)
-Air Shakur | Complete | MTL (contributed by CryDuringItAll)
+Air Shakur | Complete | MTL | Contributed by CryDuringItAll
 Air Groove | Complete | [burritoblaster]
 Aston Machan | Exists (Removed by request) | [Snep]
-Biwa Hayahide | Complete | MTL (contributed by CryDuringItAll)
+Biwa Hayahide | Complete | MTL | Contributed by CryDuringItAll
 Bubble Gum Fellow | Complete | [LotoDS]
 Calstone Light O | Stalled | [kanade] (ep 1-4)
 Cesario | Complete | [LotoDS]
-Cheval Grand | Exists (MTL edit?), Complete | Naellza, [Chiwawa]
+Cheval Grand | Exists <br>Complete | Naellza<br>[Chiwawa] | MTL edit?<br>-
 Copano Rickey | Complete | [LotoDS]
 Curren Chan | Complete | [CatNipHoarder] & [Holo]
 Daitaku Helios | Complete | [LotoDS]
-Daiwa Scarlet | Complete | [XiantheMiguel] (commissioned by AhriParty)
+Daiwa Scarlet | Complete | [XiantheMiguel] | Commissioned by AhriParty
 Daiichi Ruby | Complete | [Riersa]
 Dream Journey | Complete | [LotoDS]
 Durandal | Complete | [LotoDS]
@@ -121,18 +121,18 @@ Fine Motion | Complete | [LotoDS]
 Fuji Kiseki | Complete | [Kasey]
 Furioso | Complete | [LotoDS]
 Gentildonna | Complete | [LotoDS]
-Gold City | Complete | [Hades of Games]
-Gold Ship | Complete, Stalled | MTL, UmaTL☆
+Gold City | Complete | [Hades of Games] | MTL edit
+Gold Ship | Complete<br>Stalled | MTL<br>UmaTL☆
 Gran Alegria | Complete | [LotoDS]
 Grass Wonder | Complete | [LotoDS]
-Haru Urara | Complete, In progress | [Vacxy] (ep 1) + MTL (rest), [xct]
+Haru Urara | Complete<br>In progress | [Vacxy] (ep 1) + MTL (rest)<br>[xct]
 Hishi Amazon | Complete | [UmaTL] ([noccu])☆
 Hishi Miracle | Complete | [LotoDS]
 Hokko Tarumae | Complete | [Riersa] (MTL edit)
 Ikuno Dictus | Stalled | [kanade] (ep 1-4)
 Inari One | Complete | [LotoDS]
 Ines Fujin | Complete | [noccu]
-Jungle Pocket | Stalled, Stalled | Naellza, [Bern] (ep 1-4)
+Jungle Pocket | Stalled<br>Stalled | Naellza<br>[Bern] (ep 1-4)
 Katsuragi Ace | Complete | [LotoDS]
 Kawakami Princess | Complete | [Director Kok]
 King Halo | Complete | [burritoblaster]
@@ -150,18 +150,18 @@ Mejiro Dober | Complete | [LotoDS]
 Mejiro McQueen | Complete | [UmaTL] (bocchi)
 Mejiro Palmer | Complete | [UmaTL] (bocchi)☆
 Mejiro Ramonu | Complete | [LotoDS]
-Mejiro Ryan | Complete | MTL (contributed by CryDuringItAll)
+Mejiro Ryan | Complete | MTL | Contributed by CryDuringItAll
 Mihono Bourbon | Complete | [KevinVG207]
 Mr. C.B. | Exists (files lost) | [kanade]
-Nakayama Festa | Stalled, In progress | [Bern] (ep 1-3), Fia + [noccu] (edit)
-Narita Taishin | Complete | MTL (contributed by CryDuringItAll)
+Nakayama Festa | Stalled<br>In progress | [Bern] (ep 1-3)<br>Fia + [noccu] (edit)
+Narita Taishin | Complete | MTL | Contributed by CryDuringItAll
 Narita Top Road | Complete | [LotoDS]
 Nice Nature | Complete | [xct]
 Neo Universe | Complete | [LotoDS]
 No Reason | In Progress | [Chiwawa]
 Orfevre | Complete | [LotoDS]
 Rhein Kraft | Complete | [LotoDS]
-Rice Shower | Exists, Complete | [Ben] (ep 1-4), [UmaTL] (bocchi)☆
+Rice Shower | Exists<br>Complete | [Ben] (ep 1-4)<br>[UmaTL] (bocchi)☆
 Sakura Bakushin O | Complete | [noccu]
 Sakura Chiyono O | Complete | [LotoDS]
 Sakura Laurel | Complete | [LotoDS]
@@ -174,13 +174,13 @@ Sirius Symboli | Exists | [Bern]
 Smart Falcon | Complete | [LotoDS]
 Special Week | Complete | Mann
 Still in Love | In Progress | [noccu] | [Community funding goal](https://ko-fi.com/noccyu/goal?g=0)
-Super Creek | In Progress, Complete | [DantheBoss] (ep 1-2), MTL
-Sweep Tosho | Stalled, Complete | FragmentalSolstice, MTL
+Super Creek | In Progress<br>Complete | [DantheBoss] (ep 1-2)<br>MTL
+Sweep Tosho | Stalled<br>Complete | FragmentalSolstice<br>MTL
 Symboli Kris S | Complete | [LotoDS]
 Symboli Rudolf | Complete | [UmaTL] (Anonymous Panda)
 Tap Dance City | Complete | [KevinVG207]
 Taiki Shuttle | Complete | [LotoDS]
-Tanino Gimlet | Stalled, Stalled | [UmaTL] (Anonymous Panda)☆ (ep 1-6), [Bern] (ep 1-4)
+Tanino Gimlet | Stalled<br>Stalled | [UmaTL] (Anonymous Panda)☆ (ep 1-6)<br>[Bern] (ep 1-4)
 TM Opera O | Complete | [UmaTL] (noccu)☆
 Tokai Teio | Complete | [CatNipHoarder] & [Holo]
 Transcend | Complete | [KevinVG207]
@@ -188,7 +188,7 @@ Twin Turbo | Complete| [Riersa]
 Tamamo Cross | Complete | [LotoDS]
 Verxina | Complete | [LotoDS]
 Vivlos | Complete | [LotoDS]
-Vodka | Complete, Exists (Removed by request) | MTL, Anonymous Raccoon
+Vodka | Complete<br>Exists (Removed by request) | MTL<br>Anonymous Raccoon
 Yaeno Muteki | Complete | [LotoDS]
 Yamanin Zephyr | Complete | [Director Kok]
 Win Variation | In Progress | [kanade]
@@ -199,24 +199,24 @@ Zenno Rob Roy | Complete | [LotoDS]
 ## Career Events
 name | progress | translator | note
 --- | --- | --- | ---
-All not listed up to 2022/07/08 | Complete | MTL (contributed by Korgi)
-Agnes Tachyon | Complete, In progress | MTL, [noccu]☆
+All not listed up to 2022/07/08 | Complete | MTL | Contributed by Korgi
+Agnes Tachyon | Complete<br>In progress | MTL<br>[noccu]☆
 Admire Vega | In progress | [noccu]☆
-Air Shakur | Complete | MTL (contributed by CryDuringItAll)
-Daiwa Scarlet | Complete | MTL (contributed by Korgi)
+Air Shakur | Complete | MTL | Contributed by CryDuringItAll
+Daiwa Scarlet | Complete | MTL | Contributed by Korgi
 Eishin Flash | Complete | MTL
-Gold City | Complete | MTL (contributed by CryDuringItAll)
+Gold City | Complete | MTL | Contributed by CryDuringItAll
 Gold Ship | Complete | noccu (5/120)<br>MTL | Commissioned by FragmentalSolstice<br>Contributed by CryDuringItAll
-Haru Urara | In progress, Complete | [Nephiro] (3/129), MTL
+Haru Urara | In progress<br>Complete | [Nephiro] (3/129)<br>MTL
 King Halo | Complete | MTL
 Manhattan Cafe | Complete | MTL
 Maruzensky | Complete | MTL
 Mihono Bourbon | Complete | MTL
-Narita Taishin | Complete | MTL (contributed by CryDuringItAll)
+Narita Taishin | Complete | MTL | Contributed by CryDuringItAll
 Oguri Cap | Complete | MTL
 Rice Shower | Complete | MTL
 Rudolph | Stalled | Anonymous Reindeer
-Sakura Bakushin O | Complete, Stalled, In progress | MTL, [Kasey] (100-306, 511-900)(88/133), [noccu]
+Sakura Bakushin O | Complete<br>Stalled<br>In progress | MTL<br>[Kasey] (100-306, 511-900)(88/133)<br>[noccu]
 Satono Crown | In progress | [UmaTL] (Anonymous Panda)☆
 Still in Love | In Progress | [noccu] | [Community funding goal](https://ko-fi.com/noccyu/goal?g=0)
 
@@ -227,7 +227,7 @@ Still in Love | In Progress | [noccu] | [Community funding goal](https://ko-fi.c
 
 name | progress | translator | note
 --- | --- | --- | ---
-All not listed up to 2023/01/01 | Complete | MTL (contributed by Korgi up to 2022/07/08)
+All not listed up to 2023/01/01 | Complete | MTL | Contributed by Korgi up to 2022/07/08
 Admire Vega | In progress | [UmaTL] (noccu)☆
 Agnes Tachyon | Complete | [nem] (bday duo 1-2)
 Aston Machan | Exists (Removed by request) | [Snep] (bday duo 1, bday trio 1)
@@ -247,7 +247,7 @@ Matikanetannhauser | Exists (Removed by request) | [Snep] (bday duo 1, bday trio
 Meisho Doto | Complete | [UmaTL] ([noob])☆ (normal)
 Mejiro McQueen | Complete | [UmaTL] ([noob])☆ (normal)
 Mejiro Ramonu | Complete | [UmaTL] ([noob])☆ (normal)
-Mihono Bourbon | In progress, In progress | [noccu] (solo 1), [KevinVG207] (birthday)
+Mihono Bourbon | In progress<br>In progress | [noccu] (solo 1)<br>[KevinVG207] (birthday)
 Mr. C.B. | Complete | [UmaTL] ([noob])☆ (normal)
 Narita Top Road | Complete | [UmaTL] ([noob])☆ (normal)
 Rice Shower | Complete | [UmaTL] (noccu)☆
@@ -276,7 +276,7 @@ Hokko Tarumae | Complete | [Riersa] (MTL edit)
 Ines Fujin | In progress | [noccu]☆
 Loves Only You | Stalled | [noccu] (4.5th anniv text)
 Mejiro Ardan | Complete | [Riersa] (MTL edit)
-Meisho Doto | Complete, In Progress | MTL, [Mini Fox]
+Meisho Doto | Complete<br>In Progress | MTL<br>[Mini Fox]
 Mejiro Dober | Complete | [Riersa] (MTL edit)
 Narita Taishin | Complete | [Riersa] (MTL edit)
 Rice Shower | Complete | [UmaTL] ([noob])☆
@@ -286,7 +286,7 @@ Tazuna | In Progress | [Nephiro] (5/78)
 Tokai Teio | Stalled | [noccu] (2/211 some event text)
 Twin Turbo | Complete | [noccu]
 Zenno Rob Roy | Complete | [Riersa] (MTL edit)
-All not listed up to 2022/07/08 | Complete | MTL (contributed by Korgi)
+All not listed up to 2022/07/08 | Complete | MTL | Contributed by Korgi
 
 
 # Career scenarios
@@ -339,11 +339,11 @@ name | progress | translator | note
 Admire Groove (Tranquil Realm of Frozen Crystals) | Complete | [Chiwawa]
 Stay Gold (Whimsical Luminous Sky Wanderer) | Complete | [Chiwawa]
 Still in Love (Devilish Whispers) | In Progress | [noccu] | [Community funding goal](https://ko-fi.com/noccyu/goal?g=0)
-Vodka (R, Tracen Academy) | Complete, Exists (Removed by request) | MTL, Anonymous Raccoon
-Vodka (SR, Annoying Observer) | Complete, Exists (Removed by request) | MTL, Anonymous Raccoon
-Vodka (SSR, Road of Vodka) | Complete, Exists (Removed by request) | MTL, Anonymous Raccoon
-Vodka (SSR, Heart Ignition!!) | Complete, Exists (Removed by request) | MTL, Anonymous Raccoon
-All not listed (Up to 2022/07/08) | Complete | MTL (contributed by redi up to 2021/12/30),<br> (contributed by Korgi up to 2022/07/08)
+Vodka (R, Tracen Academy) | Complete<br>Exists (Removed by request) | MTL<br>Anonymous Raccoon
+Vodka (SR, Annoying Observer) | Complete<br>Exists (Removed by request) | MTL<br>Anonymous Raccoon
+Vodka (SSR, Road of Vodka) | Complete<br>Exists (Removed by request) | MTL<br>Anonymous Raccoon
+Vodka (SSR, Heart Ignition!!) | Complete<br>Exists (Removed by request) | MTL<br>Anonymous Raccoon
+All not listed (Up to 2022/07/08) | Complete | MTL | Contributed by redi up to 2021/12/30<br>Contributed by Korgi up to 2022/07/08
 
 ## Stories (short episodes)
 name | translator | note
@@ -412,7 +412,7 @@ Short Stories | Complete | [noccu] (010, 014-015, 018), [Director Kok] (001-009,
 ## Collabs
 name | progress | translator
 --- | --- | ---
-KIRARI MAGIC SHOW | Complete, Stalled | MTL, [noccu] (intro)
+KIRARI MAGIC SHOW | Complete<br>Stalled | MTL<br>[noccu] (intro)
 
 ## Campaigns
 name | progress | translator
@@ -470,7 +470,7 @@ Next Frontier | Complete | [LotoDS]
 Never Looking Back | Complete | [COSMET]
 [*Nigekiri! Fallin’Love*](https://noccu.art/translations/lyrics/Umamusume/%E9%80%83%E3%81%92%E5%88%87%E3%82%8A%E3%81%A3%EF%BC%81Fallin%E2%80%99%20Love.txt) | Complete | [noccu]
 Pyoitto♪Hallelujah! | Complete | [Kasey]
-[*Rising Girl*](https://twitter.com/dorcarolle/status/1192625305795489792) | Complete, Stalled | [dorcarolle](https://twitter.com/dorcarolle), [noccu]
+[*Rising Girl*](https://twitter.com/dorcarolle/status/1192625305795489792) | Complete<br>Stalled | [dorcarolle](https://twitter.com/dorcarolle)<br>[noccu]
 Sasayaka na Inori | Complete | [Eight] (edited by [noccu] based in part on tl by [Solo])
 SHAKEROCK (Slapstick Clash insert) | Complete | [LotoDS]
 [TAILWIND](https://youtu.be/MFFQeEru65A) | Complete | [Snep]
@@ -508,9 +508,9 @@ Where not categorized separately.
 
 name | translator | note
 --- | --- | ---
-Horsegirl profile info | [noccu] (launch–2024/11, 2025/01—current), [UmaCafe] (2024/11–2024/12)
-Skill names | [Gametora] (launch–2022/06, 2024/11–2025/03) <br>[noccu] (2022/06–2022/11, 2023/04–2024/11, 2025/03–current) <br>[Gametora] + [noccu] (collab, 2022/11–2023/04) | A number of Gametora names have been edited.
-Skill descriptions | [Gametora] (~90%), [UmaTL] (~10%) | UmaTL's own translations (once 100%) have been stalled for a long time following multiple mass changes.
+Horsegirl profile info | [noccu]<br>[UmaCafe] | Launch–2024/11, 2025/01—current<br>2024/11–2024/12
+Skill names | [Gametora]<br>[noccu]<br>[Gametora] + [noccu] | Launch–2022/06, 2024/11–2025/03. A number have been edited.<br>2022/06–2022/11, 2023/04–2024/11, 2025/03–current<br>2022/11–2023/04
+Skill descriptions | [Gametora] (~90%)<br>[UmaTL] (~10%) | Roughly follows names timeframes.<br>UmaTL's were once at 100% but have been stalled<br>for a long time following multiple mass changes.
 All others up to 2025/10 | [noccu]
 
 Additionally, a few translations might be included from the Umamusume Wikis ([New](https://umamusu.wiki/Main_Page), [Old](https://umamusume.fandom.com/wiki/Uma_Musume_Wiki)).
