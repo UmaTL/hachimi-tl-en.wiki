@@ -86,6 +86,7 @@ Gazing at the Harvest Moon With You | Complete | [fling]
 Slapstick Crash! |  |
 Gather and Sing, Stars of the Sky | Complete | [fling]
 Phantasmagoria: Phantom Step | Exists | [Bern]
+The Painted Dragon Heralds Dawn | chron + [washedhorse]
 Words, Hearts, Resonate | Complete | [fling]
 The rest up to 2022/07/08 | Complete | MTL (contributed by Korgi)
 
@@ -100,8 +101,8 @@ name | progress | translator
 Omikuji | Complete | [noccu]
 
 # Character stories
-name | progress | translator
---- | --- | ---
+name | progress | translator | note
+--- | --- | --- | ---
 All not listed up to 2022/07/08 | Complete | MTL (contributed by Korgi)
 Admire Vega | Complete | [CatNipHoarder] & [Holo]
 Air Shakur | Complete | [fling]
@@ -180,7 +181,7 @@ Silence Suzuka | Complete | [LotoDS]
 Sirius Symboli | Exists | [Bern]
 Smart Falcon | Complete | [LotoDS]
 Special Week | Complete | Mann
-Still in Love | In Progress | [noccu]
+Still in Love | In Progress | [noccu] | [Community funding goal](https://ko-fi.com/noccyu/goal?g=0)
 Super Creek | In Progress, Complete | [DantheBoss] (ep 1-2), MTL
 Sweep Tosho | Stalled, Complete | FragmentalSolstice, MTL
 Symboli Kris S | Complete | [LotoDS]
@@ -246,8 +247,8 @@ idx | name (short) | progress | translator
 40/0011 | Full scenario | In progress | [noccu]
 
 ## Horsegirls
-name | progress | translator
---- | --- | ---
+name | progress | translator | note
+--- | --- | --- | ---
 All not listed up to 2022/07/08 | Complete | MTL (contributed by Korgi)
 Agnes Tachyon | Complete, In progress | MTL, [noccu]☆
 Admire Vega | In progress | [noccu]☆
@@ -267,23 +268,26 @@ Rice Shower | Complete | MTL
 Rudolph | Stalled | Anonymous Reindeer
 Sakura Bakushin O | Complete, Stalled, In progress | MTL, [Kasey] (100-306, 511-900)(88/133), [noccu]
 Satono Crown | In progress | [UmaTL] (Anonymous Panda)☆
+Still in Love | In Progress | [noccu] | [Community funding goal](https://ko-fi.com/noccyu/goal?g=0)
 
 ## Cards
 name | progress | translator
 --- | --- | ---
-All not listed (Up to 2022/07/08) | Complete | MTL (contributed by redi up to 30/12/2021),<br> (contributed by Korgi up to 2022/07/08)
+Admire Groove (Tranquil Realm of Frozen Crystals) | [Chiwawa]
+Stay Gold (Whimsical Luminous Sky Wanderer) | [Chiwawa]
 Vodka (R, Tracen Academy) | Complete, Exists (Removed by request) | MTL, Anonymous Raccoon
 Vodka (SR, Annoying Observer) | Complete, Exists (Removed by request) | MTL, Anonymous Raccoon
 Vodka (SSR, Road of Vodka) | Complete, Exists (Removed by request) | MTL, Anonymous Raccoon
 Vodka (SSR, Heart Ignition!!) | Complete, Exists (Removed by request) | MTL, Anonymous Raccoon
+All not listed (Up to 2022/07/08) | Complete | MTL (contributed by redi up to 2021/12/30),<br> (contributed by Korgi up to 2022/07/08)
 
 # Home Interactions
 > [!NOTE]  
 > These are split into Normal (solo, duo, trio), Birthday (duo, trio), and Special.  
 > As new interactions are sometimes added, this list might not be fully up to date. This is most likely to affect trio and birthday interactions.
 
-name | progress | translator
---- | --- | ---
+name | progress | translator | note
+--- | --- | --- | ---
 All not listed up to 2023/01/01 | Complete | MTL (contributed by Korgi up to 2022/07/08)
 Admire Vega | In progress | [UmaTL] (noccu)☆
 Agnes Tachyon | Complete | [nem] (bday duo 1-2)
@@ -312,6 +316,7 @@ Sakura Bakushin O | In progress | [Kasey]
 Sakura Laurel | Complete | [UmaTL] ([noob])☆ (normal)
 Shinko Windy | Stalled | [noccu] (solo 3)
 Sirius Symboli | Complete | [UmaTL] ([noob])☆ (normal)
+Still in Love | In Progress | [noccu] | [Community funding goal](https://ko-fi.com/noccyu/goal?g=0)
 Symboli Kris S | Complete | [UmaTL] ([noob])☆ (normal)
 Taiki Shuttle | Complete | [UmaTL] ([noob])☆ (normal)
 Tanino Gimlet | Complete | [UmaTL] ([noob])☆ (normal)
@@ -468,6 +473,7 @@ Additionally, a few translations might be included from the Umamusume Wikis ([Ne
 ## Card Stories
 name | translator | note
 --- | --- | ---
+Admire Groove (Tranquil Realm of Frozen Crystals) | [Chiwawa]
 Bamboo Memory (Burning!!) | [noccu]
 Biko Pegasus (Impawcable Hero) | [noccu]
 Cheval Grand (Over the Ocean) | [noccu]
@@ -492,6 +498,7 @@ Sakura Bakushin O (Grateful Gratitude! Cherry Blossom Flurry!!) | [noccu]
 Satono Diamond (Wishes diverse as flowers held within) | [noccu]
 Sounds of Earth (A melody in brillante with you) | [noccu]
 Sounds of Earth (Ensemble of Earth and Us) | [noccu]
+Stay Gold (Whimsical Luminous Sky Wanderer) | [Chiwawa]
 Tanino Gimlet (To Polish Gjallarhorn) | [noccu]
 Timeless Icons (Into the future!) | [noccu]
 Tosen Jordan (Time flies) | [noccu]
@@ -570,3 +577,4 @@ Various web shorts | [Tracen]
 [Bern]: https://www.youtube.com/@thiswillmakeyouloveagain
 [noccu-lyrics]: https://noccu.art/translations/lyrics/Umamusume
 [SakimoriChan]: https://www.youtube.com/@sakimorichanlyrics7977
+[washedhorse]: https://x.com/washedhorse
