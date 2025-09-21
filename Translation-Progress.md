@@ -90,17 +90,9 @@ The Painted Dragon Heralds Dawn | chron + [washedhorse]
 Words, Hearts, Resonate | Complete | [fling]
 The rest up to 2022/07/08 | Complete | MTL (contributed by Korgi)
 
-# Collab Events
-name | progress | translator
---- | --- | ---
-KIRARI MAGIC SHOW | Complete, Stalled | MTL, [noccu] (intro)
 
-# Campaigns
-name | progress | translator
---- | --- | ---
-Omikuji | Complete | [noccu]
-
-# Character stories
+# Characters
+## Bond Stories
 name | progress | translator | note
 --- | --- | --- | ---
 All not listed up to 2022/07/08 | Complete | MTL (contributed by Korgi)
@@ -204,49 +196,7 @@ Wonder Acute | Complete | [Chiwawa]
 Zenno Rob Roy | Complete | [LotoDS]
 
 
-# Training events
-
-## Scenarios
-name | progress | translator | Comment
---- | --- | --- | ---
-Shared events | Complete | [noccu]
-Intros (08/0xx) | Complete | [noccu] | Up to Island
-
-### URA
-idx | name (short) | progress | translator
---- | --- | --- | ---
-002 | Final start | Complete | Korgi (MTL edit)
-All not listed | up to 2022/07/08 | Complete | MTL (contributed by Korgi)
-
-### Aoharu
-idx | name (short) | progress | translator
---- | --- | --- | ---
-All not listed | up to 2022/07/08 | Complete | MTL (contributed by Korgi)
-
-### Make a New Track
-idx | name (short) | progress | translator
---- | --- | --- | ---
-08/004 | Campaign intro | Complete | [noccu]
-All not listed | up to 2022/07/08 | Complete | MTL (contributed by Korgi)
-249 | Nyan Nyan Island | Complete | [nem]
-259 | A sudden rain | Exists | [Snep]
-
-### Grand Live
-idx | name (short) | progress | translator
---- | --- | --- | ---
-All not listed | up to 2022/08/24 | Complete | MTL
-
-### U.A.F.
-idx | name (short) | progress | translator
---- | --- | --- | ---
-40/0007 | Full scenario | In progress | [UmaTL] (noccu)☆
-
-### Island
-idx | name (short) | progress | translator
---- | --- | --- | ---
-40/0011 | Full scenario | In progress | [noccu]
-
-## Horsegirls
+## Career Events
 name | progress | translator | note
 --- | --- | --- | ---
 All not listed up to 2022/07/08 | Complete | MTL (contributed by Korgi)
@@ -270,18 +220,7 @@ Sakura Bakushin O | Complete, Stalled, In progress | MTL, [Kasey] (100-306, 511-
 Satono Crown | In progress | [UmaTL] (Anonymous Panda)☆
 Still in Love | In Progress | [noccu] | [Community funding goal](https://ko-fi.com/noccyu/goal?g=0)
 
-## Cards
-name | progress | translator
---- | --- | ---
-Admire Groove (Tranquil Realm of Frozen Crystals) | [Chiwawa]
-Stay Gold (Whimsical Luminous Sky Wanderer) | [Chiwawa]
-Vodka (R, Tracen Academy) | Complete, Exists (Removed by request) | MTL, Anonymous Raccoon
-Vodka (SR, Annoying Observer) | Complete, Exists (Removed by request) | MTL, Anonymous Raccoon
-Vodka (SSR, Road of Vodka) | Complete, Exists (Removed by request) | MTL, Anonymous Raccoon
-Vodka (SSR, Heart Ignition!!) | Complete, Exists (Removed by request) | MTL, Anonymous Raccoon
-All not listed (Up to 2022/07/08) | Complete | MTL (contributed by redi up to 2021/12/30),<br> (contributed by Korgi up to 2022/07/08)
-
-# Home Interactions
+## Home Interactions
 > [!NOTE]  
 > These are split into Normal (solo, duo, trio), Birthday (duo, trio), and Special.  
 > As new interactions are sometimes added, this list might not be fully up to date. This is most likely to affect trio and birthday interactions.
@@ -324,6 +263,126 @@ Transcend | Complete | [KevinVG207]
 Twin Turbo | In progress | [UmaTL]☆
 Yaeno Muteki | Complete | [noccu] (solo 2) + MTL (rest)
 
+## System text (speech bubbles)
+name | progress | translator
+--- | --- | ---
+Curren Chan | Stalled | [noccu] (4.5th anniv text)
+Eishin Flash | Complete | MTL
+Fine Motion | Complete | [Riersa] (MTL edit)
+Fusaichi Pandora | Stalled | [noccu] (4.5th anniv text)
+Grass Wonder | In progress | [noccu] (67/220)
+Haru Urara | Complete | MTL
+Hokko Tarumae | Complete | [Riersa] (MTL edit)
+Ines Fujin | In progress | [noccu]☆
+Loves Only You | Stalled | [noccu] (4.5th anniv text)
+Mejiro Ardan | Complete | [Riersa] (MTL edit)
+Meisho Doto | Complete, In Progress | MTL, [Mini Fox]
+Mejiro Dober | Complete | [Riersa] (MTL edit)
+Narita Taishin | Complete | [Riersa] (MTL edit)
+Rice Shower | Complete | [UmaTL] ([noob])☆
+Sakura Bakushin O | Complete | [Kasey]
+Still in Love | Stalled | [noccu] (4.5th anniv text)
+Tazuna | In Progress | [Nephiro] (5/78)
+Tokai Teio | Stalled | [noccu] (2/211 some event text)
+Twin Turbo | Complete | [noccu]
+Zenno Rob Roy | Complete | [Riersa] (MTL edit)
+All not listed up to 2022/07/08 | Complete | MTL (contributed by Korgi)
+
+
+# Career scenarios
+## General
+name | progress | translator | Comment
+--- | --- | --- | ---
+Shared events | Complete | [noccu]
+Intros (08/0xx) | Complete | [noccu] | Up to Island
+
+## URA
+idx | name (short) | progress | translator
+--- | --- | --- | ---
+002 | Final start | Complete | Korgi (MTL edit)
+All not listed | up to 2022/07/08 | Complete | MTL (contributed by Korgi)
+
+## Aoharu
+idx | name (short) | progress | translator
+--- | --- | --- | ---
+All not listed | up to 2022/07/08 | Complete | MTL (contributed by Korgi)
+
+## Make a New Track
+idx | name (short) | progress | translator
+--- | --- | --- | ---
+08/004 | Campaign intro | Complete | [noccu]
+All not listed | up to 2022/07/08 | Complete | MTL (contributed by Korgi)
+249 | Nyan Nyan Island | Complete | [nem]
+259 | A sudden rain | Exists | [Snep]
+
+## Grand Live
+idx | name (short) | progress | translator
+--- | --- | --- | ---
+All not listed | up to 2022/08/24 | Complete | MTL
+
+## U.A.F.
+idx | name (short) | progress | translator
+--- | --- | --- | ---
+40/0007 | Full scenario | In progress | [UmaTL] (noccu)☆
+
+## Island
+idx | name (short) | progress | translator
+--- | --- | --- | ---
+40/0011 | Full scenario | In progress | [noccu]
+
+
+# Cards
+
+## Career Events
+name | progress | translator
+--- | --- | ---
+Admire Groove (Tranquil Realm of Frozen Crystals) | [Chiwawa]
+Stay Gold (Whimsical Luminous Sky Wanderer) | [Chiwawa]
+Vodka (R, Tracen Academy) | Complete, Exists (Removed by request) | MTL, Anonymous Raccoon
+Vodka (SR, Annoying Observer) | Complete, Exists (Removed by request) | MTL, Anonymous Raccoon
+Vodka (SSR, Road of Vodka) | Complete, Exists (Removed by request) | MTL, Anonymous Raccoon
+Vodka (SSR, Heart Ignition!!) | Complete, Exists (Removed by request) | MTL, Anonymous Raccoon
+All not listed (Up to 2022/07/08) | Complete | MTL (contributed by redi up to 2021/12/30),<br> (contributed by Korgi up to 2022/07/08)
+
+## Stories (short episodes)
+name | translator | note
+--- | --- | ---
+Admire Groove (Tranquil Realm of Frozen Crystals) | [Chiwawa]
+Bamboo Memory (Burning!!) | [noccu]
+Biko Pegasus (Impawcable Hero) | [noccu]
+Cheval Grand (Over the Ocean) | [noccu]
+Dantsu Flame (Working In & Shaping Up!) | [noccu]
+Duramente (A Pizzica of Intense Emotion) | [noccu]
+Duramente (Stirring Blood) | [noccu]
+Durandal (This Eve I Dedicate To You, My Lord) | [noccu]
+Gentildonna (Balliamo?) | [noccu]
+Hokko Tarumae (Our angel's homecoming) | [noccu]
+K.S.Miracle (The White Bird's Arabesque) | [noccu]
+Kitasan Black (Bounce chassé together) | [noccu]
+Matikanetannhauser (Evil Spiders, Begone!?) | [noccu]
+Mejiro Dober (A holy night for change) | [noccu]
+Mejiro McQueen (Give it a wallop, I do say!?) | [noccu]
+Mejiro Ramonu (Embers which dissolve winter) | [noccu]
+Mejiro Ryan (Choose, choose with all your heart) | [noccu]
+North Flight (Go! Fashionista!) | [noccu]
+Orfevre (Unconditional Subjugation) | [noccu]
+Rhein Kraft (A Tiara-shaped Ley Line) | [noccu]
+Royce and Royce (Perfection is composable!) | [noccu]
+Sakura Bakushin O (Grateful Gratitude! Cherry Blossom Flurry!!) | [noccu]
+Satono Diamond (Wishes diverse as flowers held within) | [noccu]
+Sounds of Earth (A melody in brillante with you) | [noccu]
+Sounds of Earth (Ensemble of Earth and Us) | [noccu]
+Stay Gold (Whimsical Luminous Sky Wanderer) | [Chiwawa]
+Tanino Gimlet (To Polish Gjallarhorn) | [noccu]
+Timeless Icons (Into the future!) | [noccu]
+Tosen Jordan (Time flies) | [noccu]
+Tsurugi Ryoka (The Sparkles We Create) | [noccu]
+Verxina (Eldest sister's trouble?) | [noccu]
+Vivlos (Satisfied Winning Smile) | [noccu]
+Winning Ticket (Two Little Smiles) | [noccu]
+Yaeno Muteki (Preserving the wonder in her eyes) | [noccu]
+Yamanin Zephyr (On the Winds) | [noccu]
+
 
 # Special Events
 
@@ -348,31 +407,15 @@ name | progress | translator
 Opening & Ending | Complete | [noccu]
 Short Stories | Complete | [noccu] (010, 014-015, 018), [Director Kok] (001-009, 011-013, 016-017, 019-25)
 
-
-# System text
+## Collabs
 name | progress | translator
 --- | --- | ---
-All not listed up to 2022/07/08 | Complete | MTL (contributed by Korgi)
-Curren Chan | Stalled | [noccu] (4.5th anniv text)
-Eishin Flash | Complete | MTL
-Fine Motion | Complete | [Riersa] (MTL edit)
-Fusaichi Pandora | Stalled | [noccu] (4.5th anniv text)
-Grass Wonder | In progress | [noccu] (67/220)
-Haru Urara | Complete | MTL
-Hokko Tarumae | Complete | [Riersa] (MTL edit)
-Ines Fujin | In progress | [noccu]☆
-Loves Only You | Stalled | [noccu] (4.5th anniv text)
-Mejiro Ardan | Complete | [Riersa] (MTL edit)
-Meisho Doto | Complete, In Progress | MTL, [Mini Fox]
-Mejiro Dober | Complete | [Riersa] (MTL edit)
-Narita Taishin | Complete | [Riersa] (MTL edit)
-Rice Shower | Complete | [UmaTL] ([noob])☆
-Sakura Bakushin O | Complete | [Kasey]
-Still in Love | Stalled | [noccu] (4.5th anniv text)
-Tazuna | In Progress | [Nephiro] (5/78)
-Tokai Teio | Stalled | [noccu] (2/211 some event text)
-Twin Turbo | Complete | [noccu]
-Zenno Rob Roy | Complete | [Riersa] (MTL edit)
+KIRARI MAGIC SHOW | Complete, Stalled | MTL, [noccu] (intro)
+
+## Campaigns
+name | progress | translator
+--- | --- | ---
+Omikuji | Complete | [noccu]
 
 
 # General
@@ -382,7 +425,7 @@ Tutorial (Group 00) | Complete | MTL (contributed by Korgi)
 Tutorial (Group 01) | Complete | [ericathyz](https://twitter.com/ericathyz) + [noccu] (missing + edits)
 
 
-# Lyrics / Songs / Lives
+# Lyrics
 Italics = Not in game, or no has no live performance.  
 Not all of these might be present in the patch data.
 
@@ -465,49 +508,10 @@ name | translator | note
 --- | --- | ---
 Horsegirl profile info | [noccu] (launch–2024/11, 2025/01—current), [UmaCafe] (2024/11–2024/12)
 Skill names | [Gametora] (launch–2022/06, 2024/11–2025/03) <br>[noccu] (2022/06–2022/11, 2023/04–2024/11, 2025/03–current) <br>[Gametora] + [noccu] (collab, 2022/11–2023/04) | A number of Gametora names have been edited.
-Skill descriptions | [Gametora] (~90%), [UmaTL] (~10%) | UmaTL's own translations (once 100%) have been stalled for a long time, following multiple mass changes.
+Skill descriptions | [Gametora] (~90%), [UmaTL] (~10%) | UmaTL's own translations (once 100%) have been stalled for a long time following multiple mass changes.
 All others up to 2025/10 | [noccu]
 
 Additionally, a few translations might be included from the Umamusume Wikis ([New](https://umamusu.wiki/Main_Page), [Old](https://umamusume.fandom.com/wiki/Uma_Musume_Wiki)).
-
-## Card Stories
-name | translator | note
---- | --- | ---
-Admire Groove (Tranquil Realm of Frozen Crystals) | [Chiwawa]
-Bamboo Memory (Burning!!) | [noccu]
-Biko Pegasus (Impawcable Hero) | [noccu]
-Cheval Grand (Over the Ocean) | [noccu]
-Dantsu Flame (Working In & Shaping Up!) | [noccu]
-Duramente (A Pizzica of Intense Emotion) | [noccu]
-Duramente (Stirring Blood) | [noccu]
-Durandal (This Eve I Dedicate To You, My Lord) | [noccu]
-Gentildonna (Balliamo?) | [noccu]
-Hokko Tarumae (Our angel's homecoming) | [noccu]
-K.S.Miracle (The White Bird's Arabesque) | [noccu]
-Kitasan Black (Bounce chassé together) | [noccu]
-Matikanetannhauser (Evil Spiders, Begone!?) | [noccu]
-Mejiro Dober (A holy night for change) | [noccu]
-Mejiro McQueen (Give it a wallop, I do say!?) | [noccu]
-Mejiro Ramonu (Embers which dissolve winter) | [noccu]
-Mejiro Ryan (Choose, choose with all your heart) | [noccu]
-North Flight (Go! Fashionista!) | [noccu]
-Orfevre (Unconditional Subjugation) | [noccu]
-Rhein Kraft (A Tiara-shaped Ley Line) | [noccu]
-Royce and Royce (Perfection is composable!) | [noccu]
-Sakura Bakushin O (Grateful Gratitude! Cherry Blossom Flurry!!) | [noccu]
-Satono Diamond (Wishes diverse as flowers held within) | [noccu]
-Sounds of Earth (A melody in brillante with you) | [noccu]
-Sounds of Earth (Ensemble of Earth and Us) | [noccu]
-Stay Gold (Whimsical Luminous Sky Wanderer) | [Chiwawa]
-Tanino Gimlet (To Polish Gjallarhorn) | [noccu]
-Timeless Icons (Into the future!) | [noccu]
-Tosen Jordan (Time flies) | [noccu]
-Tsurugi Ryoka (The Sparkles We Create) | [noccu]
-Verxina (Eldest sister's trouble?) | [noccu]
-Vivlos (Satisfied Winning Smile) | [noccu]
-Winning Ticket (Two Little Smiles) | [noccu]
-Yaeno Muteki (Preserving the wonder in her eyes) | [noccu]
-Yamanin Zephyr (On the Winds) | [noccu]
 
 
 # Images
@@ -517,6 +521,9 @@ For other images, see the relevant sections in this document.
 A number of images are script-generated from translation data.
 
 # Externals
+> [!WARNING]  
+> Translations of content not in game. Category can be incomplete and outdated.
+
 ## Anime
 name | translator | note
 --- | --- | ---
