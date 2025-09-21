@@ -264,8 +264,8 @@ Twin Turbo | In progress | [UmaTL]☆
 Yaeno Muteki | Complete | [noccu] (solo 2) + MTL (rest)
 
 ## System text (speech bubbles)
-name | progress | translator
---- | --- | ---
+name | progress | translator | note
+--- | --- | --- | ---
 Curren Chan | Stalled | [noccu] (4.5th anniv text)
 Eishin Flash | Complete | MTL
 Fine Motion | Complete | [Riersa] (MTL edit)
@@ -281,7 +281,7 @@ Mejiro Dober | Complete | [Riersa] (MTL edit)
 Narita Taishin | Complete | [Riersa] (MTL edit)
 Rice Shower | Complete | [UmaTL] ([noob])☆
 Sakura Bakushin O | Complete | [Kasey]
-Still in Love | Stalled | [noccu] (4.5th anniv text)
+Still in Love | Stalled | [noccu] (4.5th anniv text) | [Community funding goal](https://ko-fi.com/noccyu/goal?g=0)
 Tazuna | In Progress | [Nephiro] (5/78)
 Tokai Teio | Stalled | [noccu] (2/211 some event text)
 Twin Turbo | Complete | [noccu]
@@ -338,6 +338,7 @@ name | progress | translator
 --- | --- | ---
 Admire Groove (Tranquil Realm of Frozen Crystals) | [Chiwawa]
 Stay Gold (Whimsical Luminous Sky Wanderer) | [Chiwawa]
+Still in Love (Devilish Whispers) | In Progress | [noccu] | [Community funding goal](https://ko-fi.com/noccyu/goal?g=0)
 Vodka (R, Tracen Academy) | Complete, Exists (Removed by request) | MTL, Anonymous Raccoon
 Vodka (SR, Annoying Observer) | Complete, Exists (Removed by request) | MTL, Anonymous Raccoon
 Vodka (SSR, Road of Vodka) | Complete, Exists (Removed by request) | MTL, Anonymous Raccoon
@@ -373,6 +374,7 @@ Satono Diamond (Wishes diverse as flowers held within) | [noccu]
 Sounds of Earth (A melody in brillante with you) | [noccu]
 Sounds of Earth (Ensemble of Earth and Us) | [noccu]
 Stay Gold (Whimsical Luminous Sky Wanderer) | [Chiwawa]
+Still in Love (Devilish Whispers) | In Progress | [noccu] | [Community funding goal](https://ko-fi.com/noccyu/goal?g=0)
 Tanino Gimlet (To Polish Gjallarhorn) | [noccu]
 Timeless Icons (Into the future!) | [noccu]
 Tosen Jordan (Time flies) | [noccu]
@@ -517,7 +519,6 @@ Additionally, a few translations might be included from the Umamusume Wikis ([Ne
 # Images
 Image editors include: rekoiru, [KevinVG207], [nem].  
 Translators for 4koma include: [nem], [Kuwaiden], …  
-For other images, see the relevant sections in this document.
 A number of images are script-generated from translation data.
 
 # Externals
