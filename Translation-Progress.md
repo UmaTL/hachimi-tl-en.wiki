@@ -336,8 +336,8 @@ idx | name (short) | progress | translator
 ## Career Events
 name | progress | translator
 --- | --- | ---
-Admire Groove (Tranquil Realm of Frozen Crystals) | [Chiwawa]
-Stay Gold (Whimsical Luminous Sky Wanderer) | [Chiwawa]
+Admire Groove (Tranquil Realm of Frozen Crystals) | Complete | [Chiwawa]
+Stay Gold (Whimsical Luminous Sky Wanderer) | Complete | [Chiwawa]
 Still in Love (Devilish Whispers) | In Progress | [noccu] | [Community funding goal](https://ko-fi.com/noccyu/goal?g=0)
 Vodka (R, Tracen Academy) | Complete, Exists (Removed by request) | MTL, Anonymous Raccoon
 Vodka (SR, Annoying Observer) | Complete, Exists (Removed by request) | MTL, Anonymous Raccoon
