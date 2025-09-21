@@ -15,8 +15,9 @@ term | meaning
 Not listed | No progress, please contribute.
 Exists | Translation exists elsewhere (reason for not importing). Most commonly not contributed and video-only. Some of these might be added later.
 ~~Transferring~~ | ~~External translation is in the process of, or planned to be, imported.~~ (Deprecated)
-In progress | Translation work is planned or ongoing.
+In progress | Translation work is planned or ongoing. (currently available parts)
 Stalled | Translation was partial, paused, or cancelled. Currently done work might or might not be available in patch.
+Canceled | Translation was confirmed cancelled.
 Complete | All the relevant content is available in English.
 ~~Finished~~ | ~~Content satisfies this project's translation standards and style guide.~~ (Deprecated)
 
@@ -39,7 +40,7 @@ Half Anniversary Story | Complete | [CatNipHoarder] & [Holo]
 1.5th Anniversary Story | Complete | [CatNipHoarder] & [Holo]
 2nd Anniversary Story | Complete | [CatNipHoarder] & [Holo]
 2.5th Anniversary Story | Complete  | [CatNipHoarder] & [Holo]
-4.5th Anniversary Story | In Progress| [noccu]
+4.5th Anniversary Story | In Progress<br>In Progress| [noccu]<br>Moca
 
 
 # Event Stories
@@ -76,7 +77,7 @@ Summer's Sunlight Fades to Blue | In progress<br>Exists | [UmaTL] (noccu)☆<br>
 Tapestry of Farewells Everlasting | Complete | [UmaTL] (Anonymous Panda)
 As the Leaves Rust, Feelings Blossom | Complete | [UmaTL] (Anonymous Panda)
 A Gleaming Mejiro Gala | In Progress | [Chiwawa]
-Together with Everyone | In progress | [UmaTL] (Anonymous Panda)☆
+Together with Everyone | Cancelled | [UmaTL] (Anonymous Panda)☆
 Come On Down To Calming Koumian! |  |
 To You, My Dancing Orchid ～Let's dance now!～ | Complete | [Jimoori]
 Uprising: The Soldiers' Battle Cry | Complete | [Chiwawa] (tl) + [noccu] (tlc, edit)
@@ -125,7 +126,7 @@ Gold City | Complete | [Hades of Games] | MTL edit
 Gold Ship | Complete<br>Stalled | MTL<br>UmaTL☆
 Gran Alegria | Complete | [LotoDS]
 Grass Wonder | Complete | [LotoDS]
-Haru Urara | Complete<br>In progress | [Vacxy] (ep 1) + MTL (rest)<br>[xct]
+Haru Urara | Complete<br>Stalled | [Vacxy] (ep 1) + MTL (rest)<br>[xct]
 Hishi Amazon | Complete | [UmaTL] ([noccu])☆
 Hishi Miracle | Complete | [LotoDS]
 Hokko Tarumae | Complete | [Riersa] (MTL edit)
@@ -158,7 +159,7 @@ Narita Taishin | Complete | MTL | Contributed by CryDuringItAll
 Narita Top Road | Complete | [LotoDS]
 Nice Nature | Complete | [xct]
 Neo Universe | Complete | [LotoDS]
-No Reason | In Progress | [Chiwawa]
+No Reason | Complete | [Chiwawa]
 Orfevre | Complete | [LotoDS]
 Rhein Kraft | Complete | [LotoDS]
 Rice Shower | Exists<br>Complete | [Ben] (ep 1-4)<br>[UmaTL] (bocchi)☆
@@ -174,7 +175,7 @@ Sirius Symboli | Exists | [Bern]
 Smart Falcon | Complete | [LotoDS]
 Special Week | Complete | Mann
 Still in Love | In Progress | [noccu] | [Community funding goal](https://ko-fi.com/noccyu/goal?g=0)
-Super Creek | In Progress<br>Complete | [DantheBoss] (ep 1-2)<br>MTL
+Super Creek | Stalled<br>Complete | [DantheBoss] (ep 1-2)<br>MTL
 Sweep Tosho | Stalled<br>Complete | FragmentalSolstice<br>MTL
 Symboli Kris S | Complete | [LotoDS]
 Symboli Rudolf | Complete | [UmaTL] (Anonymous Panda)
@@ -200,14 +201,14 @@ Zenno Rob Roy | Complete | [LotoDS]
 name | progress | translator | note
 --- | --- | --- | ---
 All not listed up to 2022/07/08 | Complete | MTL | Contributed by Korgi
-Agnes Tachyon | Complete<br>In progress | MTL<br>[noccu]☆
+Agnes Tachyon | Complete<br>Cancelled | MTL<br>[noccu]☆ | -<br>Global.
 Admire Vega | In progress | [noccu]☆
 Air Shakur | Complete | MTL | Contributed by CryDuringItAll
 Daiwa Scarlet | Complete | MTL | Contributed by Korgi
 Eishin Flash | Complete | MTL
 Gold City | Complete | MTL | Contributed by CryDuringItAll
 Gold Ship | Complete | noccu (5/120)<br>MTL | Commissioned by FragmentalSolstice<br>Contributed by CryDuringItAll
-Haru Urara | In progress<br>Complete | [Nephiro] (3/129)<br>MTL
+Haru Urara | Stalled<br>Complete | [Nephiro] (3/129)<br>MTL
 King Halo | Complete | MTL
 Manhattan Cafe | Complete | MTL
 Maruzensky | Complete | MTL
@@ -217,7 +218,7 @@ Oguri Cap | Complete | MTL
 Rice Shower | Complete | MTL
 Rudolph | Stalled | Anonymous Reindeer
 Sakura Bakushin O | Complete<br>Stalled<br>In progress | MTL<br>[Kasey] (100-306, 511-900)(88/133)<br>[noccu]
-Satono Crown | In progress | [UmaTL] (Anonymous Panda)☆
+Satono Crown | Cancelled | [UmaTL] (Anonymous Panda)☆ | Completed, but files lost.
 Still in Love | In Progress | [noccu] | [Community funding goal](https://ko-fi.com/noccyu/goal?g=0)
 
 ## Home Interactions
@@ -233,13 +234,13 @@ Agnes Tachyon | Complete | [nem] (bday duo 1-2)
 Aston Machan | Exists (Removed by request) | [Snep] (bday duo 1, bday trio 1)
 Curren Chan | Complete | [noccu]
 Daiichi Ruby | Complete | [UmaTL] ([noob])☆ (normal)
-Espoir City | In progress | [KevinVG207] (birthday)
+Espoir City | Stalled | [KevinVG207] (birthday)
 Gold Ship | Complete | [noccu] (solo 1-2), MTL
 Hishi Amazon | Stalled | [noccu] (duo 2)
 Hishi Miracle | Complete | [UmaTL] ([noob])☆ (normal)
 Ines Fujin | In progress | [UmaTL] (noccu)☆
 K.S.Miracle | Complete | [UmaTL] ([noob])☆ (normal)
-King Halo | In progress | [KevinVG207] (birthday)
+King Halo | Stalled | [KevinVG207] (birthday)
 Kitasan Black | Stalled | [noccu] (solo 2)
 Maruzensky | Complete | [noccu]
 Marvelous Sunday | Complete | [UmaTL] ([noob])☆ (normal)
@@ -247,7 +248,7 @@ Matikanetannhauser | Exists (Removed by request) | [Snep] (bday duo 1, bday trio
 Meisho Doto | Complete | [UmaTL] ([noob])☆ (normal)
 Mejiro McQueen | Complete | [UmaTL] ([noob])☆ (normal)
 Mejiro Ramonu | Complete | [UmaTL] ([noob])☆ (normal)
-Mihono Bourbon | In progress<br>In progress | [noccu] (solo 1)<br>[KevinVG207] (birthday)
+Mihono Bourbon | Cancelled<br>Stalled | [noccu] (solo 1)<br>[KevinVG207] (birthday) | Global.<br>-
 Mr. C.B. | Complete | [UmaTL] ([noob])☆ (normal)
 Narita Top Road | Complete | [UmaTL] ([noob])☆ (normal)
 Rice Shower | Complete | [UmaTL] (noccu)☆
@@ -260,7 +261,7 @@ Symboli Kris S | Complete | [UmaTL] ([noob])☆ (normal)
 Taiki Shuttle | Complete | [UmaTL] ([noob])☆ (normal)
 Tanino Gimlet | Complete | [UmaTL] ([noob])☆ (normal)
 Transcend | Complete | [KevinVG207]
-Twin Turbo | In progress | [UmaTL]☆
+Twin Turbo | Stalled | [UmaTL]☆
 Yaeno Muteki | Complete | [noccu] (solo 2) + MTL (rest)
 
 ## System text (speech bubbles)
@@ -270,7 +271,7 @@ Curren Chan | Stalled | [noccu] (4.5th anniv text)
 Eishin Flash | Complete | MTL
 Fine Motion | Complete | [Riersa] (MTL edit)
 Fusaichi Pandora | Stalled | [noccu] (4.5th anniv text)
-Grass Wonder | In progress | [noccu] (67/220)
+Grass Wonder | Stalled | [noccu] (67/220) | Unlikely to continue due to global.
 Haru Urara | Complete | MTL
 Hokko Tarumae | Complete | [Riersa] (MTL edit)
 Ines Fujin | In progress | [noccu]☆
@@ -282,7 +283,7 @@ Narita Taishin | Complete | [Riersa] (MTL edit)
 Rice Shower | Complete | [UmaTL] ([noob])☆
 Sakura Bakushin O | Complete | [Kasey]
 Still in Love | Stalled | [noccu] (4.5th anniv text) | [Community funding goal](https://ko-fi.com/noccyu/goal?g=0)
-Tazuna | In Progress | [Nephiro] (5/78)
+Tazuna | Stalled | [Nephiro] (5/78)
 Tokai Teio | Stalled | [noccu] (2/211 some event text)
 Twin Turbo | Complete | [noccu]
 Zenno Rob Roy | Complete | [Riersa] (MTL edit)
@@ -431,15 +432,23 @@ Tutorial (Group 01) | Complete | [ericathyz](https://twitter.com/ericathyz) + [n
 Italics = Not in game, or no has no live performance.  
 Not all of these might be present in the patch data.
 
-name | progress | translator
---- | --- | ---
+name | progress | translator | note
+--- | --- | --- | ---
+[*#Can You Say I'm Cute?*](https://youtu.be/3l6dr2ZM2mM) | Complete | [Chiwawa]
+[*▷▷▷▶︎Hyper Ultra Turbo Booooost!*](https://youtu.be/A-XNswtC7Pw) | Complete | [Chiwawa]
+A Shining Silhouette | Complete | [kanade]
+[*Ashen Memoire*](https://youtu.be/9W4BigfkEUM) | Complete | [Chiwawa]
 Bakunetsu My Soul | Complete | [LotoDS]
 [Blaze][noccu-lyrics] | Complete | [noccu]
+[*Blooming at Dawn*](https://youtu.be/b5ecyN4TmLI) | Complete | [kanade]
 BLOW my GALE | Complete | [noccu]
 [*BoC-izm*](https://youtu.be/fMYkxixN5eM) | Complete | [Tracen] ([Chiwawa])
 [*Boukyaku Nite*](https://youtu.be/o400qsQ3vhY) | Complete | [Snep]
+[*BRIGHTEST HEART*](https://youtu.be/1qXNXEcWTqA) | Complete | [Chiwawa]
+[*Can't I Be No. 1?*](https://youtu.be/sMOURFjwP8U) | Complete | [Chiwawa]
 [*Chototsumoushin Kibaku-chuu!!*](https://youtu.be/wHBeqJ-2Ejk) | Complete | [Kasey]
 *Daisuki no Takarabako* | Stalled | [noccu]☆
+[*Dear My Dream*](https://youtu.be/uUbfo0NbV1o) | Complete | [kanade]
 DRAMATIC JOURNEY | Complete | [Kasey]
 [*EMPRESS GAME*](https://youtu.be/PBUINUFJuvE) | Complete | [SakimoriChan]
 Everlasting BEATS | Complete | [noccu]
@@ -447,9 +456,10 @@ Gaze on Me! | Complete | [noccu] + [COSMET]
 Gift | Complete | chron
 [Girls Legend U][noccu-lyrics] | Complete | [noccu] (Edited slightly based on tl by [COSMET])
 Glorious Moment! | Complete | TR
+[*Glory Eyes*](https://youtu.be/3qYb4z9xDzM) | Complete | [Tracen] ([Chiwawa])
 [*GOCHISO様*](https://youtu.be/RaJtHir_q3g) | Complete | [Kasey]
 [*Golshi Rap*][noccu-lyrics] | Complete | [noccu]
-[*GSK*](https://youtu.be/gIiudDdqxFI) | Complete | [Kasey]
+[*GSK*](https://youtu.be/gIiudDdqxFI) | Complete | [Kasey] + [Kuwaiden]
 [*Hat on your head!*][noccu-lyrics] | Complete | [noccu]☆
 [*Hashire Umamusume*](https://noccu.art/translations/lyrics/Umamusume/%E8%B5%B0%E3%82%8C%E3%82%A6%E3%83%9E%E5%A8%98.txt) | Complete | [noccu]
 *??? (Hishi Miracle)* | In progress | [Kuwaiden]
@@ -471,13 +481,15 @@ Never Looking Back | Complete | [COSMET]
 [*Nigekiri! Fallin’Love*](https://noccu.art/translations/lyrics/Umamusume/%E9%80%83%E3%81%92%E5%88%87%E3%82%8A%E3%81%A3%EF%BC%81Fallin%E2%80%99%20Love.txt) | Complete | [noccu]
 Pyoitto♪Hallelujah! | Complete | [Kasey]
 [*Rising Girl*](https://twitter.com/dorcarolle/status/1192625305795489792) | Complete<br>Stalled | [dorcarolle](https://twitter.com/dorcarolle)<br>[noccu]
+[*Roar of the Strongest*](https://youtu.be/B8mYAGPanhc) | Complete | [Chiwawa]
 Sasayaka na Inori | Complete | [Eight] (edited by [noccu] based in part on tl by [Solo])
 SHAKEROCK (Slapstick Clash insert) | Complete | [LotoDS]
+Super Suki ♡ Shuki Rush! | In progress<br>Complete | [noccu]<br>[kasey]
 [TAILWIND](https://youtu.be/MFFQeEru65A) | Complete | [Snep]
-*Tachiichi Zeroban! Juni ha Ichiban! (Smart Falcon)* | In progress | [Kasey]
+[*Tachiichi Zeroban! Juni ha Ichiban! (Smart Falcon)*](https://youtu.be/0cBQa4wm2zA) | Complete | [Kasey]
 Tracen Ondo | Complete | [Kasey]
 transforming | Complete | [LotoDS]
-Tucker's Workout Island | Complete | [noccu]
+Tucker's Grindin' Island | Complete<br>Complete | [noccu]<br>[Chiwawa] | Game version.<br> Full version.
 Umapyoi Densetsu | Complete | Anonymous Reindeer + [Karimenrider] (missing parts)
 U.M.A. New World | Complete | [LotoDS]
 UNLIMITED IMPACT | Complete | [noccu]
@@ -486,6 +498,7 @@ We are DREAMERS!! | Complete | TR
 winning the soul | Complete | [Kuun0]
 [*You know me*](https://youtu.be/ZRzLW_gOuKE) | Complete | [SakimoriChan]
 Yume wo Kakeru! | Complete | [SkySubs](https://skysubs.carrd.co/)
+[*ZOKZOK*](https://youtu.be/STjtQBJ27_E) | Complete | [Chiwawa]
 
 
 # UI
