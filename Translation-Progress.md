@@ -530,8 +530,8 @@ All others up to 2025/10 | [noccu]
 Additionally, a few translations might be included from the Umamusume Wikis ([New](https://umamusu.wiki/Main_Page), [Old](https://umamusume.fandom.com/wiki/Uma_Musume_Wiki)).
 
 
-# Images
-Image editors include: rekoiru, [KevinVG207], [nem].  
+# Images / Sprites
+Image editors include: rekoiru, [KevinVG207], [nem], [noccu].  
 Translators for 4koma include: [nem], [Kuwaiden], …  
 A number of images are script-generated from translation data.
 
