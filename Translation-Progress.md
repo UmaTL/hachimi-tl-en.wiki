@@ -69,7 +69,7 @@ Illuminate the Heart | Complete<br>Exists (Removed by request) | MTL<br>Anonymou
 Happy new future ～Bonds dyed in the sunrise～ | Complete<br>In progress | MTL, [noccu] (preview)<br>[noccu]☆
 Sweet Memory ♥ Teatime | Complete | [noccu]
 Leap into a New World! | Complete | [yumeimi](https://www.reddit.com/user/yumeimi/), [noccu] (preview)
-Wherefore I adore you | Stalled | [noccu] (preview)
+Wherefore I adore you | In progress | [noccu] (preview) + [washedhorse]
 Ingenious!? Spring Festival! Dodgeball Fury! | Stalled | [noccu] (preview) + [UmaTL] (Anonymous Panda)☆
 An Oath to My Dear Challengers | Stalled | [noccu] (preview)
 #summer #besties | Complete | [Jimoori]
@@ -86,8 +86,9 @@ Sunset-Lit Jugend by the Shore |  |
 Gazing at the Harvest Moon With You | Complete | [fling]
 Slapstick Crash! |  |
 Gather and Sing, Stars of the Sky | Complete | [fling]
-Phantasmagoria: Phantom Step | Exists | [Bern]
 The Painted Dragon Heralds Dawn | Complete | chron + [washedhorse]
+Phantasmagoria: Phantom Step | Exists | [Bern]
+Summer Days Graffiti (With You) | [dkaf]
 Words, Hearts, Resonate | Complete | [fling]
 The rest up to 2022/07/08 | Complete | MTL | Contributed by Korgi
 
@@ -104,6 +105,7 @@ Agnes Tachyon | Complete | [Ren] (ep 1), [noccu] + [xct] (ep 2-3), [xct] (ep 4-7
 Air Shakur | Complete | MTL | Contributed by CryDuringItAll
 Air Groove | Complete | [burritoblaster]
 Aston Machan | Exists (Removed by request) | [Snep]
+Bamboo Memory | In Progress | [venbert]
 Biwa Hayahide | Complete | MTL | Contributed by CryDuringItAll
 Bubble Gum Fellow | Complete | [LotoDS]
 Calstone Light O | Stalled | [kanade] (ep 1-4)
@@ -118,6 +120,7 @@ Dream Journey | Complete | [LotoDS]
 Durandal | Complete | [LotoDS]
 Eishin Flash | Complete | [noccu]
 El Condor Pasa | Complete | [UmaTL] (noccu)☆
+Espoir City | In progress | chron
 Fine Motion | Complete | [LotoDS]
 Fuji Kiseki | Complete | [Kasey]
 Furioso | Complete | [LotoDS]
@@ -133,7 +136,7 @@ Hokko Tarumae | Complete | [Riersa] (MTL edit)
 Ikuno Dictus | Stalled | [kanade] (ep 1-4)
 Inari One | Complete | [LotoDS]
 Ines Fujin | Complete | [noccu]
-Jungle Pocket | Stalled<br>Stalled | Naellza<br>[Bern] (ep 1-4)
+Jungle Pocket | Stalled<br>Stalled<br>In Progress | Naellza<br>[Bern] (ep 1-4)<br>[washedhorse]
 Katsuragi Ace | Complete | [LotoDS]
 Kawakami Princess | Complete | [Director Kok]
 King Halo | Complete | [burritoblaster]
@@ -154,7 +157,7 @@ Mejiro Ramonu | Complete | [LotoDS]
 Mejiro Ryan | Complete | MTL | Contributed by CryDuringItAll
 Mihono Bourbon | Complete | [KevinVG207]
 Mr. C.B. | Exists (files lost) | [kanade]
-Nakayama Festa | Stalled<br>In progress | [Bern] (ep 1-3)<br>Fia + [noccu] (edit)
+Nakayama Festa | Stalled<br>Complete | [Bern] (ep 1-3)<br>[Fia] (A few missing parts by [venbert] & [noccu])
 Narita Taishin | Complete | MTL | Contributed by CryDuringItAll
 Narita Top Road | Complete | [LotoDS]
 Nice Nature | Complete | [xct]
@@ -192,7 +195,7 @@ Vivlos | Complete | [LotoDS]
 Vodka | Complete<br>Exists (Removed by request) | MTL<br>Anonymous Raccoon
 Yaeno Muteki | Complete | [LotoDS]
 Yamanin Zephyr | Complete | [Director Kok]
-Win Variation | In Progress | [kanade]
+Win Variation | Cancelled (shion account lost)<br>In progress | [kanade]<br>[chiwawa]
 Wonder Acute | Complete | [Chiwawa]
 Zenno Rob Roy | Complete | [LotoDS]
 
@@ -239,6 +242,7 @@ Gold Ship | Complete | [noccu] (solo 1-2), MTL
 Hishi Amazon | Stalled | [noccu] (duo 2)
 Hishi Miracle | Complete | [UmaTL] ([noob])☆ (normal)
 Ines Fujin | In progress | [UmaTL] (noccu)☆
+Jungle Pocket | In progress | [bento]
 K.S.Miracle | Complete | [UmaTL] ([noob])☆ (normal)
 King Halo | Stalled | [KevinVG207] (birthday)
 Kitasan Black | Stalled | [noccu] (solo 2)
@@ -600,3 +604,7 @@ Various web shorts | [Tracen]
 [noccu-lyrics]: https://noccu.art/translations/lyrics/Umamusume
 [SakimoriChan]: https://www.youtube.com/@sakimorichanlyrics7977
 [washedhorse]: https://x.com/washedhorse
+[Fia]: https://www.tumblr.com/magicalgirlfia
+[venbert]: https://x.com/tmr416_
+[bento]: https://bentosandbox.tumblr.com
+[dkaf]: https://x.com/dkafsgdhh
