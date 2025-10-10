@@ -157,7 +157,7 @@ Mejiro Ramonu | Complete | [LotoDS]
 Mejiro Ryan | Complete | MTL | Contributed by CryDuringItAll
 Mihono Bourbon | Complete | [KevinVG207]
 Mr. C.B. | Exists (files lost) | [kanade]
-Nakayama Festa | Stalled<br>Complete | [Bern] (ep 1-3)<br>[Fia] (A few missing parts by [venbert] & [noccu])
+Nakayama Festa | Stalled<br>Complete | [Bern] (ep 1-3)<br>[Fia] + [venbert] (missing parts) + [noccu] (missing parts & localized edits)
 Narita Taishin | Complete | MTL | Contributed by CryDuringItAll
 Narita Top Road | Complete | [LotoDS]
 Nice Nature | Complete | [xct]
