@@ -242,7 +242,7 @@ Gold Ship | Complete | [noccu] (solo 1-2), MTL
 Hishi Amazon | Stalled | [noccu] (duo 2)
 Hishi Miracle | Complete | [UmaTL] ([noob])☆ (normal)
 Ines Fujin | In progress | [UmaTL] (noccu)☆
-Jungle Pocket | In progress | [bento]
+Jungle Pocket | Complete | [bento]
 K.S.Miracle | Complete | [UmaTL] ([noob])☆ (normal)
 King Halo | Stalled | [KevinVG207] (birthday)
 Kitasan Black | Stalled | [noccu] (solo 2)
