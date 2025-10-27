@@ -34,7 +34,7 @@ Main story Vol. 1 Finale (Ch 6): Opening | Complete | [LotoDS]
 Main story Vol. 1 Finale (Ch 6): Conclusion | Complete | [LotoDS]
 Main story Vol. 2 Opening Act | Complete | [LotoDS]
 Main story Vol. 2 Main Act | Complete | [LotoDS]
-Main story Vol. 2 Concluding Act | In Progress | [LotoDS]
+Main story Vol. 2 Concluding Act | Complete | [LotoDS]
 Half Anniversary Story | Complete | [CatNipHoarder] & [Holo]
 1st Anniversary Story | Complete | [CatNipHoarder] & [Holo]
 1.5th Anniversary Story | Complete | [CatNipHoarder] & [Holo]
@@ -99,11 +99,11 @@ name | progress | translator | note
 --- | --- | --- | ---
 All not listed up to 2022/07/08 | Complete | MTL | Contributed by Korgi
 Admire Vega | Complete | [CatNipHoarder] & [Holo]
-Air Shakur | Complete | [fling]
 Agnes Digital | Complete | [fling]
 Agnes Tachyon | Complete | [Ren] (ep 1), [noccu] + [xct] (ep 2-3), [xct] (ep 4-7)
-Air Shakur | Complete | MTL | Contributed by CryDuringItAll
 Air Groove | Complete | [burritoblaster]
+Air Shakur | Complete | [fling]
+Almond Eye | Planned<br>Planned | [noccu]<br>[LotoDS] | Pre-order.
 Aston Machan | Exists (Removed by request) | [Snep]
 Bamboo Memory | In Progress | [venbert]
 Biwa Hayahide | Complete | MTL | Contributed by CryDuringItAll
@@ -117,6 +117,7 @@ Daitaku Helios | Complete | [LotoDS]
 Daiwa Scarlet | Complete | [XiantheMiguel] | Commissioned by AhriParty
 Daiichi Ruby | Complete | [Riersa]
 Dream Journey | Complete | [LotoDS]
+Duramente | In progress | [LotoDS]
 Durandal | Complete | [LotoDS]
 Eishin Flash | Complete | [noccu]
 El Condor Pasa | Complete | [UmaTL] (noccu)☆
@@ -212,6 +213,7 @@ Eishin Flash | Complete | MTL
 Gold City | Complete | MTL | Contributed by CryDuringItAll
 Gold Ship | Complete | noccu (5/120)<br>MTL | Commissioned by FragmentalSolstice<br>Contributed by CryDuringItAll
 Haru Urara | Stalled<br>Complete | [Nephiro] (3/129)<br>MTL
+Jungle Pocket | In Progress | [bento]
 King Halo | Complete | MTL
 Manhattan Cafe | Complete | MTL
 Maruzensky | Complete | MTL
@@ -224,6 +226,7 @@ Rudolph | Stalled | Anonymous Reindeer
 Sakura Bakushin O | Complete<br>Stalled<br>In progress | MTL<br>[Kasey] (100-306, 511-900)(88/133)<br>[noccu]
 Satono Crown | Cancelled | [UmaTL] (Anonymous Panda)☆ | Completed, but files lost.
 Still in Love | In Progress | [noccu] | [Community funding goal](https://ko-fi.com/noccyu/goal?g=0)
+Verxina | In Progress | Oetmar
 
 ## Home Interactions
 > [!NOTE]  
