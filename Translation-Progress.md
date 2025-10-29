@@ -88,7 +88,7 @@ Slapstick Crash! |  |
 Gather and Sing, Stars of the Sky | Complete | [fling]
 The Painted Dragon Heralds Dawn | Complete | chron + [washedhorse]
 Phantasmagoria: Phantom Step | Exists | [Bern]
-Summer Days Graffiti (With You) | [dkaf]
+Summer Days Graffiti (With You) | Complete | [dkaf]
 Words, Hearts, Resonate | Complete | [fling]
 The rest up to 2022/07/08 | Complete | MTL | Contributed by Korgi
 
@@ -432,7 +432,7 @@ Omikuji | Complete | [noccu]
 # General
 name | progress | translator
 --- | --- | ---
-Tutorial (Group 00) | Complete | MTL (contributed by Korgi)
+Tutorial Short Intros (Group 00/0000) | Complete | Global (1-7) + Tenshou (8-11)
 Tutorial (Group 01) | Complete | [ericathyz](https://twitter.com/ericathyz) + [noccu] (missing + edits)
 
 
