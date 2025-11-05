@@ -82,7 +82,7 @@ Come On Down To Calming Koumian! |  |
 To You, My Dancing Orchid ～Let's dance now!～ | Complete | [Jimoori]
 Uprising: The Soldiers' Battle Cry | Complete | [Chiwawa] (tl) + [noccu] (tlc, edit)
 A Letter From the Baroque Pearl |  |
-Sunset-Lit Jugend by the Shore |  |
+Sunset-Lit Jugend by the Shore | In progress | [dkaf]
 Gazing at the Harvest Moon With You | Complete | [fling]
 Slapstick Crash! |  |
 Gather and Sing, Stars of the Sky | Complete | [fling]
