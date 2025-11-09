@@ -12,7 +12,7 @@ Before digging in, it is recommended to read the [translation guide](https://hac
 In most cases you should currently still use [ZokuZoku](https://hachimi.noccu.art/docs/translation-guide/using-zokuzoku.html).
 
 ## Story content
-The recommendation is to use [Legacy UmaTL tools](https://github.com/noccu/umamusu-translate).
+The recommendation is to use [Legacy UmaTL tools](https://github.com/noccu/umamusu-translate). It is preferred to contribute this content to the Legacy UmaTL repo, rather than the converted files to this hachimi-tl-en one.
 Check out how to set them up below!
 
 ## Images, textures, some UI parts
@@ -45,6 +45,11 @@ Examples further down.
 1. Run `src\extract.py -sid xxxxxx` to extract the files, if needed.
     - Be careful with your arguments. The script will extract **everything** that matches and can lead to 100s if not 1000s of files being written if you make a mistake.
 1. Run: `py src\edit_story.py -sid xxxxxx`.
+
+Use the `to_hachimi.py` script from the [releases](https://github.com/UmaTL/hachimi-tl-en/releases/tag/support) to convert the files to hachimi format to test in game.  
+You can also use the import.py script if you prefer, but it is not recommended as it modifies the actual game files.
+
+If you run into issues with any script, you can run it with `-h` to get basic help.
 
 ### Examples
 Special Week chara story: `-sid 041001`
