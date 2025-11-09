@@ -33,6 +33,8 @@ These are the most involved to deal with. Use the [toolset](https://github.com/n
     py -m pip install -r src\devreq.txt --find-links=wheels/ --prefer-binary
     ```
 1. Extract the content of [wheels.zip from releases](https://github.com/UmaTL/hachimi-tl-en/releases/tag/support) into the umatl\wheels folder.
+1. If you need a special font for your language, you'll have to replace the one in `src\data` and create a Unity AssetBundle with it to use in-game with Hachimi. Reference existing tl sources.
+    - Legacy UmaTL was not made with multilingual tl in mind, so some things might not work quite right. Check on the `replacer.json` and spell check functionality in particular when running into issues.
 
 ## Using Legacy UmaTL Editor Tools
 ⚠️ Always activate the venv (run `.venv\Scripts\activate.bat` in cmdline) before using UmaTL's tools.  
