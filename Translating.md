@@ -52,8 +52,8 @@ You can also use the import.py script if you prefer, but it is not recommended a
 If you run into issues with any script, you can run it with `-h` to get basic help.
 
 ### Examples
-Special Week chara story: `-sid 041001`
-All Maruzensky home interactions: `-t home -id 1004`
+- Special Week chara story: `-sid 041001`
+- All Maruzensky home interactions: `-t home -id 1004`
 
 ### Editor shortcuts
 Shortcut | Explanation
