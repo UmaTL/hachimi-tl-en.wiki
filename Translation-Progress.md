@@ -226,6 +226,7 @@ Rudolph | Stalled | Anonymous Reindeer
 Sakura Bakushin O | Complete<br>Stalled<br>In progress | MTL<br>[Kasey] (100-306, 511-900)(88/133)<br>[noccu]
 Satono Crown | Cancelled | [UmaTL] (Anonymous Panda)☆ | Completed, but files lost.
 Still in Love | In Progress | [noccu] | [Community funding goal](https://ko-fi.com/noccyu/goal?g=0)
+Transcend | In progress | [tarumizu]
 Verxina | In Progress | Oetmar
 
 ## Home Interactions
@@ -275,6 +276,7 @@ Yaeno Muteki | Complete | [noccu] (solo 2) + MTL (rest)
 ## System text (speech bubbles)
 name | progress | translator | note
 --- | --- | --- | ---
+Cheval Grand | In progress | [tarumizu]
 Curren Chan | Stalled | [noccu] (4.5th anniv text)
 Eishin Flash | Complete | MTL
 Fine Motion | Complete | [Riersa] (MTL edit)
@@ -293,6 +295,7 @@ Sakura Bakushin O | Complete | [Kasey]
 Still in Love | Stalled | [noccu] (4.5th anniv text) | [Community funding goal](https://ko-fi.com/noccyu/goal?g=0)
 Tazuna | Stalled | [Nephiro] (5/78)
 Tokai Teio | Stalled | [noccu] (2/211 some event text)
+Transcend | In progress | [tarumizu]
 Twin Turbo | Complete | [noccu]
 Zenno Rob Roy | Complete | [Riersa] (MTL edit)
 All not listed up to 2022/07/08 | Complete | MTL | Contributed by Korgi
