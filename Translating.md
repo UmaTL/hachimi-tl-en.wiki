@@ -1,1 +1,34 @@
-Moved. Check out the full [translation guide](https://hachimi.noccu.art/docs/translation-guide/welcome.html).
+# Translating
+Check out the [Hachimi translation guide](https://hachimi.noccu.art/docs/translation-guide/welcome.html) to understand Hachimi's format and how to install and use the tools to create translations.
+
+## UmaTL guide
+Wish to contribute translations to UmaTL? Please familiarize yourself with these aspects.  
+I don't have the time to write and format a full guide currently, so here are a few random points to keep in mind.
+Some of these have or will receive automatic implementation through the (legacy) UmaTL tools.
+
+When working on UI, MDB, tutorials, or other general content, you are expected to follow UmaTL's standards.  
+Stand-alone dialogue and other "story" content is usually given more flexibility to accommodate the wide range of translators. It is still preferred and requested that you follow UmaTL's standards, however.
+
+⚠️ Please do not translate or copy content already or soon-to-be available in global. This will be imported programmatically or otherwise available at some point.
+
+### General
+- UmaTL ~~unfortunately~~ uses American English because it's the more common international one and many of the earliest translations were created this way. 
+  - Note: the legacy tools' spell checker uses British, this is a known "issue".
+  - Units are not converted and follow SI representations guidelines. Ideally use a thin space for numeral grouping.
+- Numbers should be written out in most cases as per common style guides for media.
+- Translations should feel natural and fit the character. Don't be afraid to adjust text as needed to achieve this.
+  - The legacy tools include style notes for some characters. Feel free to add your own. Edits of existing ones should be discussed.
+- Honorifics are dropped. Let context and speech style indicate.
+- Special symbols (♪, ☆, etc) in dialogue are treated as punctuation. Notably, they replace periods in the absence of other punctuation.
+
+### Terms
+- "Horsegirl" is the standard. This will be enforced for some types of content.
+- Skill descriptions use very standardized wording. Reference the latest ones. Full guide later maybe.
+- In dialogue, follow terms used by non-dialogue content (eg. UI) where applicable.
+
+### Formatting
+- Line break bias is top-heavy and generally ignores original newlines.
+- Prevent single words before/after punctuation at line start/end where possible.
+- En/em dashes use spaces on both sides unless used for interruptions.
+- Ellipsis are followed by a space when used *inside* a sentence. As lead in and out, they do not. (this is a recent change)
+- S-Stuttering at the start of a sentence re-capitalizes the word.
