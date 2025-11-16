@@ -1,4 +1,3 @@
-# Translating
 Check out the [Hachimi translation guide](https://hachimi.noccu.art/docs/translation-guide/welcome.html) to understand Hachimi's format and how to install and use the tools to create translations.
 
 ## UmaTL guide
