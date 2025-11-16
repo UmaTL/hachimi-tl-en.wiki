@@ -20,6 +20,8 @@ Stand-alone dialogue and other "story" content is usually given more flexibility
   - The legacy tools include style notes for some characters. Feel free to add your own. Edits of existing ones should be discussed.
 - Honorifics are dropped. Let context and speech style indicate.
 - Special symbols (♪, ☆, etc) in dialogue are treated as punctuation. Notably, they replace periods and commas in the absence of other punctuation.
+- Onomatopoeia are preferred to be "natural" over "descriptors". Prefer following the audio.
+- Elongated words (often with usage of ー) should elongate vowels wherever fitting.
 
 ### Terms
 - "Horsegirl" is the standard. This will be enforced for some types of content.
@@ -28,8 +30,11 @@ Stand-alone dialogue and other "story" content is usually given more flexibility
 
 ### Formatting
 - Line break bias is top-heavy and generally ignores original newlines.
-- Prevent single words before/after punctuation at line start/end where possible.
-- En/em dashes use spaces on both sides unless used for interruptions.
+- Where possible, prevent line breaks:
+  - Within semantic units, after articles, etc.
+  - After ellipsis that don't end the sentence.
+  - Orphaning single words with line breaks, including through punctuation.
+- En/em dashes use a single space on both sides unless used for interruptions.
 - Ellipsis are followed by a space when used *inside* a sentence. As lead in and out, they do not. 
   - This is a recent change.
 - S-Stuttering at the start of a sentence re-capitalizes the word. Also applies when using ellipsis (Wh… What).
