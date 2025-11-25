@@ -88,7 +88,7 @@ Slapstick Crash! |  |
 Gather and Sing, Stars of the Sky | Complete | [fling]
 The Painted Dragon Heralds Dawn | Complete | chron + [washedhorse]
 Phantasmagoria: Phantom Step | Exists | [Bern]
-Summer Days Graffiti (With You) | Complete | [dkaf]
+Summer Days Graffiti (With You) | Complete | [dkaf] + [noccu] (edit)
 Words, Hearts, Resonate | Complete | [fling]
 The rest up to 2022/07/08 | Complete | MTL | Contributed by Korgi
 
