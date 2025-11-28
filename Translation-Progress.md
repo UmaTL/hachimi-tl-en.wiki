@@ -69,7 +69,7 @@ Illuminate the Heart | Complete<br>Exists (Removed by request) | MTL<br>Anonymou
 Happy new future ～Bonds dyed in the sunrise～ | Complete<br>In progress | MTL, [noccu] (preview)<br>[noccu]☆
 Sweet Memory ♥ Teatime | Complete | [noccu]
 Leap into a New World! | Complete | [yumeimi](https://www.reddit.com/user/yumeimi/), [noccu] (preview)
-Wherefore I adore you | In progress | [noccu] (preview) + [washedhorse]
+Wherefore I adore you | Complete  | [noccu] (preview) + [washedhorse] + chron
 Ingenious!? Spring Festival! Dodgeball Fury! | Stalled | [noccu] (preview) + [UmaTL] (Anonymous Panda)☆
 An Oath to My Dear Challengers | Stalled | [noccu] (preview)
 #summer #besties | Complete | [Jimoori]
@@ -121,7 +121,7 @@ Duramente | In progress | [LotoDS]
 Durandal | Complete | [LotoDS]
 Eishin Flash | Complete | [noccu]
 El Condor Pasa | Complete | [UmaTL] (noccu)☆
-Espoir City | In progress | chron
+Espoir City | Complete | chron + OctoSquakk (QC)
 Fine Motion | Complete | [LotoDS]
 Fuji Kiseki | Complete | [Kasey]
 Furioso | Complete | [LotoDS]
