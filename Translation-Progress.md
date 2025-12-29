@@ -117,7 +117,7 @@ Daitaku Helios | Complete | [LotoDS]
 Daiwa Scarlet | Complete | [XiantheMiguel] | Commissioned by AhriParty
 Daiichi Ruby | Complete | [Riersa]
 Dream Journey | Complete | [LotoDS]
-Duramente | In progress | [LotoDS]
+Duramente | Complete | [LotoDS]
 Durandal | Complete | [LotoDS]
 Eishin Flash | Complete | [noccu]
 El Condor Pasa | Complete | [UmaTL] (noccu)☆
@@ -276,7 +276,7 @@ Yaeno Muteki | Complete | [noccu] (solo 2) + MTL (rest)
 ## System text (speech bubbles)
 name | progress | translator | note
 --- | --- | --- | ---
-Cheval Grand | Complete | tarumizu
+Cheval Grand | Complete | tarumizu + [noccu] (editing)
 Curren Chan | Stalled | [noccu] (4.5th anniv text)
 Eishin Flash | Complete | MTL
 Fine Motion | Complete | [Riersa] (MTL edit)
