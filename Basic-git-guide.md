@@ -57,4 +57,13 @@ Sometimes you might see a notice that your PR can't be merged. Since this guide 
 Whenever you make changes for a different topic (such as different characters or story types, though it's up to you what makes sense), you should make a new branch. Make sure this new branch starts from a commit on the `main` branch. Commits in other branches might change, getting updates is more difficult and error-prone, etc. Things that will cause issues later. Moving (`check out`) between different branches and creating/deleting them is common practice.
 For now, simply `check out` the main branch again to prevent accidents.
 
-When you start on something else later, you should first `pull` on the main branch. This will sync the repo on your pc with the original, downloading any updates (pull new commits!). After this you can create your new branch.
+When you start on something else later, you should first `pull` on the main branch. This will sync the repo on your pc with the "pull source", downloading any updates (pull new commits!).
+This pull source, or *location* of a repo, is also known as a `remote`. It's just a URL like the one you copied earlier, labelled with a name.
+Remember that your fork is separate from the original repo! It's common to call your own remote (the fork on GitHub) `origin`, and the original remote `upstream`. I recommend to follow this as it'll make it easier to follow guides and reduce confusion.
+
+There are two ways to deal with this:
+- Use the GitHub website to `sync` your fork with the original, and then pull from your fork.
+- Use the `add a remote` function in your git GUI to add the original project's (UmaTL's in this case). You can get its URL the same way as before but from UmaTL's original repo, not your fork. Use this remote when pulling.
+  - This will depend on your GUI & setup, most will only configure your fork by default. If upstream is already set, just use that.
+
+After this you can create your new branch.
