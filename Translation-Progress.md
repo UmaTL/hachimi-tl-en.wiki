@@ -305,7 +305,7 @@ All not listed up to 2022/07/08 | Complete | MTL | Contributed by Korgi
 name | progress | translator | Comment
 --- | --- | --- | ---
 Shared events | Complete | [noccu]
-Intros (08/0xx) | Complete | [noccu] | Up to Island
+Intros (08/0xx) | Complete | [noccu] | Up to Dreams
 
 ## URA
 idx | name (short) | progress | translator
@@ -321,7 +321,6 @@ All not listed | up to 2022/07/08 | Complete | MTL (contributed by Korgi)
 ## Make a New Track
 idx | name (short) | progress | translator
 --- | --- | --- | ---
-08/004 | Campaign intro | Complete | [noccu]
 All not listed | up to 2022/07/08 | Complete | MTL (contributed by Korgi)
 249 | Nyan Nyan Island | Complete | [nem]
 259 | A sudden rain | Exists | [Snep]
@@ -341,11 +340,13 @@ idx | name (short) | progress | translator
 --- | --- | --- | ---
 40/0011 | Full scenario | In progress | [noccu]
 
-## Island
+## Hot Springs
 idx | name (short) | progress | translator
 --- | --- | --- | ---
-40/0011 | Full scenario | In progress | [noccu]
 
+## Dreams
+idx | name (short) | progress | translator
+--- | --- | --- | ---
 
 # Cards
 
@@ -525,7 +526,7 @@ Yume wo Kakeru! | Complete | [SkySubs](https://skysubs.carrd.co/)
 name | translator | note
 --- | --- | ---
 Mecha Scenario | [KevinVG207]
-Others scenarios up to Island | [noccu] | I think Legends is missing.
+Others scenarios up to Dreams | [noccu] | I think Legends is missing.
 Other translated UI | [noccu] | This includes most of the commonly seen UI.
 
 
