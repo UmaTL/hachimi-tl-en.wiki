@@ -225,7 +225,7 @@ Rudolph | Stalled | Anonymous Reindeer
 Sakura Bakushin O | Complete<br>Stalled<br>In progress | MTL<br>[Kasey] (100-306, 511-900)(88/133)<br>[noccu]
 Satono Crown | Cancelled | [UmaTL] (Anonymous Panda)☆ | Completed, but files lost.
 Still in Love | In Progress | [noccu] | [Community funding goal](https://ko-fi.com/noccyu/goal?g=0)
-Transcend | Stalled| tarumizu | Unlikely to continue.
+Transcend | Stalled| [tarumizu] | Unlikely to continue.
 Verxina | In Progress | Oetmar
 
 ## Home Interactions
@@ -275,7 +275,7 @@ Yaeno Muteki | Complete | [noccu] (solo 2) + MTL (rest)
 ## System text (speech bubbles)
 name | progress | translator | note
 --- | --- | --- | ---
-Cheval Grand | Complete | tarumizu + [noccu] (editing)
+Cheval Grand | Complete | [tarumizu] + [noccu] (editing)
 Curren Chan | Stalled | [noccu] (4.5th anniv text)
 Eishin Flash | Complete | MTL
 Fine Motion | Complete | [Riersa] (MTL edit)
@@ -541,7 +541,7 @@ Additionally, a few translations might be included from the Umamusume Wikis ([Ne
 
 
 # Images / Sprites
-Image editors include: rekoiru, [KevinVG207], [nem], [noccu].  
+Image editors include: [rekoiru](https://ko-fi.com/rekoiru), [KevinVG207], [nem], [noccu].  
 Translators for 4koma include: [nem], [Kuwaiden], …  
 A number of images are script-generated from translation data.
 
@@ -615,3 +615,4 @@ Various web shorts | [Tracen]
 [bento]: https://bentosandbox.tumblr.com
 [dkaf]: https://x.com/dkafsgdhh
 [YurikaT]: https://x.com/tsukumo_yurika
+[tarumizu]: https://github.com/DaBobon
