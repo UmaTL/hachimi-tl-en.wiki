@@ -341,6 +341,11 @@ idx | name (short) | progress | translator
 --- | --- | --- | ---
 40/0011 | Full scenario | In progress | [noccu]
 
+## Island
+idx | name (short) | progress | translator
+--- | --- | --- | ---
+40/0011 | Full scenario | In progress | [noccu]
+
 
 # Cards
 
