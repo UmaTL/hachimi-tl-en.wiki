@@ -547,9 +547,12 @@ Additionally, a few translations might be included from the Umamusume Wikis ([Ne
 
 
 # Images / Sprites
-Image editors include: [rekoiru](https://ko-fi.com/rekoiru), [KevinVG207], [nem], [noccu].  
-Translators for 4koma include: [nem], [Kuwaiden], …  
+Image editors: [rekoiru](https://ko-fi.com/rekoiru), [KevinVG207] (?), [noccu], ….  
 A number of images are script-generated from translation data.
+
+## Comics
+Translation: [not_sinus](https://lit.link/en/notsinus), Full Moon Cafe ([Kuwaiden], …)
+Image Editors: [nem], Full Moon Cafe ([manhattan_coofay](https://x.com/blackcafe123), …)
 
 # Externals
 > [!WARNING]  
