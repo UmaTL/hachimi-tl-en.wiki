@@ -226,6 +226,7 @@ Sakura Bakushin O | Complete<br>Stalled<br>In progress | MTL<br>[Kasey] (100-306
 Satono Crown | Cancelled | [UmaTL] (Anonymous Panda)☆ | Completed, but files lost.
 Still in Love | In Progress | [noccu] | [Community funding goal](https://ko-fi.com/noccyu/goal?g=0)
 Transcend | Stalled| [tarumizu] | Unlikely to continue.
+Twin Turbo | In Progress | [Sozo]
 Verxina | In Progress | Oetmar
 
 ## Home Interactions
@@ -625,3 +626,4 @@ Various web shorts | [Tracen]
 [dkaf]: https://x.com/dkafsgdhh
 [YurikaT]: https://x.com/tsukumo_yurika
 [tarumizu]: https://github.com/DaBobon
+[Sozo]: https://youtube.com/@sozo949
