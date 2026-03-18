@@ -45,10 +45,10 @@ Half Anniversary Story | Complete | [CatNipHoarder] & [Holo]
 # Event Stories
 name | progress | translator | note
 --- | --- | --- | ---
-Chase Your Dreams! | |
+Chase Your Dreams! | Complete | Cygames (global), [noccu] (editing)
 Brand-New Friend | Complete | Cygames (global)
 Blooming Maiden's June Pride | |
-Fantasy World Uma Nest | |
+Fantasy World Uma Nest | Complete | Cygames (global), [noccu] (editing)
 Umamusume Summer Story | |
 Make up in Halloween！ | Complete | [CatNipHoarder] & [Holo]
 The Sounds of Autumn | Complete | [UmaTL] (Anonymous Panda)☆
