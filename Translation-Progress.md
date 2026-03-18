@@ -527,8 +527,10 @@ Yume wo Kakeru! | Complete | [SkySubs](https://skysubs.carrd.co/)
 name | translator | note
 --- | --- | ---
 Mecha Scenario | [KevinVG207]
-Others scenarios up to Dreams | [noccu] | I think Legends is missing.
+Others scenarios up to Onsen | [noccu] | I think Legends is missing.
 Other translated UI | [noccu] | This includes most of the commonly seen UI.
+
+Some general contributions by: Renwil
 
 
 # MDB
@@ -543,6 +545,8 @@ Horsegirl profile info | [noccu]<br>[UmaCafe] | Launch–2024/11, 2025/01—curr
 Skill names | [Gametora]<br>[noccu]<br>[Gametora] + [noccu] | Launch–2022/06, 2024/11–2025/03. A number have been edited.<br>2022/06–2022/11, 2023/04–2024/11, 2025/03–current<br>2022/11–2023/04
 Skill descriptions | [Gametora] (~90%)<br>[UmaTL] (~10%) | Roughly follows names timeframes.<br>UmaTL's were once at 100% but have been stalled<br>for a long time following multiple mass changes.
 All others up to 2025/10 | [noccu]
+
+Some general contributions by: Renwil
 
 Additionally, a few translations might be included from the Umamusume Wikis ([New](https://umamusu.wiki/Main_Page), [Old](https://umamusume.fandom.com/wiki/Uma_Musume_Wiki)).
 
