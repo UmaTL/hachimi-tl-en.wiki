@@ -1,7 +1,9 @@
 Check out the [Hachimi translation guide](https://hachimi.noccu.art/docs/translation-guide/welcome.html) to understand Hachimi's format and how to install and use the tools to create translations.
 
 ## UmaTL guide
-Wish to contribute translations to UmaTL? Please familiarize yourself with these aspects.  
+Wish to contribute translations to UmaTL? Please familiarize yourself with these aspects.
+Also, it is suggested you join our [Discord server](https://discord.gg/agKWcH8zJq) and ask for the Translator role to aid management, communication, and general awareness of the project's state!
+
 I don't have the time to write and format a full guide currently, so here are a few random points to keep in mind.
 Some of these have or will receive automatic implementation through the (legacy) UmaTL tools.
 
