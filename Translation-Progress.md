@@ -102,7 +102,7 @@ Agnes Digital | Complete | [fling]
 Agnes Tachyon | Complete | [Ren] (ep 1), [noccu] + [xct] (ep 2-3), [xct] (ep 4-7)
 Air Groove | Complete | [burritoblaster]
 Air Shakur | Complete | [fling]
-Almond Eye | Planned<br>Planned | [noccu]<br>[LotoDS] | Tentative pre-order.<br>-
+Almond Eye | Planned<br>Complete | [noccu]<br>[LotoDS] | Tentative pre-order.<br>-
 Aston Machan | Exists (Removed by request) | [Snep]
 Bamboo Memory | In Progress | [venbert]
 Biwa Hayahide | Complete | MTL | Contributed by CryDuringItAll
