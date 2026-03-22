@@ -515,7 +515,7 @@ UNLIMITED IMPACT | Complete | [noccu]
 We are DREAMERS!! | Complete | TR
 winning the soul | Complete | [Kuun0]
 [*You know me*](https://youtu.be/ZRzLW_gOuKE) | Complete | [SakimoriChan]
-Yume wo Kakeru! | Complete | [SkySubs](https://skysubs.carrd.co/)
+Yume wo Kakeru! | Complete | Cygames (global), [noccu] (editing)
 [*ZOKZOK*](https://youtu.be/STjtQBJ27_E) | Complete | [Chiwawa]
 
 
