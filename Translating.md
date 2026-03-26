@@ -7,7 +7,7 @@ Also, it is suggested you join our [Discord server](https://discord.gg/agKWcH8zJ
 I don't have the time to write and format a full guide currently, so here are a few random points to keep in mind.
 Some of these have or will receive automatic implementation through the (legacy) UmaTL tools.
 
-Using the legacy UmaTL tools for dialogue/story content is preferred for a number of reasons, including the mentioned formatting and other automation (eg. names), and they lend themselves better to long-term management of the tl project.
+Using the [legacy UmaTL tools](https://hachimi.noccu.art/docs/translation-guide/using-umatl) for dialogue/story content is preferred for a number of reasons, including the mentioned formatting and other automation (eg. names), and they lend themselves better to long-term management of the tl project.
 
 When working on UI, MDB, tutorials, or other general content, you are expected to follow UmaTL's standards.  
 Stand-alone dialogue and other "story" content is usually given more flexibility to accommodate the wide range of translators. It is still preferred and requested that you follow UmaTL's standards, however.
