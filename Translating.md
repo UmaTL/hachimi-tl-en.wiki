@@ -30,7 +30,9 @@ Stand-alone dialogue and other "story" content is usually given more flexibility
 - In dialogue, follow terms used by non-dialogue content (eg. UI) where applicable.
 
 ### Formatting
-- Line break bias is top-heavy and generally ignores original newlines.
+- Line breaks should be visually balanced, with a top-heavy bias if required.
+  - Original line breaks are usually ignored.
+  - When length difference is short (subjective) between two unbroken lines, the lower one can be longer.
 - Where possible, prevent line breaks:
   - Within semantic units, after articles, etc.
   - After ellipsis that don't end the sentence.
