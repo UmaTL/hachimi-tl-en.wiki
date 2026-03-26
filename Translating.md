@@ -2,7 +2,7 @@ Check out the [Hachimi translation guide](https://hachimi.noccu.art/docs/transla
 
 ## UmaTL guide
 Wish to contribute translations to UmaTL? Please familiarize yourself with these aspects.
-Also, it is suggested you join our [Discord server](https://discord.gg/agKWcH8zJq) and ask for the Translator role to aid management, communication, and general awareness of the project's state!
+Also, it is suggested you join our [Discord server](https://discord.gg/agKWcH8zJq) and ask for the Translator role to aid management, communication, ask questions, and general awareness of the project's state!
 
 I don't have the time to write and format a full guide currently, so here are a few random points to keep in mind.
 Some of these have or will receive automatic implementation through the (legacy) UmaTL tools.
@@ -30,6 +30,8 @@ Stand-alone dialogue and other "story" content is usually given more flexibility
 - "Horsegirl" is the standard. This will be enforced for some types of content.
 - Skill descriptions use very standardized wording. Reference the latest ones. Full guide later maybe.
 - In dialogue, follow terms used by non-dialogue content (eg. UI) where applicable.
+- Do not use global terms blindly. Check up with recent material done by me.
+  - Consistency is preferred. Terms can be mass-changed at any point.
 
 ### Formatting
 - Line breaks should be visually balanced, with a top-heavy bias if required.
@@ -40,6 +42,10 @@ Stand-alone dialogue and other "story" content is usually given more flexibility
   - After ellipsis that don't end the sentence.
   - Orphaning single words with line breaks, including through punctuation.
 - En/em dashes use a single space on both sides unless used for interruptions.
-- Ellipsis are followed by a space when used *inside* a sentence. As lead in and out, they do not. 
-  - This is a recent change.
+- Double quotes are used: `"`, not `'`. You can also use italics as needed or apply no special formatting if using Title Case. Do not use brackets.
+- Quotes and apostrophes use standard/ASCII characters.
+- Unicode characters should be used where appropriate for other non-standard characters, especially multi-char groups like ellipsis.
+  - UmaTL tries to be semantic.
+- Ellipsis are followed by a space when used *inside* a sentence. As lead in and out, they do not.
 - S-Stuttering at the start of a sentence re-capitalizes the word. Also applies when using ellipsis (Wh… What).
+- "Involuntary" sfx and foreign words receive italics.
