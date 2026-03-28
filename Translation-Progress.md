@@ -224,8 +224,9 @@ Rice Shower | Complete | MTL
 Rudolph | Stalled | Anonymous Reindeer
 Sakura Bakushin O | Complete<br>Stalled<br>In progress | MTL<br>[Kasey] (100-306, 511-900)(88/133)<br>[noccu]
 Satono Crown | Cancelled | [UmaTL] (Anonymous Panda)☆ | Completed, but files lost.
+Stay Gold | In Progress | chocotan (main events)
 Still in Love | In Progress | [noccu] | [Community funding goal](https://ko-fi.com/noccyu/goal?g=0)
-Transcend | Stalled| [tarumizu] | Unlikely to continue.
+Transcend | Stalled | [tarumizu] | Unlikely to continue.
 Twin Turbo | In Progress | [Sozo]
 Verxina | In Progress | Oetmar
 
