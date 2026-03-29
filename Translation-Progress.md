@@ -293,6 +293,7 @@ Mejiro Dober | Complete | [Riersa] (MTL edit)
 Narita Taishin | Complete | [Riersa] (MTL edit)
 Rice Shower | Complete | [UmaTL] ([noob])☆
 Sakura Bakushin O | Complete | [Kasey]
+Stay Gold | Complete | chocotan (main events)
 Still in Love | Stalled | [noccu] (4.5th anniv text) | [Community funding goal](https://ko-fi.com/noccyu/goal?g=0)
 Tazuna | Stalled | [Nephiro] (5/78)
 Tokai Teio | Stalled | [noccu] (2/211 some event text)
