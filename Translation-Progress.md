@@ -432,7 +432,7 @@ Short Stories | Complete | [noccu] (010, 014-015, 018), [Director Kok] (001-009,
 ## Collabs
 name | progress | translator
 --- | --- | ---
-KIRARI MAGIC SHOW | Complete<br>Stalled | MTL<br>[noccu] (intro)
+KIRARI MAGIC SHOW | Complete | [noccu]
 
 ## Campaigns
 name | progress | translator
@@ -484,7 +484,7 @@ Glorious Moment! | Complete | TR
 [*Hashire Umamusume*](https://noccu.art/translations/lyrics/Umamusume/%E8%B5%B0%E3%82%8C%E3%82%A6%E3%83%9E%E5%A8%98.txt) | Complete | [noccu]
 *??? (Hishi Miracle)* | In progress | [Kuwaiden]
 Honnou Speed | Complete | [Eight]
-Kirari Magic Show | Complete | [LotoDS]
+Kirari Magic Show | Complete | [LotoDS] + [noccu]
 *Kanjou no Reimei* | In progress | [noccu]☆
 *Koi Wa Derby* | Complete | Hentai Maskudo
 *L's Surprise!!* | Stalled | [noccu]☆
