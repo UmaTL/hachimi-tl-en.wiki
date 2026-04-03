@@ -279,18 +279,11 @@ name | progress | translator | note
 --- | --- | --- | ---
 Cheval Grand | Complete | [tarumizu] + [noccu] (editing)
 Curren Chan | Stalled | [noccu] (4.5th anniv text)
-Eishin Flash | Complete | MTL
-Fine Motion | Complete | [Riersa] (MTL edit)
 Fusaichi Pandora | Stalled | [noccu] (4.5th anniv text)
-Grass Wonder | Stalled | [noccu] (67/220) | Unlikely to continue due to global.
-Haru Urara | Complete | MTL
+Grass Wonder | Complete | [noccu] (67/220) + Cygames (rest)
 Hokko Tarumae | Complete | [Riersa] (MTL edit)
 Ines Fujin | In progress | [noccu]☆
 Loves Only You | Stalled | [noccu] (4.5th anniv text)
-Mejiro Ardan | Complete | [Riersa] (MTL edit)
-Meisho Doto | Complete<br>In Progress | MTL<br>[Mini Fox]
-Mejiro Dober | Complete | [Riersa] (MTL edit)
-Narita Taishin | Complete | [Riersa] (MTL edit)
 Rice Shower | Complete | [UmaTL] ([noob])☆
 Sakura Bakushin O | Complete | [Kasey]
 Stay Gold | Complete | chocotan (main events)
@@ -299,8 +292,8 @@ Tazuna | Stalled | [Nephiro] (5/78)
 Tokai Teio | Stalled | [noccu] (2/211 some event text)
 Transcend | In progress | [tarumizu]
 Twin Turbo | Complete | [noccu]
-Zenno Rob Roy | Complete | [Riersa] (MTL edit)
-All not listed up to 2022/07/08 | Complete | MTL | Contributed by Korgi
+All others released in global up to 2026/04/03 | Complete | Cygames
+All remaining not listed up to 2022/07/08 | Complete | MTL | Contributed by Korgi
 
 
 # Career scenarios
