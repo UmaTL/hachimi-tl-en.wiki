@@ -89,6 +89,7 @@ The Painted Dragon Heralds Dawn | Complete | chron + [washedhorse]
 Phantasmagoria: Phantom Step | Exists | [Bern]
 Summer Days Graffiti (With You) | Complete | [dkaf] + [noccu] (edit)
 Words, Hearts, Resonate | Complete | [fling]
+From You, Spring | Complete | [fling]
 The rest up to 2022/07/08 | Complete | MTL | Contributed by Korgi
 
 
@@ -166,6 +167,7 @@ No Reason | Complete | [Chiwawa]
 Orfevre | Complete | [LotoDS]
 Rhein Kraft | Complete | [LotoDS]
 Rice Shower | Exists<br>Complete | [Ben] (ep 1-4)<br>[UmaTL] (bocchi)☆
+Royce and Royce | Complete | [fling]
 Sakura Bakushin O | Complete | [noccu]
 Sakura Chiyono O | Complete | [LotoDS]
 Sakura Laurel | Complete | [LotoDS]
@@ -237,22 +239,21 @@ Verxina | In Progress | Oetmar
 
 name | progress | translator | note
 --- | --- | --- | ---
-All not listed up to 2023/01/01 | Complete | MTL | Contributed by Korgi up to 2022/07/08
 Admire Vega | In progress | [UmaTL] (noccu)☆
 Agnes Tachyon | Complete | [nem] (bday duo 1-2)
 Aston Machan | Exists (Removed by request) | [Snep] (bday duo 1, bday trio 1)
 Curren Chan | Complete | [noccu]
 Daiichi Ruby | Complete | [UmaTL] ([noob])☆ (normal)
 Espoir City | Stalled | [KevinVG207] (birthday)
-Gold Ship | Complete | [noccu] (solo 1-2), MTL
-Hishi Amazon | Stalled | [noccu] (duo 2)
+Gold Ship | In progress | [noccu] (solo 1–2, bday 1–2)
+Hishi Amazon | In progress | [noccu] (duo 2)
 Hishi Miracle | Complete | [UmaTL] ([noob])☆ (normal)
 Ines Fujin | In progress | [UmaTL] (noccu)☆
 Jungle Pocket | Complete | [bento]
 K.S.Miracle | Complete | [UmaTL] ([noob])☆ (normal)
 King Halo | Stalled | [KevinVG207] (birthday)
 Kitasan Black | Stalled | [noccu] (solo 2)
-Maruzensky | Complete | [noccu]
+Maruzensky | In progress | [noccu]
 Marvelous Sunday | Complete | [UmaTL] ([noob])☆ (normal)
 Matikanetannhauser | Exists (Removed by request) | [Snep] (bday duo 1, bday trio 1)
 Meisho Doto | Complete | [UmaTL] ([noob])☆ (normal)
@@ -272,7 +273,9 @@ Taiki Shuttle | Complete | [UmaTL] ([noob])☆ (normal)
 Tanino Gimlet | Complete | [UmaTL] ([noob])☆ (normal)
 Transcend | Complete | [KevinVG207]
 Twin Turbo | Stalled | [UmaTL]☆
-Yaeno Muteki | Complete | [noccu] (solo 2) + MTL (rest)
+Yaeno Muteki | Complete | [noccu] (solo 2), MTL (rest)
+All not listed up to HishiAma | Complete (matching global) | Cygames | By game ID: 1001-1012
+All remaining up to 2023/01/01 | Complete | MTL | Contributed by Korgi up to 2022/07/08
 
 ## System text (speech bubbles)
 name | progress | translator | note
@@ -290,10 +293,10 @@ Stay Gold | Complete | chocotan (main events)
 Still in Love | Stalled | [noccu] (4.5th anniv text) | [Community funding goal](https://ko-fi.com/noccyu/goal?g=0)
 Tazuna | Stalled | [Nephiro] (5/78)
 Tokai Teio | Stalled | [noccu] (2/211 some event text)
-Transcend | In progress | [tarumizu]
+Transcend | In progress | [tarumizu] + [noccu] (tlc, editing)
 Twin Turbo | Complete | [noccu]
-All others released in global up to 2026/04/03 | Complete | Cygames
-All remaining not listed up to 2022/07/08 | Complete | MTL | Contributed by Korgi
+All not listed up to 2026/04/03 | Complete (matching global) | Cygames
+All remaining up to 2022/07/08 | Complete | MTL | Contributed by Korgi
 
 
 # Career scenarios
@@ -347,9 +350,14 @@ idx | name (short) | progress | translator
 # Cards
 
 ## Career Events
+
+> [!NOTE]  
+> In game, higher rarity cards include events from their lower rarity versions. Progress state is only marked per version, so these events could be missing.
+
 name | progress | translator | note
 --- | --- | --- | ---
 Admire Groove (Tranquil Realm of Frozen Crystals) | Complete | [Chiwawa]
+Marche Lorraine (SSR, Two Sing of Victory) | Complete | [fling]
 Stay Gold (Whimsical Luminous Sky Wanderer) | Complete | [Chiwawa]
 Still in Love (Devilish Whispers) | In Progress | [noccu] | [Community funding goal](https://ko-fi.com/noccyu/goal?g=0)
 Vodka (R, Tracen Academy) | Complete<br>Exists (Removed by request) | MTL<br>Anonymous Raccoon
