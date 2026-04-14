@@ -284,6 +284,7 @@ Cheval Grand | Complete | [tarumizu] + [noccu] (editing)
 Curren Chan | Stalled | [noccu] (4.5th anniv text)
 Fusaichi Pandora | Stalled | [noccu] (4.5th anniv text)
 Grass Wonder | Complete | [noccu] (67/220) + Cygames (rest)
+Hishi Miracle | Complete | [okapucino]
 Hokko Tarumae | Complete | [Riersa] (MTL edit)
 Ines Fujin | In progress | [noccu]☆
 Loves Only You | Stalled | [noccu] (4.5th anniv text)
@@ -634,3 +635,4 @@ Various web shorts | [Tracen]
 [YurikaT]: https://x.com/tsukumo_yurika
 [tarumizu]: https://github.com/DaBobon
 [Sozo]: https://youtube.com/@sozo949
+[okapucino]: https://github.com/okapucino
