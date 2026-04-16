@@ -240,7 +240,7 @@ Verxina | In Progress | Oetmar
 name | progress | translator | note
 --- | --- | --- | ---
 Admire Vega | In progress | [UmaTL] (noccu)☆
-Agnes Tachyon | Complete | [nem] (bday duo 1-2)
+Agnes Tachyon | Stalled | [nem] + [noccu] (bday duo 1-2)
 Aston Machan | Exists (Removed by request) | [Snep] (bday duo 1, bday trio 1)
 Curren Chan | Complete | [noccu]
 Daiichi Ruby | Complete | [UmaTL] ([noob])☆ (normal)
@@ -274,7 +274,7 @@ Tanino Gimlet | Complete | [UmaTL] ([noob])☆ (normal)
 Transcend | Complete | [KevinVG207]
 Twin Turbo | Stalled | [UmaTL]☆
 Yaeno Muteki | Complete | [noccu] (solo 2), MTL (rest)
-All not listed up to HishiAma | Complete (matching global) | Cygames | By game ID: 1001-1012
+All not listed up to Ayabe | Complete (matching global) | Cygames | By game ID: 1001-1012
 All remaining up to 2023/01/01 | Complete | MTL | Contributed by Korgi up to 2022/07/08
 
 ## System text (speech bubbles)
