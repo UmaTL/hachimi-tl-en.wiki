@@ -39,7 +39,8 @@ Half Anniversary Story | Complete | [CatNipHoarder] & [Holo]
 1.5th Anniversary Story | Complete | [CatNipHoarder] & [Holo]
 2nd Anniversary Story | Complete | [CatNipHoarder] & [Holo]
 2.5th Anniversary Story | Complete  | [CatNipHoarder] & [Holo]
-4.5th Anniversary Story | In Progress<br>In Progress| [noccu]<br>Moca
+4.5th Anniversary Story | In Progress<br>In Progress<br>[Exists](https://youtu.be/YplrraisdVA) | [noccu]<br>Moca<br>KutilNaga
+5th Anniversary Story | [Exists](https://www.youtube.com/playlist?list=PLg_6zpat_vDwl3yTF8AGWpQRhH9oGcRvs) | IceCreamKat
 
 
 # Event Stories
