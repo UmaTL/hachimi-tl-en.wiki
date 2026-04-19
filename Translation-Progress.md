@@ -275,7 +275,7 @@ Tanino Gimlet | Complete | [UmaTL] ([noob])☆ (normal)
 Transcend | Complete | [KevinVG207]
 Twin Turbo | Stalled | [UmaTL]☆
 Yaeno Muteki | Complete | [noccu] (solo 2), MTL (rest)
-All not listed up to Nice Nature | Complete (matching global) | Cygames | By game ID: 1001-1012
+All not listed up to Mejiro Bright | Complete (matching global) | Cygames | By game ID: 1001-1012
 All remaining up to 2023/01/01 | Complete | MTL | Contributed by Korgi up to 2022/07/08
 
 ## System text (speech bubbles)
