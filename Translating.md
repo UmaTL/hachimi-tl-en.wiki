@@ -51,7 +51,7 @@ Stand-alone dialogue and other "story" content is usually given more flexibility
   - Within semantic units, after articles, etc.
   - After ellipsis that don't end the sentence.
   - Orphaning single words with line breaks, including through punctuation.
-- En/em dashes use a single space on both sides unless used for interruptions.
+- En/em dashes use a single space on both sides unless used for interruptions. Thin spaces are also acceptable.
 - Double quotes are used: `"`, not `'`. You can also use italics as needed or apply no special formatting if using Title Case. Do not use brackets.
 - Quotes and apostrophes use standard/ASCII characters.
 - Unicode characters should be used where appropriate for other non-standard characters, especially multi-char groups like ellipsis.
