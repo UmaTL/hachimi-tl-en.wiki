@@ -93,12 +93,10 @@ Term | Explanation
 ---|---
 ABSS | Abyss
 AMRT, AMaRTi | love/ I love you
-ANOI | wanted
 ANOI | wanted / wished
 APPR | Approve
 BRGT | Bright (not confirmed)
-COTT | concentration
-COTT| concentration
+COTT | Concentration
 EMGY | Emergency
 ENJI | Enjoy
 EVLT | Evolution 
@@ -122,8 +120,7 @@ PATH | Path
 REQU | Requirements 
 SETO | Tsutomu Setoguchi 
 SILS | software in the loop simulation
-STAD | stand alone 
-STAD | stand alone 
+STAD | Stand-Alone 
 THIS | THIS
 THNK | thanks / think?
 TNDR | Tender
