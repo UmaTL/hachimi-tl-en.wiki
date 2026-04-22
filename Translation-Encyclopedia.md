@@ -83,36 +83,54 @@ Term | Meaning| Explanation
 ![zephyr2](https://github.com/user-attachments/assets/74a49873-f7dd-4adf-8ebb-0484044f671f)
 
 ## Neo Universe
+She often talks in scientific and astronomical terms. This includes using a lot of abbreviations for all sorts of mundane words.
+Much of the time, their meaning can be deduced from context with some work. For other cases, or to save some time, here is a list of terms that have been figured out.
+You can also refer to [this Japanese list](https://wikiwiki.jp/sppenpen/%E3%83%8D%E3%82%AA%E3%83%A6%E3%83%8B%E3%83%B4%E3%82%A1%E3%83%BC%E3%82%B9).
+
+Note: terms should be kept original. This is only to help understanding and place terms correctly.
+
 Term | Explanation
 ---|---
-AMRT, AMaRTi | love/ I love you
-INTI | intimate 
-THNK | thanks / think?
-REQU | Requirements 
-WORR | worry
-PATH | Path
-EMGY | Emergency
-COTT| concentration
-STAD | stand alone 
-ANOI | wanted
-COTT | concentration
-STAD | stand alone 
-ANOI | wanted / wished
-FELT | Felicity (not confirmed)
-BRGT | Bright (not confirmed)
-MUTX | multiplex (not confirmed)
-ZEER | there
-SETO | Tsutomu Setoguchi 
-APPR | Approve
 ABSS | Abyss
-USF | Unidentified Space Food
-MOLT | MOLT
-SILS | software in the loop simulation
+AMRT, AMaRTi | love/ I love you
+ANOI | wanted
+ANOI | wanted / wished
+APPR | Approve
+BRGT | Bright (not confirmed)
+COTT | concentration
+COTT| concentration
+EMGY | Emergency
+ENJI | Enjoy
+EVLT | Evolution 
+FELT | Feeling, To feel. Something that is felt or done by feeling. 言葉がわからなくても……伝わる
+FELT | Felicity (not confirmed)
+HNK | Hong Kong
 IDE | integrated development environment
+INTI | intimate 
+IRST | Interest
+ITNA | Italy
+JUCY | Juicy
+LIDAR | Light Detection and Ranging
+LLN | Illinois
+LMT | Limit
 METI | active SETI
-LIDAR | an acronym of light detection and ranging
-EVLT | evolution 
+MNC | Monaco
+MOLT | Molting, shedding skin / breaking out of one's shell (figuratively).
+MUTX | multiplex (not confirmed)
+NAV | Navigate / Guide
+PATH | Path
+REQU | Requirements 
+SETO | Tsutomu Setoguchi 
+SILS | software in the loop simulation
+STAD | stand alone 
+STAD | stand alone 
 THIS | THIS
+THNK | thanks / think?
+TNDR | Tender
+UKP | Unknown Place
+USF | Unidentified Space Food
+WORR | worry
+ZEER | There
 
 ## El Condor Pasa
 Term | Translation
