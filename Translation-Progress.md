@@ -99,6 +99,7 @@ The rest up to 2022/07/08 | Complete | MTL | Contributed by Korgi
 name | progress | translator | note
 --- | --- | --- | ---
 All not listed up to 2022/07/08 | Complete | MTL | Contributed by Korgi
+Admire Groove | Complete | [noccu]
 Admire Vega | Complete | [CatNipHoarder] & [Holo]
 Agnes Digital | Complete | [fling]
 Agnes Tachyon | Complete | [Ren] (ep 1), [noccu] + [xct] (ep 2-3), [xct] (ep 4-7)
@@ -180,6 +181,7 @@ Silence Suzuka | Complete | [LotoDS]
 Sirius Symboli | Exists | [Bern]
 Smart Falcon | Complete | [LotoDS]
 Special Week | Complete | Mann
+Stay Gold | Complete | [Chiwawa]
 Still in Love | In Progress | [noccu] | [Community funding goal](https://ko-fi.com/noccyu/goal?g=0)
 Super Creek | Stalled<br>Complete | [DantheBoss] (ep 1-2)<br>MTL
 Sweep Tosho | Stalled<br>Complete | FragmentalSolstice<br>MTL
