@@ -114,6 +114,7 @@ Calstone Light O | Stalled | [kanade] (ep 1-4)
 Cesario | Complete | [LotoDS]
 Cheval Grand | Exists <br>Complete | Naellza<br>[Chiwawa] | MTL edit?<br>-
 Copano Rickey | Complete | [LotoDS]
+Chrono Genesis | In progress | [okapucino]
 Curren Chan | Complete | [CatNipHoarder] & [Holo]
 Daitaku Helios | Complete | [LotoDS]
 Daiwa Scarlet | Complete | [XiantheMiguel] | Commissioned by AhriParty
@@ -369,44 +370,44 @@ Vodka | R<br> SR: Annoying Observer<br> SSR: Heart Ignition!! | Complete<br>Exis
 All not listed | Up to 2022/07/08 | Complete | MTL | Contributed by redi up to 2021/12/30<br>Contributed by Korgi up to 2022/07/08
 
 ## Stories (short episodes)
-name | translator | note
---- | --- | ---
-Admire Groove (Tranquil Realm of Frozen Crystals) | [Chiwawa]
-Bamboo Memory (Burning!!) | [noccu]
-Biko Pegasus (Impawcable Hero) | [noccu]
-Cheval Grand (Over the Ocean) | [noccu]
-Dantsu Flame (Working In & Shaping Up!) | [noccu]
-Duramente (A Pizzica of Intense Emotion) | [noccu]
-Duramente (Stirring Blood) | [noccu]
-Durandal (This Eve I Dedicate To You, My Lord) | [noccu]
-Gentildonna (Balliamo?) | [noccu]
-Hokko Tarumae (Our angel's homecoming) | [noccu]
-K.S.Miracle (The White Bird's Arabesque) | [noccu]
-Kitasan Black (Bounce chassé together) | [noccu]
-Matikanetannhauser (Evil Spiders, Begone!?) | [noccu]
-Mejiro Dober (A holy night for change) | [noccu]
-Mejiro McQueen (Give it a wallop, I do say!?) | [noccu]
-Mejiro Ramonu (Embers which dissolve winter) | [noccu]
-Mejiro Ryan (Choose, choose with all your heart) | [noccu]
-North Flight (Go! Fashionista!) | [noccu]
-Orfevre (Unconditional Subjugation) | [noccu]
-Rhein Kraft (A Tiara-shaped Ley Line) | [noccu]
-Royce and Royce (Perfection is composable!) | [noccu]
-Sakura Bakushin O (Grateful Gratitude! Cherry Blossom Flurry!!) | [noccu]
-Satono Diamond (Wishes diverse as flowers held within) | [noccu]
-Sounds of Earth (A melody in brillante with you) | [noccu]
-Sounds of Earth (Ensemble of Earth and Us) | [noccu]
-Stay Gold (Whimsical Luminous Sky Wanderer) | [Chiwawa]
-Still in Love (Devilish Whispers) | [noccu] | Planned. [Community funding goal](https://ko-fi.com/noccyu/goal?g=0)
-Tanino Gimlet (To Polish Gjallarhorn) | [noccu]
-Timeless Icons (Into the future!) | [noccu]
-Tosen Jordan (Time flies) | [noccu]
-Tsurugi Ryoka (The Sparkles We Create) | [noccu]
-Verxina (Eldest sister's trouble?) | [noccu]
-Vivlos (Satisfied Winning Smile) | [noccu]
-Winning Ticket (Two Little Smiles) | [noccu]
-Yaeno Muteki (Preserving the wonder in her eyes) | [noccu]
-Yamanin Zephyr (On the Winds) | [noccu]
+name | card | translator | note
+--- | --- | --- | ---
+Admire Groove | Tranquil Realm of Frozen Crystals | [Chiwawa]
+Bamboo Memory | Burning!! | [noccu]
+Biko Pegasus | Impawcable Hero | [noccu]
+Cheval Grand | Over the Ocean | [noccu]
+Dantsu Flame | Working In & Shaping Up! | [noccu]
+Duramente | A Pizzica of Intense Emotion | [noccu]
+Duramente | Stirring Blood | [noccu]
+Durandal | This Eve I Dedicate To You, My Lord | [noccu]
+Gentildonna | Balliamo? | [noccu]
+Hokko Tarumae | Our angel's homecoming | [noccu]
+K.S.Miracle | The White Bird's Arabesque | [noccu]
+Kitasan Black | Bounce chassé together | [noccu]
+Matikanetannhauser | Evil Spiders, Begone!? | [noccu]
+Mejiro Dober | A holy night for change | [noccu]
+Mejiro McQueen | Give it a wallop, I do say!? | [noccu]
+Mejiro Ramonu | Embers which dissolve winter | [noccu]
+Mejiro Ryan | Choose, choose with all your heart | [noccu]
+North Flight | Go! Fashionista! | [noccu]
+Orfevre | Unconditional Subjugation | [noccu]
+Rhein Kraft | A Tiara-shaped Ley Line | [noccu]
+Royce and Royce | Perfection is composable! | [noccu]
+Sakura Bakushin O | Grateful Gratitude! Cherry Blossom Flurry!! | [noccu]
+Satono Diamond | Wishes diverse as flowers held within | [noccu]
+Sounds of Earth | A melody in brillante with you | [noccu]
+Sounds of Earth | Ensemble of Earth and Us | [noccu]
+Stay Gold | Whimsical Luminous Sky Wanderer | [Chiwawa]
+Still in Love | Devilish Whispers | [noccu] | Planned. [Community funding goal](https://ko-fi.com/noccyu/goal?g=0)
+Tanino Gimlet | To Polish Gjallarhorn | [noccu]
+Timeless Icons | Into the future! | [noccu]
+Tosen Jordan | Time flies | [noccu]
+Tsurugi Ryoka | The Sparkles We Create | [noccu]
+Verxina | Eldest sister's trouble? | [noccu]
+Vivlos | Satisfied Winning Smile | [noccu]
+Winning Ticket | Two Little Smiles | [noccu]
+Yaeno Muteki | Preserving the wonder in her eyes | [noccu]
+Yamanin Zephyr | On the Winds | [noccu]
 
 
 # Special Events
@@ -424,7 +425,7 @@ Maruzensky | [noccu] (dialogue, chocos)
 Mihono Bourbon | [noccu] (dialogue, chocos)
 Nice Nature | [noccu] (dialogue, chocos)
 Sakura Bakushin O | [Kasey] (dialogue, chocos)
-All others up to 2025/02 | [Puga] (chocos) + [noccu] (partial edits)
+All others up to 2026/02 | [Puga] + [noccu] (chocos)
 
 ## Sakura Front (April Fools (?) 2023)
 name | progress | translator
