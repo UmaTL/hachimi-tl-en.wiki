@@ -358,17 +358,15 @@ idx | name (short) | progress | translator
 > [!NOTE]  
 > In game, higher rarity cards include events from their lower rarity versions. Progress state is only marked per version, so these events could be missing.
 
-name | progress | translator | note
---- | --- | --- | ---
-Admire Groove (Tranquil Realm of Frozen Crystals) | Complete | [Chiwawa]
-Marche Lorraine (SSR, Two Sing of Victory) | Complete | [fling]
-Stay Gold (Whimsical Luminous Sky Wanderer) | Complete | [Chiwawa]
-Still in Love (Devilish Whispers) | In Progress | [noccu] | [Community funding goal](https://ko-fi.com/noccyu/goal?g=0)
-Vodka (R, Tracen Academy) | Complete<br>Exists (Removed by request) | MTL<br>Anonymous Raccoon
-Vodka (SR, Annoying Observer) | Complete<br>Exists (Removed by request) | MTL<br>Anonymous Raccoon
-Vodka (SSR, Road of Vodka) | Complete<br>Exists (Removed by request) | MTL<br>Anonymous Raccoon
-Vodka (SSR, Heart Ignition!!) | Complete<br>Exists (Removed by request) | MTL<br>Anonymous Raccoon
-All not listed (Up to 2022/07/08) | Complete | MTL | Contributed by redi up to 2021/12/30<br>Contributed by Korgi up to 2022/07/08
+character | card | progress | translator | note
+--- | --- | --- | --- | ---
+Admire Groove | SSR: Tranquil Realm of Frozen Crystals | Complete | [Chiwawa]
+Marche Lorraine | SSR: Two Sing of Victory | Complete | [fling]
+Neo Universe | R | Complete | [noccu]
+Stay Gold | SSR: Whimsical Luminous Sky Wanderer | Complete | [Chiwawa]
+Still in Love | SSR: Devilish Whispers | In Progress | [noccu] | [Community funding goal](https://ko-fi.com/noccyu/goal?g=0)
+Vodka | R<br> SR: Annoying Observer<br> SSR: Heart Ignition!! | Complete<br>Exists (Removed by request) | MTL<br>Anonymous Raccoon
+All not listed | Up to 2022/07/08 | Complete | MTL | Contributed by redi up to 2021/12/30<br>Contributed by Korgi up to 2022/07/08
 
 ## Stories (short episodes)
 name | translator | note
