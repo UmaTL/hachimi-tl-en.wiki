@@ -97,6 +97,7 @@ ANOI | wanted / wished
 APPR | Approve
 BRGT | Bright (not confirmed)
 COTT | Concentration
+CUTT | Cut, disconnected, misunderstood.
 EMGY | Emergency
 ENJI | Enjoy
 EVLT | Evolution 
@@ -120,11 +121,13 @@ PATH | Path
 REQU | Requirements 
 SETO | Tsutomu Setoguchi 
 SILS | software in the loop simulation
+SISR | Good time, happy (?)
 STAD | Stand-Alone 
 THIS | THIS
 THNK | thanks / think?
 TNDR | Tender
 UKP | Unknown Place
+UNDY | Understanding (acceptance)
 USF | Unidentified Space Food
 WORR | worry
 ZEER | There
