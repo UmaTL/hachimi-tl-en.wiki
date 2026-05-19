@@ -109,7 +109,7 @@ INTI | intimate
 IRST | Interest
 ITNA | Italy
 JUCY | Juicy
-LIDAR | Light Detection and Ranging
+LIDAR | [Light Detection and Ranging](https://en.wikipedia.org/wiki/Lidar)
 LLN | Illinois
 LMT | Limit
 METI | active SETI
@@ -121,7 +121,7 @@ PATH | Path
 REQU | Requirements 
 SETO | Tsutomu Setoguchi 
 SILS | software in the loop simulation
-SISR | Good time, happy (?)
+SISR | Good time, happy. From 幸せ.
 STAD | Stand-Alone 
 THIS | THIS
 THNK | thanks / think?
