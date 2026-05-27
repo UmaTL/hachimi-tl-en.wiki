@@ -24,7 +24,7 @@ Complete | All the relevant content is available in English.
 # Main Story
 name | progress | translator
 --- | --- | ---
-Main story Vol. 1 Ch 1 | Complete | [CatNipHoarder] & [Holo]
+Main story Vol. 1 Ch 1 | Complete | Cygames (global)
 Main story Vol. 1 Ch 2 | Complete | Cygames (global)
 Main story Vol. 1 Ch 3 | Complete | Cygames (global)
 Main story Vol. 1 Ch 4 | Complete | Cygames (global)
