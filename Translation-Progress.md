@@ -168,6 +168,7 @@ Nice Nature | Complete | [xct]
 Neo Universe | Complete | [LotoDS]
 No Reason | Complete | [Chiwawa]
 Orfevre | Complete | [LotoDS]
+Red Desire | In progress | [noccu]
 Rhein Kraft | Complete | [LotoDS]
 Rice Shower | Exists<br>Complete | [Ben] (ep 1-4)<br>[UmaTL] (bocchi)☆
 Royce and Royce | Complete | [fling]
@@ -284,7 +285,9 @@ All remaining up to 2023/01/01 | Complete | MTL | Contributed by Korgi up to 202
 ## System text (speech bubbles)
 name | progress | translator | note
 --- | --- | --- | ---
+Almond Eye | In progress | [okapucino]
 Cheval Grand | Complete | [tarumizu] + [noccu] (editing)
+Chrono Genesis | In progress | [okapucino]
 Curren Chan | Stalled | [noccu] (4.5th anniv text)
 Fusaichi Pandora | Stalled | [noccu] (4.5th anniv text)
 Grass Wonder | Complete | [noccu] (67/220) + Cygames (rest)
@@ -362,6 +365,7 @@ idx | name (short) | progress | translator
 character | card | progress | translator | note
 --- | --- | --- | --- | ---
 Admire Groove | SSR: Tranquil Realm of Frozen Crystals | Complete | [Chiwawa]
+Buena Vista | R <br> SSR: With Love to Our School <br> SSR: Luz de Ensueño | In progress | [okapucino]
 Marche Lorraine | SSR: Two Sing of Victory | Complete | [fling]
 Neo Universe | R | Complete | [noccu]
 Stay Gold | SSR: Whimsical Luminous Sky Wanderer | Complete | [Chiwawa]
