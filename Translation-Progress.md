@@ -114,7 +114,7 @@ Calstone Light O | Stalled | [kanade] (ep 1-4)
 Cesario | Complete | [LotoDS]
 Cheval Grand | Exists <br>Complete | Naellza<br>[Chiwawa] | MTL edit?<br>-
 Copano Rickey | Complete | [LotoDS]
-Chrono Genesis | In progress | [okapucino]
+Chrono Genesis | Complete  | [okapucino] + [noccu] (editing)
 Curren Chan | Complete | [CatNipHoarder] & [Holo]
 Daitaku Helios | Complete | [LotoDS]
 Daiwa Scarlet | Complete | [XiantheMiguel] | Commissioned by AhriParty
