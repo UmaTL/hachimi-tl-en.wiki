@@ -26,7 +26,7 @@ Stand-alone dialogue and other "story" content is usually given more flexibility
 - UmaTL uses International English (based on American English) to aim for an international audience. Many of the earliest translations were also created in AE.
   - Note: the legacy tools' spell checker uses British English, this is a known "issue".
   - Units are not converted and follow SI representations guidelines. Use a thin space for numeral grouping.
-- Numbers should be written out in most cases as per common style guides for media.
+- Numbers should be written out in most cases as per common style guides for media. Exceptions are by-case and usually for explicit values, such as those with units.
 - Translations should feel natural and fit the character. Don't be afraid to adjust text as needed to achieve this.
   - The legacy tools include style notes for some characters. Feel free to add your own. Edits of existing ones should be discussed.
 - Honorifics are dropped. Let context and speech style indicate.
@@ -58,3 +58,7 @@ Stand-alone dialogue and other "story" content is usually given more flexibility
 - Ellipsis are followed by a space when used *inside* a sentence. As lead in and out, they do not.
 - S-Stuttering at the start of a sentence re-capitalizes the word. Also applies when using ellipsis (Wh… What).
 - "Involuntary" sfx and foreign words receive italics.
+- Punctuation should be kept inside quotes if part of the quoted content, otherwise outside, regardless of position. When inside, punctuation is not duplicated (quotation marks function as punctuation).
+  - The lord said, "Let there be horses!"
+  - "Furthermore, the horses will run and also dance." And so were born horsegirls. (In this case, it is preferred to write away commas, but keeping them is acceptable.)
+  - However, the kids of this era say "honse".
