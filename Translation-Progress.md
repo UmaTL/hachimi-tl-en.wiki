@@ -91,6 +91,7 @@ Phantasmagoria: Phantom Step | Exists | [Bern]
 Summer Days Graffiti (With You) | Complete | [dkaf] + [noccu] (edit)
 Words, Hearts, Resonate | Complete | [fling]
 From You, Spring | Complete | [fling]
+Go, Go! Twinkle Investigation Squad | Complete | [fling]
 The rest up to 2022/07/08 | Complete | MTL | Contributed by Korgi
 
 
@@ -119,6 +120,7 @@ Curren Chan | Complete | [CatNipHoarder] & [Holo]
 Daitaku Helios | Complete | [LotoDS]
 Daiwa Scarlet | Complete | [XiantheMiguel] | Commissioned by AhriParty
 Daiichi Ruby | Complete | [Riersa]
+Daring Heart | Complete | [LotoDS]
 Dream Journey | Complete | [LotoDS]
 Duramente | Complete | [LotoDS]
 Durandal | Complete | [LotoDS]
