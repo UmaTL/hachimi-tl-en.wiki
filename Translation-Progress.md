@@ -82,7 +82,7 @@ Come On Down To Calming Koumian! |  |
 To You, My Dancing Orchid ～Let's dance now!～ | Complete | [Jimoori]
 Uprising: The Soldiers' Battle Cry | Complete | [Chiwawa] (tl) + [noccu] (tlc, edit)
 A Letter From the Baroque Pearl |  |
-Sunset-Lit Jugend by the Shore | In progress | [dkaf]
+Jugend by the Twilit Shore | Complete | [dkaf]
 Gazing at the Harvest Moon With You | Complete | [fling]
 Slapstick Crash! |  |
 Gather and Sing, Stars of the Sky | Complete | [fling]
@@ -121,11 +121,13 @@ Daitaku Helios | Complete | [LotoDS]
 Daiwa Scarlet | Complete | [XiantheMiguel] | Commissioned by AhriParty
 Daiichi Ruby | Complete | [Riersa]
 Daring Heart | Complete | [LotoDS]
+Daring Tact | Complete | [LotoDS]
 Dream Journey | Complete | [LotoDS]
 Duramente | Complete | [LotoDS]
 Durandal | Complete | [LotoDS]
 Eishin Flash | Complete | [noccu]
 El Condor Pasa | Complete | [UmaTL] (noccu)☆
+Epiphaneia | Complete | [LotoDS]
 Espoir City | Complete | chron + OctoSquakk (QC)
 Fine Motion | Complete | [LotoDS]
 Fuji Kiseki | Complete | [Kasey]
@@ -314,15 +316,15 @@ All remaining up to 2022/07/08 | Complete | MTL | Contributed by Korgi
 name | progress | translator | Comment
 --- | --- | --- | ---
 Shared events | Complete | [noccu]
-Intros (08/0xx) | Complete | [noccu] | Up to Dreams
+Intros (08/0xx) | Complete | [noccu] | Up to Festival
 
-## URA
+## URA Finale
 idx | name (short) | progress | translator
 --- | --- | --- | ---
 002 | Final start | Complete | Korgi (MTL edit)
 All not listed | up to 2022/07/08 | Complete | MTL (contributed by Korgi)
 
-## Aoharu
+## Aoharu Hai
 idx | name (short) | progress | translator
 --- | --- | --- | ---
 All not listed | up to 2022/07/08 | Complete | MTL (contributed by Korgi)
@@ -334,20 +336,40 @@ All not listed | up to 2022/07/08 | Complete | MTL (contributed by Korgi)
 249 | Nyan Nyan Island | Complete | [nem]
 259 | A sudden rain | Exists | [Snep]
 
-## Grand Live
+## Grand Concert
 idx | name (short) | progress | translator
 --- | --- | --- | ---
 All not listed | up to 2022/08/24 | Complete | MTL
+
+## Grand Masters
+idx | name (short) | progress | translator
+--- | --- | --- | ---
+
+## Project l'Arc
+idx | name (short) | progress | translator
+--- | --- | --- | ---
 
 ## U.A.F.
 idx | name (short) | progress | translator
 --- | --- | --- | ---
 40/0007 | Full scenario | In progress | [UmaTL] (noccu)☆
 
+## The Great Banquet
+idx | name (short) | progress | translator
+--- | --- | --- | ---
+
+## Robot Horsegirl
+idx | name (short) | progress | translator
+--- | --- | --- | ---
+
+## Twinkle Legends
+idx | name (short) | progress | translator
+--- | --- | --- | ---
+
 ## Island
 idx | name (short) | progress | translator
 --- | --- | --- | ---
-40/0011 | Full scenario | In progress | [noccu]
+40/0011 | Full scenario | Stalled | [noccu]
 
 ## Hot Springs
 idx | name (short) | progress | translator
@@ -356,6 +378,15 @@ idx | name (short) | progress | translator
 ## Dreams
 idx | name (short) | progress | translator
 --- | --- | --- | ---
+
+## Ramen
+idx | name (short) | progress | translator
+--- | --- | --- | ---
+
+## Festival
+idx | name (short) | progress | translator
+--- | --- | --- | ---
+40/0015 | Full scenario | In progress | [noccu]
 
 # Cards
 
@@ -558,7 +589,7 @@ Skill names | [Gametora]<br>[noccu]<br>[Gametora] + [noccu] | Launch–2022/06, 
 Skill descriptions | [Gametora] (~90%)<br>[UmaTL] (~10%) | Roughly follows names timeframes.<br>UmaTL's were once at 100% but have been stalled<br>for a long time following multiple mass changes.
 All others up to 2025/10 | [noccu]
 
-Some general contributions by: Renwil
+Some general contributions by: Renwil, StollenTheAngel
 
 Additionally, a few translations might be included from the Umamusume Wikis ([New](https://umamusu.wiki/Main_Page), [Old](https://umamusume.fandom.com/wiki/Uma_Musume_Wiki)).
 
